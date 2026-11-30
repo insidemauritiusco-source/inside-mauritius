@@ -38,5 +38,45 @@ window.INSIDE_MAURITIUS_AUDIO_BULLETINS = [
       }
     ],
     "generatedAt": "2026-11-27T09:12:50.196742+04:00"
+  },
+  {
+    "date": "2026-11-30",
+    "edition": "morning",
+    "audioUrl": "audio/bulletin-morning-2026-11-30.mp3",
+    "headlines": [
+      {
+        "title": "Météo Maurice : jusqu’à 33 °C ce lundi, des averses dans le Nord et l’Est",
+        "sourceUrl": "https://www.inside.news/meteo-maurice-30-novembre-2026/"
+      },
+      {
+        "title": "Découvrez Casino Cashlib : La Révolution des Paiements en Ligne",
+        "sourceUrl": "https://radiomopep.mu/decouvrez-casino-cashlib-la-revolution-des-paiements-en-ligne/"
+      },
+      {
+        "title": "Mer Rouge : les Houthis menacent les ports saoudiens, le commerce mondial sous pression",
+        "sourceUrl": "https://www.inside.news/mer-rouge-houthis-ports-saoudiens-commerce-maurice/"
+      },
+      {
+        "title": "Philippines : le procès de Rodrigo Duterte s’ouvre lundi devant la CPI",
+        "sourceUrl": "https://www.inside.news/proces-rodrigo-duterte-cpi-30-novembre-2026/"
+      },
+      {
+        "title": "Energy briefs–increased oil prices over Middle East tensions",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGh6Mk4xcUVydXExekZ1WkEwYVN2LVBKcEVKTFBRMVBLLVk4djdDcXM1SW5RUG9MdnRPbXN3X0dLczBGdi1YdmZzWHV2cWQ5U2tYWUROVzNubmtSbmduREdHcm14Y19zMlFGVmozODRhVlhTWlNkVTVqd0plRk95WnJUR0h2bGhlMC1iTGhWdDV0TkZFNVJPUmkwcw?oc=5"
+      },
+      {
+        "title": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOTEwNk40TkQzU3dQZU5KdXBPbkhxcG10QTRMaDhoQWVnbkVfNld6SzM5cC03cFJjNEZWR1hyb0NXUnUyaFUtNWhWYTB3cV9nRndrOEc2VmsxbUNSLXRZMmlmMzNDX0luWkxjQzNEazRNMkJzVE14WnYzVlpXVVV0QzUxT1R6RkU?oc=5"
+      },
+      {
+        "title": "The 5 top stories on Africa Private Equity News the past week",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXh2M2ROZk9aSGJsSzhabDA4OExSczVYR21qNEl1RGcwTEFKdEpIeC1oZG95bm9FOTEwWnpzeUR5RmlYaUEzZGF1X1VXcDRDSnNTTkJKVHNvNzNEeFVYUk5Pcmp3MTJ6T2RjUDVKU0VnQi1MNk5xR2R6Q0ZOTGZOOHd5VkgtdV9u?oc=5"
+      },
+      {
+        "title": "Gohar Geghamyan: How Ongoing Conflicts in the Middle East Affect Every Stage of Cancer Care",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53OWRIdVJtSEQyYlpaRUpTZjcxZlQ4QlExUnpyaWpiQ0xjOHQ2dUFkeUlTaWFrY0Y4aExSYzBFRzFTMDE5WGw5QVJQbXBqb0pNQjZsbjNIblJiZWpDN2Y3UnhR?oc=5"
+      }
+    ],
+    "generatedAt": "2026-11-30T08:14:09.944640+04:00"
   }
 ];
