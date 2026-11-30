@@ -38,5 +38,45 @@ window.INSIDE_MAURITIUS_AUDIO_BULLETINS = [
       }
     ],
     "generatedAt": "2026-11-27T09:12:50.196742+04:00"
+  },
+  {
+    "date": "2026-11-30",
+    "edition": "evening",
+    "audioUrl": "audio/bulletin-evening-2026-11-30.mp3",
+    "headlines": [
+      {
+        "title": "Calebasses : saisie de 708 grammes de cannabis chez un Fitness Coach",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2prbmlKQWZxczFWOWRJTTlhT3dTUVFCUnZiUE1nS1R2NGRMLXZRb0tkMHBGRzhNVExrR1BOTVZEb0NRWDE1VmNyQTBlSDY3VnhUaDhtZ0RsQ0d2SUM0LXd1MkJHUEt2czVSRjB1cnh3NVA2LWp0bkVPbXdWMVF0U3YyN2h2eVl4OFlGQWRBamVVazg?oc=5"
+      },
+      {
+        "title": "Nonico : à la découverte d’un fruit méconnu",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5LXVudkMzdkYwQTJIcjlYTDN5NUZuR3hBNzBFR1Z6ZmNOU05vX3A2TS1NbnhmYWFXZTdtOURHUkRVRkpERjhvdkx2ei1wdUgtTHNqSTVLLURLRU1LOWtsZVdLWUUwNTE5REtkN2JB?oc=5"
+      },
+      {
+        "title": "FAREI : quand l’agriculture séduit les futurs retraités",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0IyYmhpX2RBVEp0amt5U19rc0JTNHh2b1VJSW5ROVRJdUdnNFNZaGFlTkN2bmlhcHpsMTdabnE5dUJTZzN3WTNaX2JWOVB4Q2dmV1o1aW5JOWVONVBKOFdsNGJPYmtXZW1oa1pTQnA5dklLWVJCS1NfSUdrN1ptMw?oc=5"
+      },
+      {
+        "title": "Kalash interpellé à Paris : le rappeur placé en garde à vue dans une vaste enquête pour trafic d’armes et de stupéfiants",
+        "sourceUrl": "https://ionnews.mu/kalash-interpelle-a-paris-le-rappeur-place-en-garde-a-vue-dans-une-vaste-enquete-pour-trafic-darmes-et-de-stupefiants/"
+      },
+      {
+        "title": "Khalil Elahee : « Il faut apprendre à mieux utiliser les climatiseurs »",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc3h5QXB1WXNHWGRhZF9mbW5YRjlLazdSbkVzRXRHMWdvaW9HWURYYnMwUHc2SjE2TEVqZG5KbFQ5ZUtFSkJ3UzlQV2JqN19RS2p4UGtyWmZGVFQ4NHY5MVVGeVZBek5hbHQ2TVhnSWVfVWw4ZUlRb05vcG94dEk2OEp3V2VwMVVUSHk0S05GVQ?oc=5"
+      },
+      {
+        "title": "Électricité : une hausse de 40 % de la demande",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3QkhucThFaXpqeUllSlhnM2FLU1c2bS1xcnVsdW1HUzdSTURFNHlOZnNMR1J3LXJkTmU0OVVXaTZUdlh0SFp5Nl9vM204b20xUDI1V3FOUUhjSzFUNmhBWW5DaEFVdGY3X0VZbEtvOVh3Mk0?oc=5"
+      },
+      {
+        "title": "AMB : produits du terroir et épices en promotion sur le stand",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTExMczlqT0dQQVBfSFZPRG9IY0lJbHROYUpKTDBiVlJBSi1hZjZJYmt4WWlmdnRfQkRhZjhjUG5TdWdXNFRQNHhOZFJDb1RRM29TRHh2QlRMelo2QlpTYURXTC1GZTB2OGVvNkktLUdESkFGYWMxLXp0VU5YQTAyVEZZREJPZFUteGc?oc=5"
+      },
+      {
+        "title": "Christmas Pudding : La tendance gagne Maurice",
+        "sourceUrl": "https://ionnews.mu/christmas-pudding-la-tendance-gagne-maurice/"
+      }
+    ],
+    "generatedAt": "2026-11-30T19:20:53.956487+04:00"
   }
 ];
