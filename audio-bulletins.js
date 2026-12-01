@@ -38,5 +38,45 @@ window.INSIDE_MAURITIUS_AUDIO_BULLETINS = [
       }
     ],
     "generatedAt": "2026-11-27T09:12:50.196742+04:00"
+  },
+  {
+    "date": "2026-12-01",
+    "edition": "morning",
+    "audioUrl": "audio/bulletin-morning-2026-12-01.mp3",
+    "headlines": [
+      {
+        "title": "Formation professionnelle : la HRDC peut financer jusqu’à 80 % des coûts agréés, voici les conditions",
+        "sourceUrl": "https://www.inside.news/hrdc-skills-development-scheme-professionals-80-pourcent/"
+      },
+      {
+        "title": "MSIRI : dégustation de canne à sucre, boutures et sucres spéciaux présentés",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWR6dzhxdzVCTHNlZW8wRDl3N2ZqcHN6M2l1YjFWdFlSZEVQejdvb0I5VmdHU3VjM3RuejRoYWM3clZqNGU1cGxnUVlZWG1aSmk4RXBrcW9TSFRJS20wQW80U3VqYXB2eTRTMkZFY2xEbXU4NFFmVlAxekthcTVMTUhwMTBsVHoteG15c1I5dWd2YlhvNDI3Sw?oc=5"
+      },
+      {
+        "title": "Small Farmers Welfare Fund : faire connaître les aides destinées aux planteurs",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOck9SOE1CNGxrdlV0X2RRdS14dE5UWnBTZ3pJdjktbTdpd1lUVHlVMVB3T0V0NFJJN2RQS1FpMFpIRXprQ1lIWnd4TkhmOU9KWll0UzZKa2ZtWU9tZEpTODU1TE1iSWFZV2dSTlM1QXdKRGpaRmFjdFFSbkVCb1F2djBqcW5CTFhCa093c3h3NHlqUGpZemZlWEdkMkdtcGk1?oc=5"
+      },
+      {
+        "title": "Météo Maurice du 1er décembre : des averses matinales avant les éclaircies",
+        "sourceUrl": "https://www.inside.news/meteo-maurice-1-decembre-2026/"
+      },
+      {
+        "title": "Noël 2026 : L’intelligence artificielle, le rétro et le cinéma dictent la course aux jouets",
+        "sourceUrl": "https://ionnews.mu/noel-2026-lintelligence-artificielle-le-retro-et-le-cinema-dictent-la-course-aux-jouets/"
+      },
+      {
+        "title": "Melon d’eau : Les volumes explosent de 9 340 kg à 28 400 kg et le prix bondit de Rs 20 à Rs 60 le kilo",
+        "sourceUrl": "https://ionnews.mu/melon-deau-les-volumes-explosent-de-9-340-kg-a-28-400-kg-et-le-prix-bondit-de-rs-20-a-rs-60-le-kilo/"
+      },
+      {
+        "title": "Espagne : Pedro Sánchez quitte la tête du PSOE, la droite et Vox en position de force",
+        "sourceUrl": "https://www.inside.news/espagne-pedro-sanchez-demission-psoe-elections-2026/"
+      },
+      {
+        "title": "America's New Monroe Doctrine Is Inviting Its Rivals In",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1NPNmJhc0VZSkRaeTJmem9OZDZ6eDFkMFp0Y0VOYmUwN1puTGsxWFdCU1ZMMFNVRDBsUnhSQ21iOHZPM2ZKdFFWSnZNekVyQWwzeENFTkpJRXpuTXgtdkdXNUU5LVhONmI1TXJNYW5KVW11YU12aUltc09LdTVETHRXS1psaWpfSERxallHV0M2RXBuRHNCc1JaMXNSeUln?oc=5"
+      }
+    ],
+    "generatedAt": "2026-12-01T10:50:30.799873+04:00"
   }
 ];
