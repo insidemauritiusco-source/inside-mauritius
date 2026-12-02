@@ -1,78 +1,694 @@
 // External source-linked headlines, not independently verified.
 window.INSIDE_MAURITIUS_WORLD_NEWS = {
-  "generatedAt": "2026-12-01T11:53:42.797667+00:00",
+  "generatedAt": "2026-12-02T10:57:05.371891+00:00",
   "headlines": [
     {
-      "id": "4899ddd4e2d1c317",
-      "title": "Sorisole Air Quality Index (AQI) and Italy Air Pollution | IQAir Middle East",
-      "region": "Middle East",
-      "source": "IQAir",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ka2JtR2VRX2pOX21VV1ktVG9SV2JycmIzcTRINXp2OTZHWnRRYnE4bEY5OHRmcERfVmJBdUJlV2V2dlRvVHQ1WHdxVi1CSDZxTmJtVVhJYnZEaUNsWDN5ZmZmaWVQTjlRRERGYQ?oc=5",
-      "publishedAt": "2026-12-01T11:50:28+00:00"
+      "id": "b6974ab50b6c07a0",
+      "title": "South Africa business confidence falls in fourth quarter, survey shows",
+      "region": "Africa",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXY2WGRiSVNJZWhDRTNuM1RtUG9sbHhOVGtwYmNTLTVIU2k3a0dqeHd5REJMM2d0MnpwcHNfVlhUbS1EeUJCdDQ1MV9MdkpqZnJVdnIta01KSEhNSmFpNTdiMWZ2UThzcFlDYnB0aFIyRXJIMTJoMXhSR3N0My1YbXh2OXhZLXJkQkNVczlTTXdsU1A5QzZXbWhwNEpBRlJjOXBlWmk5WVVFNm5YSHVoam5TcERBQQ?oc=5",
+      "publishedAt": "2026-12-02T10:53:08+00:00"
     },
     {
-      "id": "a27b5a5f61459ce1",
-      "title": "China\u2019s AI Growth Doesn\u2019t Mean It Will Dominate Asia\u2019s AI Markets",
+      "id": "97646048449ef6e6",
+      "title": "America\u2019s appetite for Uncrustables is so big, factories can\u2019t keep up",
+      "region": "Americas",
+      "source": "Click2Houston",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlhrWjVLdGZ0WjE5QllGQWptQllweGg3c3IwRnQ3ZDdhSlpTS0NYb0MyQkxva0tET1d1OWNJMGt1U2c2dUxDbTVMWl9DOXBhM2Zia1dSOHZSQ3h1S1dxZWY0X2d3VTZkWW91a181bDEycnlDNnlqMjY5MzRUWVIzMGNyQVJtT2pTYW8wZ19nbTBOSG9kbG9CcUtTOVlldXl6c25SbUJCdElsXzNWMjQyWS1vdGFvNEZaUWpGYXd3LWQ?oc=5",
+      "publishedAt": "2026-12-02T10:34:51+00:00"
+    },
+    {
+      "id": "ab24b7ca920a6164",
+      "title": "South Africa Business Mood Slips to More Than Two-Year Low",
+      "region": "Africa",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN1g2RXZ3RG9xb2xwM3pfdHNNZXZwMFVwcXh3anA2MWRucGg1dUVXT1dnRzN2S1FiTy01ZEhrT2hRcVU3Vk03Ukl6Ujg5OU1QejRwZ2lmVmMzMDFSMXByMGNTVDZXQ3I4SVM5VWJwc1ZZdGVudnhLbk9ldFFpbzFzZEVlaTloMTE5b05EZlNlYkExU1B6WDE4cVhuYTdGOWNQaEx1TVZ0Y2J5cTJDcFE?oc=5",
+      "publishedAt": "2026-12-02T10:29:51+00:00"
+    },
+    {
+      "id": "f252df336c111549",
+      "title": "Dangote Refinery Falls After Africa\u2019s Biggest Trading Debut",
+      "region": "Africa",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMzdmM0FMWDdZZWFZbTVhWG84dVJ6blJwSFp4aS1pNTNkTEVVYjctMHpZWXZTcTBlYlFING16SVpfZXNSTFVYV3VmZThEaldCc2k5dHBtTkY5YW1fcEljdkxQa3ZUNlNPaFNTSjVYWDcxb1hDa2lpclhlZnZabGM3S0QyRWtodHVtcmlTTUlocTFZVGN6YndQLTMyYjVzdExOWk5tR1RzS1pQZklkZmMw?oc=5",
+      "publishedAt": "2026-12-02T10:29:04+00:00"
+    },
+    {
+      "id": "e8876ecc15b63cac",
+      "title": "Europe\u2019s strategic autonomy: balancing autonomy & cooperation",
+      "region": "Europe",
+      "source": "BNP Paribas CIB",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42ZW5LLWVUWmVtdkVxZndxZ2RBM2EzYk9STHl3RDlyWE4zaEY2Z2lraXh2OHVOTlppT1lhMHlDc0JQRTVucm0wT0VRd3B3VHd0eXlfNTVLLW8xY052WlFJbHBXendraUJ3ZEgyNjJSY3YwZw?oc=5",
+      "publishedAt": "2026-12-02T10:21:00+00:00"
+    },
+    {
+      "id": "2c3f1c27f017fe6e",
+      "title": "Turkish MP Candar: Middle East Problems Need Kurdish Role",
+      "region": "Middle East",
+      "source": "Kurdistan24",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkQtOEhmV21DMkNicTZlWFdndzVCa1UwN3ZtT2ZLZmpoQWFRaW8zZW9hOHZGbV9tdGZZZlFVS282V1hYODVraFVnUzRYMVNuaFlFZmMwTl81RFhsbjl5NFlOR0xMZ2xyRjJYQzBSSDFPZG9UQTBxN0lLRW1UVTJtb3F4UDdjdFgyR19JWjE3Tk9oTVV2R0NBRjRrOTVpdUtSdkE?oc=5",
+      "publishedAt": "2026-12-02T10:13:57+00:00"
+    },
+    {
+      "id": "d1d37c32a1dd0aac",
+      "title": "2027 Women's Asia Championship",
       "region": "Asia",
-      "source": "The China-Global South Project",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SS1BwYTNKd19FXzBOTXozM3FoSU01Sl9KRl8tcXBSUDhsdTdwdWtGVmtOWmJhWnZfaWl1Vmw4WnpDN2pvbWFfSldqWUY5OUpNR2w4b2cySGZ5bXM1enBxWl9NRkJtbF91RExSX0szaVlWcmppME5rVGFzdw?oc=5",
-      "publishedAt": "2026-12-01T11:47:35+00:00"
+      "source": "IIHF",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOEljWjhReDNZa0kxVlFMTDNXSUc3cnBabDdZcEU1MlBXV1B2Xy1Bd1Y2WjhpWi1CektSd25vRkI0NnRHV0pWcVdGRGs2Wm0zc3VzTFR1QjlyNTAyZTVLUjNFWm1fdzFxTVpEZmxoa3h0VzQ5Rk96Q1RfQUhfUURLb3JYWEJ5U1NaZThN?oc=5",
+      "publishedAt": "2026-12-02T10:03:56+00:00"
     },
     {
-      "id": "8b18bb31884f9d38",
-      "title": "Oil Prices Rebound on Middle East Shipping Threats After WTI and Brent Suffer Steep November Losses",
+      "id": "1b70eb0d0db0f7c3",
+      "title": "AU\u2013US infrastructure deal must outlive Washington\u2019s political swings",
+      "region": "Africa",
+      "source": "ISS Africa",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGk1cHNOaDFETlA0ZFd6NWl3ZGx4ZkdvX0F3dzFqd1kzQWZXc3k2NWc3b1UyQVF5dmRfaExIaFp6WFJ6cmVuTjF3VGhJYlNiMFBPbEZRYTlBdTRlY1VQcVYxbmJ0dVBzQTNrTFFyeEMwRWg0aGFDTDBMMHYzdmtlNVJhc0cyVlZlVmhaRzBkSTViY0dkSW96WU80Tk4yaTNxMVE?oc=5",
+      "publishedAt": "2026-12-02T10:02:19+00:00"
+    },
+    {
+      "id": "133a1c98cafe58e5",
+      "title": "They called 911. Then, they waited.",
+      "region": "Americas",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLUNZZ2hlNDA5LW12MlM2YVE4MmZFYUhvZ3R1dGthc0lvN3dtaUtKNWhOUUhvTEYxS1ZCVFhoMHFEaExpTEFLdHRIYzZGSDZ4MlhqNU83SU1pZ1NlUWtFWUpLQnVYbmhPQ1VscnVtMFJIUmw1QkpyZWNSanA5R0dDMVVES3pseHExM2FhM0dHRWZXTC1vWW55SFJnVzE1c1Zmc1pTeXZWUkxuSjZOOVBLeS0wTXRUZ1FCODd6OWN0NjVfN3VxZ3BBNjRwY0VXQUNIeGU4eXdmZGpOU1RoY1F3?oc=5",
+      "publishedAt": "2026-12-02T10:01:54+00:00"
+    },
+    {
+      "id": "da3641187d6c718e",
+      "title": "APPU and UNI Asia & Pacific renew partnership to steer postal sector through change",
+      "region": "Asia",
+      "source": "UNI Global Union",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHVWT2V4T2lnRDBsQjhwZWpjNm5aVEF1ektveURlMkM3b3ZhdEdwbWxROEpQUFZxWTJaVklELXJHSVpRTzdkU043dU1hNzdRZjVhbWYxdFhuNEJLaHdFeFJPNkNkN1NoM0dSWHh1aDFvUXgteEVzZWMxd25LTlpVRXBELUYyb3Bv?oc=5",
+      "publishedAt": "2026-12-02T09:58:19+00:00"
+    },
+    {
+      "id": "a34df8e7d5aa76cc",
+      "title": "Testing Preparedness and Forward Defence in Europe: a 2029 Scenario",
+      "region": "Europe",
+      "source": "The International Institute for Strategic Studies",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTnFoSDRfUUtkQjhHWGtHcGtqMENjM1lSV2dMQk5hQ01udklVMmpINFFSRmhJSmNlQjExM19OZnlGeVFJYmRDZ0tBTzdpd0pkQ1NYaGhKMlhXOElubFZCbWhkcE92N01rVER2d1c1S3BGdXZJLUFXdXRJZVVyZFA3RUJoY05kTEZ3elV3VUdxSlYxYW1UUGRQNkFCUXNoQ2o3ZzdfVU5samgtVDNhZmxlaQ?oc=5",
+      "publishedAt": "2026-12-02T09:56:52+00:00"
+    },
+    {
+      "id": "21c532e357c36d6c",
+      "title": "US startups chasing funding are lured to Europe and robbed of crypto",
+      "region": "Europe",
+      "source": "Help Net Security",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2NwTTZ4aUR1aDB4RjFCTUpZLXlnLTFvaXowcTNtOUNFU0ZtS0tYSWJ1akFmTHFTcVA3VGZpNEF3eDVETnhyYmpUX0pvbGthalhTbkF2eEJaX0EydFlsVGJGRjRhWWtKejlheFNXdk5YNTU1djlLaGJQUUpIb1U5aERfQQ?oc=5",
+      "publishedAt": "2026-12-02T09:56:51+00:00"
+    },
+    {
+      "id": "1090aba4693ada7e",
+      "title": "How Europe can electrify faster",
+      "region": "Europe",
+      "source": "Centre for European Reform (CER)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEMHNTbi1KZFNUZ3J2WTdYRDhibEpXN0FQY0JLOWRoaDUzVDk5RGlGTHhIZ2Y5VWNZRkowaUZPbWxzRVNoSHhOWC0tdDJTZlNPaTl3b1ZBOUVlY1B4bjFDa0dWdlgyaEdNM0Zz?oc=5",
+      "publishedAt": "2026-12-02T09:51:34+00:00"
+    },
+    {
+      "id": "42a27f04ffbd413c",
+      "title": "20,000 tents sheltering displaced Palestinians flooded in heavy rains across Gaza",
       "region": "Middle East",
-      "source": "EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ2FGQTQ1aE5NX2VFTUU2eVdmNFRoaHJ2bTNtUWh1WGV5U0YwSHZmSUJFdmdXeGFSTFlGQ0RJN01zeUdRNW82aFJ6c1B3b1VkbGpWbldDZnJGSVNYOUtvWHNXMGducml0TnNNNFFJdGxVMzh2V0EyekVuMWFYSEp4UU5TZ1pZU1RuVGJuQnNsckc2aWRkYmtrX3J6WFhwZWFuX1lFSXdfb2xkZWV3bXZSQllVdHVhQjdLZEtQNTdmLThGSXM0elF3bVJB?oc=5",
-      "publishedAt": "2026-12-01T11:26:00+00:00"
+      "source": "Middle East Eye",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR0tzc3RMdVU4RVF1TEFnZDFURVk1Q3pOcmxUY2ZkVkpERXNQcURMeV9mVzFLeWRpRFhlWTJOaUROcXZCVEZ6ZGRPV2U2Z0VnYzNoaEJGalRXNXRPdGFzWmdpSzhjaURGcU9tX0FOUTlPci0tUkNibVdhVDlvUVgzQWNSMTIxZ01GSzY4SHJjdVdIbENONno1YkdObnV4YUh1UXBxSnpnaXNua2tKRjlRV2doNUROUk5tR3dydjhfN0FCdDltcUV0QQ?oc=5",
+      "publishedAt": "2026-12-02T09:51:00+00:00"
     },
     {
-      "id": "d6deba5f955c309a",
-      "title": "Black Friday Turns Red for Shoes and Clothes",
+      "id": "85e9c015397f427e",
+      "title": "African-Owned Organizations Account for Just 15.1% of the $25.91 Billion Africa Space Economy, Report Finds",
+      "region": "Africa",
+      "source": "SpaceWatch.GLOBAL",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYUJtTEdSMmpRTVZ4VFpLZGVrSHVweXBaSWxJN2ZhNFdQanFNOU5pM1dIblF6QUJibThUY0F5QWZEWEQzY0F4dnRDQ3gzbllWUVc2X3BWcmJ2Yzd3Y3E1cnRLZ3JMS1FmYlFKSldEYzUwanFadmFZNEVibDg1QUp1cjI4bEJSUEJnczJGcnZHN0hkLXRvcjNwTnQ2aHBKZGVQbGpCSlo0VXRIMmJIcDJSdnp4M0hpZG15THJ1Vnk0WlVkUVhtLXBsaUd4cllxTEVubkI3akl3?oc=5",
+      "publishedAt": "2026-12-02T09:42:42+00:00"
+    },
+    {
+      "id": "e49ea27bc2c9c28b",
+      "title": "African land forces leaders gather in Italy to strengthen partnerships, address shared security challenges",
+      "region": "Africa",
+      "source": "DVIDS",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZUluLW13RzktT2hJZDVYSjc1MFJtMUpmQnVTaTVxVllvOEgtc3UzZUFhOXdRaWFFWnJaaVJzSk9MYXVkaF9ZZUg0Q29faHp4VUZuYWVFTngxRHp6V2FUUFhPNVE0VTFaLW1uLUNqUTgxeEV3OEFqMnV0bWM3SUEwelgyR0FXTHdodDFzTFJmLXFJa2tzWC02cGNGZHlndVNKVE55M0dEbUs5YnhNX0ZUYVR6YVgyTTZWb3ZmVkxNbERaRWQxbnlocUJGS013eHBSQ2c?oc=5",
+      "publishedAt": "2026-12-02T09:32:00+00:00"
+    },
+    {
+      "id": "8d24d5682099b98b",
+      "title": "As a political cartoonist, I'm shocked by how the algorithm dehumanises Muslims",
+      "region": "Middle East",
+      "source": "Middle East Eye",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZjk0ME5od3hxb1Y5MWFYaERxVDFHVUFYdU9RMTIxODU5ZkhTc0JEelB5SzJSTTcyWDJJRnVOOFZEU3BIYkhrM2t1bmxRaFVUTjdMYWlrQVVtV3hUUUNpaC00WmNsYzEzNTNnX3dIbjhleVdudEhtTGNnWW9DMHFYeTVPUXVtS0lac25oV001cXQzTno1aGljSERqVDg?oc=5",
+      "publishedAt": "2026-12-02T09:31:00+00:00"
+    },
+    {
+      "id": "7d961d530a74f329",
+      "title": "Squad market value: Manchester United are Europe's most underperforming team",
+      "region": "Europe",
+      "source": "ESPN",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNzh3VklZeTB6clR3XzEwTUoxb1Qxd3BvVmFIRWJPSU1pZFZodUJDazY1TTcya2FlQkJJNHdoX1Axa3UyT0VlZ0drTEdqQUk2Wi00WGVmVFhXazZ3RkY3VHY4LWpIN0FhUlFCVE4tc0I0dmNVaTV4dEU2elNDZDc1SDJodllQSFg1ZUFTcXhrb213cVVWcWkzazNXZThDZDU0YUh2SUtoV0QtZw?oc=5",
+      "publishedAt": "2026-12-02T09:29:00+00:00"
+    },
+    {
+      "id": "4da8ddac652e9aa2",
+      "title": "Huang Defends Himself and Nvidia Before Congress",
       "region": "Americas",
       "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeEkzWGtDOHVGN21ZMk4tTDJRdlVhZlJIYmJNZEljQ0Frc05iRndXYW04aGZOR3g5aWx4aXZJWGhEVUdGYWh1QVRRSEZLYlV2SVlUZEx6Q0hWMGlXdGRDNmJwcVN0Q0F4cF9Wby1lM3k0eTNhTXRJUjZnR0ZwUUp1YWpKeG5RbE84dlJxQUZEZ190QS1IdTVCd2ZrdDBnczZqeDVMbTB2UE5kWFlsRF9Cdjg2bUtJbFln?oc=5",
-      "publishedAt": "2026-12-01T11:10:37+00:00"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPODFPNnppMTlaWFdLRTAxUy1UUGdBQUN3dzlGOU5IN0ZXalFjemJ5bGhjS3BXX2lsZkhyTkZUR1dSSXFxSENZbmQ3OTBmRHF1Q3VXNC16alhWZi1yRFVSNWluM1g0YlRnZU11UUZSd09IdWloN1l6WmRlblFyV3VkWEY1aGtvYXZPbVBLdVV3RmhURlhGTGRwblhtejRsQjV0VEtlNWktaTJVMGpwbFVoWUxR?oc=5",
+      "publishedAt": "2026-12-02T09:27:31+00:00"
     },
     {
-      "id": "e67268b661eafb71",
-      "title": "8 RARE India Stays Join Marriott Bonvoy Outdoor Collection",
-      "region": "Asia",
-      "source": "Asian Hospitality",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHE5bjUxVnIwLXhfSWtWVC1lTmVvcVZ5Q2FzRXZZN3JyTml2R0hwNUlVWmUycERZakZac3NpcUdyZDh5eU00ang1TlVxYW5ocjB0Y2tNUVhqWUdYSlhwcXM0U1JYc29zdVRzb2F5anQ0X2ZhcVJVVW9aRTd2eXVUTFlhcnZZZw?oc=5",
-      "publishedAt": "2026-12-01T11:03:45+00:00"
+      "id": "90dce4dfd2775167",
+      "title": "Icy December Blast and Low Wind Pressure Europe\u2019s Energy Markets",
+      "region": "Europe",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQXlheG5PbEZ0b0RBZXZWUzBBOU1CQ0JfOGJCSHM4TjB0aXZnVVV5UEpKYVRQd2xBelk3RVQyVWoyM2tvT1d3ZlVhZGhOT3lPVi1Vd2NQSkRXUURtZW1xNUZ2VXV4c1ZDV1N0RmxlMUxpTlUwTHdaUHk3ZV9RRnpRaXJMUEpNY2l3OWJra3VnVG5KNHZrWEoxeHYxbDJlSzFRQll6YmtDalhMQnBibnZUSE5icEVGUQ?oc=5",
+      "publishedAt": "2026-12-02T09:26:50+00:00"
     },
     {
-      "id": "5c68d1e34bf7d5c0",
-      "title": "Southeast Asia\u2019s energy security depends on mutual trust",
-      "region": "Asia",
-      "source": "East Asia Forum",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS20wRHVoYlYxTEdXQ3c2TGMwT29ENkE0WV9TSVA0SWV6NVRxbGhNOW4wR1NOajF0SHR4RWQzMV9pMzlTY0N3X0NmeHpKMXV2aHphUnZtZ2FVLXNKWVJ3SzZVcXpPNUR4MkdzZ1VZNUtuZ0pGUVU0ZmRTenFXNVVqNldSRmpEeTBXMlgxOWVkcnk2QkN1eEZGXw?oc=5",
-      "publishedAt": "2026-12-01T11:02:11+00:00"
+      "id": "6b77f82334eca8aa",
+      "title": "'Tons around': Huntsman spiders likely established in North Island city",
+      "region": "Oceania",
+      "source": "1News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbG10TGhnNnRJY1BTYkZtd2xFbTZZRHZYVU82RFFGVU9wazFHRjZTaE5mSHFEWTlFVjhnTzNsaEgzOGU0X0l5WnMxUEhLelFzWFJrV0wtcFZtVGJNYVFJOXVBZ21CU1RQZFBVUThfVDkyRjkxT3ZpSlVpSV9nZzZVbGJYeGNjRjUzQW85RF9vTWRycjBzYk0tY013WjdqczFodkUwWUtuOA?oc=5",
+      "publishedAt": "2026-12-02T09:25:25+00:00"
     },
     {
-      "id": "4a699e78a7e39595",
-      "title": "New Library of Congress exhibit showcases the voices of the early Americas",
+      "id": "9a9f2d2d6e18d0c3",
+      "title": "America's Most Fixable Problem",
       "region": "Americas",
-      "source": "WTOP News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZGhhTkJfbnNzWlFFRVdMUFZ0dldVN1I3NWVLNm1ZN05IT0pPTE9IZ2JNQXhEazJWMldvQjVoX0x4SzA5ZVJwejZzcW95ZWJHQ0k2VGVSOEQzUmNnQVZMSkh4TmpvOTFEWmFOLXNZZlg2dHFjb1Rqa3RIUERwbVByWUhNWXNoUQ?oc=5",
-      "publishedAt": "2026-12-01T11:01:02+00:00"
+      "source": "Gallup News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZm1jMWFTVDlibkROeHlUNlBFNExPNVFBSFBlcHVhUlQxQXBlNlVidEZISmlrUTh4Vk8wdjhETXh2elRaUE9XalFZN0VjajNFY09WWXBzVHk5V2g4VnZ6Z1BSVEgzV2VUc1VieGU1eFVYU0R6bWEwU2Q1allDMnVrLTZR?oc=5",
+      "publishedAt": "2026-12-02T09:22:54+00:00"
     },
     {
-      "id": "3b569b1e431cd35a",
-      "title": "Daniel DePetris: The big question in the Middle East will come after the war ends",
+      "id": "5a635fad809362cb",
+      "title": "Vatican condemns Israeli settler attacks on West Bank churches",
       "region": "Middle East",
-      "source": "Chicago Tribune",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWRsWlZCek0xOF9VWFBUT09NaUJaR19XM3EwT3NPX3VxektyeFR1cnd5ZHNoUnhrOVp1M242YVprVDY0TDZ2QzYyVlBRc1pKWWFVd1JLdlZER3c0d1VLY0RhczB3djVzX1RaMTgzMnVEdGJLdjJWek5SSnhBNVVmeXptRmx5SXlpMlQ4WXJaazhJLUdw?oc=5",
-      "publishedAt": "2026-12-01T11:00:08+00:00"
+      "source": "Middle East Monitor",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYjBfY3pOZElJWXF0VjhTRE5WajV4Qi03Wmt4QllwZGdXcUw4bF9RYURrVS13YTdHN190cXJUNS1zOFBpaXBpdlNrY3l4LUdKUGltSUwteHByd1FuR193X1JBNGZZbXVfYUFuTk5ldUNtZVRtTFl2Q2RtYUZXbUNiTUprYTNSZWVTb2Z6MlZablcwTlg4aTF1SkZPa1ZzN0wwQXFmQVBVeFY5Z9IBrwFBVV95cUxOYTBzUnljUlJ0RW5TQWJiSHZCYUFjSW95c0JLNXQ0cU5Gd1BweTZ3LXZiajdfRXB2NmFkcVFUUmg3Q25BN0hBVkx1STVaWE1EUVBDMlRGSVlhTVFkYjJZbERPMFp0dGpReVMtZzhjVk5PVW9WRVZ2WjFBYnNmbm5BWTZlRGE3NW8zTXVFZ0VHV3NSZlhhVTBoSEdkQjNWTDFXMG9rZVBncTJ5TGhsTXpz?oc=5",
+      "publishedAt": "2026-12-02T09:22:00+00:00"
     },
     {
-      "id": "77a90ef17c74b7fc",
-      "title": "The EABCC is celebrating its third anniversary!",
+      "id": "5d9a7496cbff5300",
+      "title": "Warren Buffett: America's cheerleader, from Coke to McDonald's",
+      "region": "Americas",
+      "source": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1VmUnR4LVNMZnhJMThIZi1Jb2hNYWM0cEVXLUF4ZWpXbmJBZXk0OVpfaTJKVHF1clg3ZUVmU0pKTjhtem9vbGxhZUVibEd1b2poZ0hBMFBpVFJHZXY5c29wQjJXTkE5OTVlTkg1ejhjaUFyVURrdHFuaTh5d21ORTVVUHIxWEdJcE5BVzRidTdoZUFs?oc=5",
+      "publishedAt": "2026-12-02T09:11:00+00:00"
+    },
+    {
+      "id": "d5efb777fb9ed347",
+      "title": "Crude Posts Back-to-Back Gains on Middle East Tension",
+      "region": "Middle East",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbVlpZnAybHVSc2FubFZDcXE2VkkwaWRUcXZaSnlWUzU0Nlp4YnFHdEtTaUlfYzlfVjZ1eTNIOEZsVGZsYlhiU0gzV25SZTFvRHgwQTE2cENhVHZpd19IcjFJU3JvLUUtUkZKNDVnM0h0SDQzVzY2cE1yNGVjRG44R1laRmx5OUt3VzNPTlRSZTc0d0RTT1VVel9hazVLQkFOWU1ORVBWcE8wRUxlTER6WHozOXMyLVE?oc=5",
+      "publishedAt": "2026-12-02T09:03:48+00:00"
+    },
+    {
+      "id": "16a3dc211db9307b",
+      "title": "Africa\u2019s new wealth landscape",
       "region": "Africa",
+      "source": "World Finance",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUFFpdUdhYWdYNnNUX050bzRHaDFmbk1Sb0NGaGo4U3o2X20zUDRkd2dIQ2hSeF85clRtUGJpMWJWelQ2TG83RUFsQWgwT3VNU0dfa2pzb0pYZlJoTkVxS1lSQ29iSy1HWVBHZE1vQUVCYW43LWNxTWJ0T0F3aW53Rg?oc=5",
+      "publishedAt": "2026-12-02T09:01:33+00:00"
+    },
+    {
+      "id": "1b18d92de29990b8",
+      "title": "How the Cartels Are Infiltrating Africa",
+      "region": "Africa",
+      "source": "Foreign Affairs",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVdXOTNrd2d1aWpvaE56VWZtS05URmdNWnZGODhUNjZqUTFkbGJYcFRMenhCY0NScG9icnMtTEJxclFQUVBOdGtOakZtd2xDa1lJekVmdWdLWEdIUXB3X1dVbzViR1lfWEM2NGVpN0xiMnN1U2o5dEpYME90ZnJmVlh5TFJ0a0tmVVdBdUJJUTU?oc=5",
+      "publishedAt": "2026-12-02T09:00:00+00:00"
+    },
+    {
+      "id": "7cbd2edc071f6b33",
+      "title": "Europe\u2019s Path to Peace With Russia",
+      "region": "Europe",
+      "source": "Foreign Affairs",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KQXBZazFuWnlpbGZNOUR0azIzTXRXbGw3dWFvVUlNeElPaHJnUnJtVzFnT0p0N2hmYmlSTy1CREJ3Ui1idW0yZVVnVG1LQWJicnhrTWJRNUVsOUVrSG9xOEV1YVhtdDBzR2R5UVI4bVJYWmF4cDI3YnZacTg?oc=5",
+      "publishedAt": "2026-12-02T09:00:00+00:00"
+    },
+    {
+      "id": "45d58a49b9c7e41d",
+      "title": "\u2018Africa will not import everything forever\u2019",
+      "region": "Africa",
+      "source": "Dialogue Earth",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTFdsR0N4YUtibXJSUUJuR3NqUUUydzRsbVhDemJkbE9GT1NOUHU1bWJxTkRmbkRjYl8yZ0ZUa3A0UXAwa0RfWGFaSm9RWVhnQ1oyQnkwZFRWLVJhYkx0UENaWGNGb3NLOTR4RjRWb1g1eXZmYVlJam16ZlhPR19RaA?oc=5",
+      "publishedAt": "2026-12-02T08:45:11+00:00"
+    },
+    {
+      "id": "965a8ce6d50a8f5f",
+      "title": "Why financial literacy matters for Europe\u2019s future",
+      "region": "Europe",
+      "source": "European Central Bank",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNalhsTEhZSkNMdmE1Z0VlWklNeVlDcng4cHoyUVNxdlhXeE13U0JadWJXeXZLa1VLUHZEM3h1QWdvYkFVZmJKbFBQUkZjVGJ1T3dzczJUOW0xNW5EYkJhY1c4ZmdIUERKY19XcEl4TVVvMkdta3NnZFVyaEZOTVFZbTBaTE9KZlBnclE?oc=5",
+      "publishedAt": "2026-12-02T08:40:22+00:00"
+    },
+    {
+      "id": "2f97298f467e3c91",
+      "title": "Industry experts warn of growing threats to innovative drug access in Europe",
+      "region": "Europe",
+      "source": "Pharmaceutical Technology",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2RBS1FzM0xVRTA2NjJ6dXh2RVZ3b2p0U3BCZjQ5cGdkbTFldmNjSTNYdmU2MXE4bmVjR0RmcWtrVWRoZ0FTcjJlaW83QVZuMTIyMGxzTFYzYm41WUxvTjRTNVVYZkxlUU10ZGl6dTFCOWwxVXpsd0hiMlJFWk9uZXBWaEJYWEJvX2pwMFF0UEJ3S0JkcmNTY05nbWktNEdWV0FDS19FZ0Vac0c2MkFPU1RLTmtWYjNwU3kzaDJwWnQtYzFZSUVz?oc=5",
+      "publishedAt": "2026-12-02T08:31:58+00:00"
+    },
+    {
+      "id": "1ef6f9ef76b5a69f",
+      "title": "El Ni\u00f1o impacts in Africa and the importance of equitable climate information and adaptation",
+      "region": "Africa",
+      "source": "Stockholm Environment Institute",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbjgyaW5PeWlIRlRPYlcxcTlNWlpsdTJRLXlFWDMyQmdMXzlXbjVZUXhFbEVlYlpQLTJ6OURWcXktbnUzMVVWY2xUbFR6ODM0TnhmNFpWR3NNQ1g4NEwwRmlyVzRfVzctSUp0M2pjLUZlckNPTjNBSFJuSk5XdG5IYXNUQm1KU0dBRDd2WmZqT3ktd1U5VHJ4ZA?oc=5",
+      "publishedAt": "2026-12-02T08:30:23+00:00"
+    },
+    {
+      "id": "cf013deb097ac56c",
+      "title": "Warren Buffett taught the power of patience in markets",
+      "region": "Asia",
+      "source": "Asia Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMGxtN1VnZnhpYTV4TFFNcnh6dGdpUnpYU3BWSmR2b0M3MThqQ3BmLTduLWlsYWxqMzdpb2xYV0MtUW9mODVYZEcwTi1yTVZ6NmRFNEtHWHRQdUFMN3dBeE9FYWUzTTRlYnMyZS1rYkh2Z2QzMGpJd29pY1R2QTZXd2hlSExJMGUyTDdCUHJB?oc=5",
+      "publishedAt": "2026-12-02T08:29:54+00:00"
+    },
+    {
+      "id": "f2be871bc256f468",
+      "title": "US to delay overhaul of military presence in Europe",
+      "region": "Europe",
+      "source": "POLITICO.eu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUhZdU11MTlWY1VkY1VhZVBBSWI3UjBZTTk3blhTc3oyMzBLeUtfTnRsU1MxQmM3ODVULW5HbHpacTZ5MElMdThrQ1R5cHNYOWN1MmUzVXRIa3NUZWlqUURFYmNpcDVBYU5UQTVmMktDOW9uc1IydXJZcDlUaTBFWVRXUEdtYWJOdm9Zeg?oc=5",
+      "publishedAt": "2026-12-02T08:22:07+00:00"
+    },
+    {
+      "id": "9c965f6bfc2c335d",
+      "title": "New Zealand survive Samoa scare, Cook Islands hold off Tonga; Crocs cruise",
+      "region": "Oceania",
       "source": "FIBA",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZHFzV1ctbTFMRzR0MDRiMVdpNjR4emstMDQ0TW9NTlhfQjV4U3NaUGl6SVRuM2l3WndORE9wbl9UWHFxMXhVMzRtd0dzbFA3R1Y5ZFlhN2FXeGlSR0dnQXlqNXU5X1ZybmhrQTR1VmNiX1lXTEsxdFN4c3lxbG1PY0hRWWVIaklFLTdoOVdzRHBITW1sd1FGajFKVm03UWQ4?oc=5",
-      "publishedAt": "2026-12-01T11:00:01+00:00"
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQlpMb0VoaGRSMnhCOWRSUnRTZU4wcURhTkk0d1dObzFtUU15ODE3c2VIOV9zX2dBa2NlQXVGdzVyam5RWGh0ZVYyZDVkM2JTd2R6bl9LeUY3WFJfSHY1TnNuSHRkU0o4RW1Ga05PMGQyQ1ZMbU9yU0JhdlliOTg2bk1RLXdNclp6RFBWeWlBRlA3TlBzQ0RwRTZjeU5TQ2pxVHZIWXdzV2MxRTlva1ZtcmRDeEloUXl2RUlNZk1zWllxZlBCTmtzY3ViakIyYlFQVkV0NHVhUm8?oc=5",
+      "publishedAt": "2026-12-02T08:15:34+00:00"
+    },
+    {
+      "id": "2b58ee2713f5f37b",
+      "title": "Why Batch Size Matters for Genomics Research in Asia Pacific",
+      "region": "Asia",
+      "source": "BioPharma APAC",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS2hhcGxEM1JjY0Fhc3kzNGRYSEZLT3ZiNmRtdTFJWHJyN1ZLTGdYVkxsQm02UC03WF9fWGdWU1NlMk1KVmQycFZ1OUlPcm5yM280Zktyc0JDV0dhSlhlWTRDaThONEVnakEwY2tZUWV1ZXp0T2FiVTlYd2pzclVrM0V0V3dremJvdDFpQ2dMOU51eWRzVlZuYVQzTXhYOUduZGpncHVxSjNPOHQ3V0I1ZjBHaU0?oc=5",
+      "publishedAt": "2026-12-02T08:09:42+00:00"
+    },
+    {
+      "id": "0cf5ac58a2cc837f",
+      "title": "Honda Plans to Export India-Made Electric SUV to Asia and Europe",
+      "region": "Asia",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONm8zXzFTVVQxRFg3Y3d5NXo2SkxiVXA0ZExCTk1acTlXRlJVb2JXR2dZZnFiNng5eHhGWUZBT1QwQktmMGotU0hiVWtZMU9fMGhMeDN4dDFNdnR1Y1dvUVNxU1UzY2JvRTJBM3A1V3NsbU5kWXFLdHR0TkVrZGgxR2RLVjFtM3dCUXBMZWUzdE5TX3NyRWxfZDJ6N09UMUVlVXByTkhxSEVsdk5hQldkMU5mSkVRZw?oc=5",
+      "publishedAt": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "id": "f00cb7ba1daf079b",
+      "title": "Bank of Korea\u2019s every move is now a bet on AI",
+      "region": "Asia",
+      "source": "Asia Times",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemxrSzk4SW9DcVpSOHlrelh2a212YXNJUS11cEVPNkFDaXNWa3VQdFoxTXRNc29vVVJDelM4aGVMb1d2QVpGRUVzRlNIT3NMTE1UanZLczZ4Q0RUM3c2Y1psSFdLc0Y4ZE9JME5ubVBJZG80NEttMHoyenc1Ul80Yg?oc=5",
+      "publishedAt": "2026-12-02T07:54:23+00:00"
+    },
+    {
+      "id": "b28ca990b3bc039f",
+      "title": "DSV and Cathay Cargo sign long-term SAF agreement to accelerate Asia\u2019s aviation decarbonisation",
+      "region": "Asia",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV0IyUzJhQnFVUENUUW9MVXE3YUl2NVJLbHhLcUNwbktfcUZXQXhaMzZwUkVFR0xYekJGQXk2RGs0cW9WMnE0RHhWenY4YlRaQ0hVLUgwUjNiVFViRUtKSkVMNEpnVjBYdVpTb2lKS1o0WEpGc1piZVlOazAwVEJtdUU4UldWd1gtV01KRVUyNzVSRnFqM1RaTmhjdUF3WFE4S3VhalFJTktfYVlCcXVqb0huVjlDMVY1a1ljSnFEOVpSbUFk?oc=5",
+      "publishedAt": "2026-12-02T07:52:10+00:00"
+    },
+    {
+      "id": "b6c5bda551a33b4b",
+      "title": "Africa: Watchlist 2027 \u2013 The dark horses, a new growth epicentre, and political ructions",
+      "region": "Africa",
+      "source": "Oxford Economics",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTTR5ZVNfS3dITUdQSnlwZG9vbUVrR0tUYnY3SGhpeXJWdU5ET1phM2dtcnVZZE1LbXZRT1dwVnNLeDdRNkdJYUFFNWdaV0Q2VEQ5SXA4c2RZa3NGVkhZTGZDZlpqcFAzb09iMlE2WngtUjRrTUVyT3BlRGhwSlhUelVTbXlTX21oQVRZNjRPT3VIbHM5bm5pcTVmaVRQVl94RGo5akNBa0VmZnBpc0RqellZWUF3UjJLeFliNDBoMXNuMTA?oc=5",
+      "publishedAt": "2026-12-02T07:41:15+00:00"
+    },
+    {
+      "id": "d6ce2f2ad0532cb8",
+      "title": "Morning update",
+      "region": "Middle East",
+      "source": "Middle East Eye",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaDJOcEN6VEtCZmtNUmhlSGhtdGw4Q0laYXRDcnJuNzNJOXRoRjZncDhJT1ViaWMtYmtQTl9NdUFhRHI3YjR6OXNlQVpvYS1wR3lpUS05UHlhTkdDbU1uSFNlaGdGdzR0YlhzYTlJWVFpUmM3T0pWekpYMEtxTEV3Zw?oc=5",
+      "publishedAt": "2026-12-02T07:38:00+00:00"
+    },
+    {
+      "id": "6cc989c11cf05d6b",
+      "title": "Everyone can break the Middle East, but who can rebuild it?",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeVdBVHRzMDluVHY4REM4ZzY3Rk54dGFsQVFLUWJVN054akNPdHFoU2daUzI3dmM2NlRJZDRoMXRUYVVPSUlEdnItSGJBZXo1T2Q4X1FBLWF4VzJsbGJBdnJ0R0dVeG1vZVpFRW5ld3ZINGFFQnZpVHotTTdEUjRRYUdReXhsVlUxbkJGRFViNHFYWkl6Q0lMQURVYm96ZW5pTFhLStIBqgFBVV95cUxPRUxzU1UwcUZ1NEx4X1RpSGU5VFNuTXUxN2VUbmx3a090NTUzd3JidXpYbmxTMUdzc1hTbFJTUU5veUhXVVl4MDNtYU5kS2VlenFGNm9IQlEwQ1R0WkkwanF5Wklhbzc2TnNQOXhRb0NXNjlLQWNFR3M0a3U4QXRCUlJlazFNMWhYU285WHo0Nl90UUFGZnpuRUl4a040d1c5VWExRFA1WnZEUQ?oc=5",
+      "publishedAt": "2026-12-02T07:20:38+00:00"
+    },
+    {
+      "id": "e0c062ce12a4b208",
+      "title": "Are young people in CEE and Asia partners in ambition?",
+      "region": "Asia",
+      "source": "Emerging Europe",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWFna2NtVm5udnFKUHQ3QnM5Q0t0LUJocmZlMjE5SGJPbW1obDRpV3d2Yk95dS1oTFBLM2xsdlJwNGpzY3ZyT2RRZ1kzQXZfbkh1cFRfMVdpY0l4S01hMGZBcTVtX1BuVm5jYndXNzRFN2Vjc1R1OEdfY2xtd0hvbUZnX0hXSDZ3c1E?oc=5",
+      "publishedAt": "2026-12-02T07:19:59+00:00"
+    },
+    {
+      "id": "dc90d86c1f29cf28",
+      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+      "region": "Africa",
+      "source": "Dark Reading",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2tQMGpKVi1VeFJRX01seml1RXdoMHM2dzk1ajF5ak1ubS1icjRiVnEtb2U4cm8tanAtYVlXSUlOWkNWQV9vanRlYndOaG5JbDVIS201YXBUcHRUc0dud1JWQVBCY3NmYnZ2amNQUkJlQ1EtSDV1ZGpJcTBjR21OTU1COUFPYVV3NUh6dmozb251enMyMi0yUUprdlRsM0FDLVJueDhOR01IVTdOWEF3bzdXYw?oc=5",
+      "publishedAt": "2026-12-02T07:01:46+00:00"
+    },
+    {
+      "id": "0b6bbeb08850384d",
+      "title": "Electric vehicles are now outselling gasoline cars in Europe",
+      "region": "Europe",
+      "source": "Grist",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcDRfUTQ3V2VZZ1NMRlZJMkl2YXFvWS0zTU1tMWhrNTZiOHd2WW9LRWFQdU5Rekxpa0pYS2F1M0tHWGhmc3B1VVN4QzlVTHFkVVdlZzZUWWM0Vmd4Z05XdE9zb0hPblcwY3VyZ2xZd3hoQ091MV8ya0VVZVo0bEVEbXp0NHlvSl9aXzBKOEtBYjB1cnRYcUQtOGxR?oc=5",
+      "publishedAt": "2026-12-02T07:00:32+00:00"
+    },
+    {
+      "id": "35fb8ba63f2c184d",
+      "title": "Europe\u2019s Planet A looks beyond climate tech with new $215M fund",
+      "region": "Europe",
+      "source": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR2MzaEM0MVUyWlBOYkFJRjVNLW1uZGlfWW5ub0lOQl85MFJoeG9CRVdvdWI4anI3Rmp5M1NMX1dlSmw3a01rOWs5NmZkR0hGX2d2eFZXS2lTRWFGQmxJOUo5MVVvMkZjVGNLRmhyUDVTVXI1YmQwTENkZTROSkpwRTctc1RlYzJBU3BOeTk2dnc3VWJDWkozcWRwWWo?oc=5",
+      "publishedAt": "2026-12-02T07:00:00+00:00"
+    },
+    {
+      "id": "3a0651d600f5d193",
+      "title": "Beagle sniffing out threats to America's food supply intercepts nearly 15,000 pounds of agricultural products",
+      "region": "Americas",
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVjRMSUVaX0YydmxNcEI3SU9DYTllc2duSHVIU1U0dDRkY1JfTnRqZUg2T2FYQmt5aVhMN3JOYmg0bFJMVEpqQ1Z6cGVLMUR3aGlrajRXaEtYMHF1Snh6TUJCQ3FtMXplU2trUzJlM0NhdjVvbUVXMlVPbmRwWnBWUkNzemV4cFgzTDhjWUJMcUJXTktFa3R4UTZLYkVWeU9CeVpCd0I3ekFkUE1seG9Qdno3RGhaWHZIXy1NR0E2eGNIeGRTTGlJ0gHMAUFVX3lxTE5xNE0tTEpwTVJZTy1ZQ1Z1ZVZDT1FaUkVMSVVDd0VBc3Vjd184YkxOZGUtVE5ReFF1bEpnbnN5NEVsM2tZYjFQbTg2NTlFYm1acTNFT0dmcnNFcnBYUDFfcFAxYkk1dFg4Z2xuekJVemduNVl4WHlsem9IX2VvMHBCMkJZZG1NVzhENDZTY1ZHVWZnaGlJemZEOXVqRnQwRlRqRlZDVmJsLWVVN1d5Z0NoM3poUWFRcUxoSVZQT19WX2JUcWIwcDVGOF9zeQ?oc=5",
+      "publishedAt": "2026-12-02T06:01:18+00:00"
+    },
+    {
+      "id": "1caa5eede45f3ce4",
+      "title": "Millions in Africa are still dying from HIV. Why? Because there is not enough profit in treating it | Owen Jones",
+      "region": "Africa",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDI2RU5WdjlXbEZuYXlQbnlzNzVPLWhkRW9FUlp2R05nLU1BcGJMSW1xUlpKZW5GYlpiRy1zZEJGOTFmUDFobV84dmJJanlfWUg4bTV1Y2xHUFRQY2JJWjJ1cTVCRXlBSGhaeThQRGJaZkt6WXRncjRSTkUwTElpcjh3NlNqdTZpWnhTR2pFZlREZ2RUOWd2NlFGTHlCVzRtNkJMTVJzdkFlWWEwSkE?oc=5",
+      "publishedAt": "2026-12-02T06:00:00+00:00"
+    },
+    {
+      "id": "8d169cc0000661f5",
+      "title": "The Bukeleization of the Americas",
+      "region": "Americas",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNExlV0F0WXpLTmZmZ2NzQ0lYNHV4RVJKZ011OFRGc1RCQ0twbEVwckIxWHVDc21LMVE0ZF9IbW5xVFBhMzg5NzF6dnpnVkszRk55dE9abXFOcklJNUx1clJ2cVg3a2xPRzFlMmRvTmtjQVZIcHdOdzNzMUVWQnI5bnN3?oc=5",
+      "publishedAt": "2026-12-02T05:51:00+00:00"
+    },
+    {
+      "id": "6d131164237c2529",
+      "title": "Watch: Trump says he and Eisenkot on 'same wavelength' on Iran",
+      "region": "Middle East",
+      "source": "Middle East Eye",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUxFR1ZyZHIxaGRrNm1QMXUxOVFrWTlURU9pWHJHcUJsekkxa01zNWdEMkt1dkwtUDZkVkQyVngxS2dHQUc1eXR4MnI0eEF1c1dkVGlWVkZzZ1JGWE96N21ZR0dPU3JmQ1JnMjBMQi12cjlKTG1vUGZEVV9iYUVCaUxjZjVHcUNrb0JyRXhCSEx2RTlKTlBSZkliU253RVdnUW1ybW54TXNkUVhpUTRz?oc=5",
+      "publishedAt": "2026-12-02T05:49:00+00:00"
+    },
+    {
+      "id": "57a38a904f28a741",
+      "title": "investingLive Asia-Pacific session wrap: Rising yields put Wall Street's recovery to the test",
+      "region": "Asia",
+      "source": "investingLive",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPck1Xc0RENmNueVVIX1lrQmxHdjN4U3RlT09leWtwTWdGdWVrYXptOWRtYkcwWG9KUnNjMWUxQWRkbXJJaVJ6R2tUeHVPNU84Y1FxdmdMN0NMa01NVDlfbG5pYXNkS2d2b1pLZFpaUVZZLVlYWU1yV1dvdTNDai13aVR5WVBNR0hrVTlob2JYTkhEZW9JcmZ5c1VEOGVzUURjX2JXMlFEY1cxUXpoYlVhdm11MWpFOXBaQjNkektrZjhIUQ?oc=5",
+      "publishedAt": "2026-12-02T05:23:33+00:00"
+    },
+    {
+      "id": "f3b7f4bb488b6410",
+      "title": "Watch Veolia CEO Sees Massive Asia Water Opportunity in AI",
+      "region": "Asia",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVk13d3Njd0w3ZS1RRmpMMlh1SHFQSlhLeXAwTDZGcnlwNU1kakRWQzlOVWRneFJ4WnVzamhUQkwwRDdYX3dxeElvMFdPRFZVYldfdEVlWHBDRFNRS1hYN2REWkwtM2NzQ3IzUkNhdUhlVHZ1X21GYzFFdXF4STZsMmVmMzh5TDdpelBmMjhtbDBkaEdFbkVwSnhWWWdxNzd4dWV1ZUgyazJ5ekE?oc=5",
+      "publishedAt": "2026-12-02T05:19:03+00:00"
+    },
+    {
+      "id": "5a0c74215f28c997",
+      "title": "UN investigation finds Israel committed war crimes in Lebanon",
+      "region": "Middle East",
+      "source": "Middle East Eye",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLXN0MmxBZEVIb2k5Y2JsZThLbnlhMmpvWkZraUg3ZTRJSmxjbHhIZ3JLV0JJdFVBSWF5LXdmTl9QSW5STERSbWtIS3U4UW94Q0JWc2JNVmxVc1p6WjlNNGM3eGFxYTR4aktlUU9hVVllOEwxamRCLTh4X0ZobVRLRkhPNksyd3ViQUN3X0RtRmFNSTlMTE1VUE5zQnBHNnNMVkcyUi1OZi1pb20xdXVEd1lfZm84UQ?oc=5",
+      "publishedAt": "2026-12-02T04:52:00+00:00"
+    },
+    {
+      "id": "f479cb74f7938aa3",
+      "title": "Employers across Asia strengthen capacity to respond to trade-related labour requirements",
+      "region": "Asia",
+      "source": "International Labour Organization",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXByeVJ4TkNLWDJhYUFPYUJMUVNrbS1BUHpOU2xwNktvT2dVNy1JS2hTV09pNjVmekVLbnljX0dkSGtrQmZVOW03WXUyb2lRckZOTlpXVmFBRF9VNU9pZm5NWUFUUjYtRm92dTBvcmdpdERtTENmM3J4Z3VuLURxTWo4VVpNRDhHbVc4S25OWUptX3dWLVAxaUFGaGxyZ2xEdmNraGN5NA?oc=5",
+      "publishedAt": "2026-12-02T04:50:31+00:00"
+    },
+    {
+      "id": "81ee3692e659a673",
+      "title": "Hapag-Lloyd announces rate hike from India, Middle East to North America",
+      "region": "Middle East",
+      "source": "ICIS",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNkgyaFF5b0M4MXdOR05kQm5MUlR2aE55T1dqbXBneG03bEFCdl9MRWlsU0Q4UElkLXVGeEpGVmg0cWJDVk9SSzl6MUdRTDRXa2NIZ1ZqaVo4WFdobDZpd2k2eUF1YTVkU1RQV3ZEcVYtSDdnQUtjWU8ySGoyaGhxMEJCX0h3NkgzMTRFT0pnVndoZ3lvSU1zZFdUNnlQQXNGUUlPNnctQmRDNngyQ3JLUzZsQXNDcUJBYkp0RkRNbzFXX0g2NFlkQUJaNTdXX1o1?oc=5",
+      "publishedAt": "2026-12-02T04:28:18+00:00"
+    },
+    {
+      "id": "42e25baf530de8f9",
+      "title": "Japan creates Pacific Islands policy division \u2014 The Japan Times",
+      "region": "Oceania",
+      "source": "UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR056RDd6MTRFM19ScURRX0c1ODlrN1lWVVJ5ZzM5WURESjlUUTFUeGQ5TXM4bEtnTnAwbkJIeWxWRDdTSS0yeWF1ZTRhWGxZMHhrT0RSeHFES0g4S09UcVFJeF9aNFBIUTA0T2p1RkdGbF9sM1VmMDFBVFhYakx6dzlmQm9EZkVnVzJULXJGSmo1ekE5bktDMUp3aFZkMlBGRlFlOHZ6enFabnBTdU1PRURzSjd0QQ?oc=5",
+      "publishedAt": "2026-12-02T03:58:50+00:00"
+    },
+    {
+      "id": "7bbeac5e6b8cf002",
+      "title": "Foreign Ministry creates Pacific islands policy division",
+      "region": "Oceania",
+      "source": "The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNem1mRGxTNnpza0s2VHZoMkw4SVFpT29kdGRoVVRVRnlrb2VTUXB4am5WQWpLeUNiYTFMMHJ4a01nMDQxU2RCRFpkN2JBTjZtR3Q1YkM3bXRZUlN0c0R1NlRIYjJKazhTYjhtb2RDbWpCSHU4MS1zN3hNeDVxaXREdlhjN0JaWTRrSTZmTWhqRWhTOUxORk43eA?oc=5",
+      "publishedAt": "2026-12-02T03:34:00+00:00"
+    },
+    {
+      "id": "e3d55473a25e60de",
+      "title": "The US Fed\u2019s grip on Asia is slipping",
+      "region": "Asia",
+      "source": "Asia Times",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XZUFuMVotMzVJc3kzSEItamZHSllLX05MNDlGZ2dWOXRreVdWRlhRWWtEc0NBYUcwZm1pVUVVYm9menVUU2FYTi02UDE4Ym41SUZ3SVlaZzFVOUR6eFNVWnYtN196WWdNU2pUcWVaU0w5ajMtcnc?oc=5",
+      "publishedAt": "2026-12-02T03:32:04+00:00"
+    },
+    {
+      "id": "fd726594dd33d562",
+      "title": "Christmas markets and holiday crowds could be terror targets across Europe, UK officials warn",
+      "region": "Europe",
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS2VzcmxJYnBYalNETllMNHB2Y2h2cUtNWUU5bjZoSkZPU0ttQ2ZoQjBrUXRDaGVFMjIxbElQeGViOC1jMjUtQW9DQTc1emlxVXJ6S1BxQkFBS0VOTzF5Q0xNU3duMWpmU2FPMFBHRHJ4WHNNemc2T01hYTJ1QThVXzlpRTVKb3RkbjJEcEJXcktLdWxMY1ozZTNCTkU3YmRmeTZqcNIBqgFBVV95cUxPRDdLbU5Bc2JxUGFnWWREOUZscWwyckpybnZBYlhlMWZxemd0OG9iMXMxN2JlREdPYVZQT1dNaDczR3V5dXBqMnlsaHRfdndQeEJydHUteGFXWjZsWmM5NTBxNXhJeGJjblNGT2FMSzRnTHR5Szh1Mm56STJ3M3cxbjA5LU9BN2MwSWk2WjhwdXE4VWZ0YXJXVUdCNFc1cDhfQ0xWYkFXS1hqZw?oc=5",
+      "publishedAt": "2026-12-02T02:21:39+00:00"
+    },
+    {
+      "id": "88e79f43f0c2f60d",
+      "title": "IFJBlog: The Dark Side of Labour Mobility Schemes: Protecting Workers in Australia and the Pacific",
+      "region": "Oceania",
+      "source": "International Federation of Journalists - IFJ",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNU2ppWG8zd0xETldRd0NnZ1lHSUN5ajA4TS15VHpfZ0lHd2NkTnJoM3YwZ0hhZWR1ZmE0M1Fldk5nbmZLZUFTS25Ic2FRekZiVFk0eDQyWEhPc200VHhIV0FjLXJRM1NHVDA4WE42YzZnelZ3dkNjNmdUbEFUcmxsbTRLdjJoR0trckRrcUVrdU4wLTdVbzhrUFc4dVJFdkYwQmZQQm5Qc3BmT3pxMDBaQlA0RUlrdXhVNWdtcEJNVVJEZlgzUE1hWXZkbFZubjJlckRTOXFYLU05d3ljdlVtS0gxVVJ3U0RnZF9PWGh0WVlqdXNITGhCWmtCN1N1TU45X2dOdlItRi1iWnRpbmVHZ0ZoRlZ0ME5vc0R0X0Y0bw?oc=5",
+      "publishedAt": "2026-12-02T02:17:57+00:00"
+    },
+    {
+      "id": "2b9d7d6f0db7397e",
+      "title": "U.S. population could shrink this year for the first time in more than a century",
+      "region": "Americas",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DWXlQbjJZYVNoRXFCeGJvS3I2SWdHaXowN2ZELTZ5OTVNa0t3U1VqWHVQOGV3YzF5V05hZU9oYjZuTFVlTjJRZGhNUVFYWlI4eGdtY1M4NkxEem9DQzBIeEh5NU50Y1V4YVNPTmp1THNNTkE2c3NlNndycw?oc=5",
+      "publishedAt": "2026-12-02T02:15:32+00:00"
+    },
+    {
+      "id": "02d27158373f7591",
+      "title": "Pacific Islands drought deepens as El Nino pushes island communities to the brink",
+      "region": "Oceania",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMXZDbUdkTkZ3RkItei1UYkVabnQyWWdmV3VQTmU5ZzV0VEwzQlo2Z0M4SjZSRnB4U3I3cnRnUVg1QU9xX1Z3c2lKb3pNWGtLdmlVZ2x4ZGdOaXJOTUozazBWRzRaaDVfTC1fVHEyRmR0WGNPUzlQTHJkVjlTNmNmRWphSnNLTDh5YzJndHcxVzhVazNJU1RfNXkxLUJienNBNTIxOUg1RUVXZjlpZDMtaGZPTFJjZzFVVkNQb21qU0xQMVVvLVpN?oc=5",
+      "publishedAt": "2026-12-02T02:03:00+00:00"
+    },
+    {
+      "id": "de10a1fdcd1ac3c6",
+      "title": "EU and New Zealand deepen security and trade ties amid global challenges",
+      "region": "Oceania",
+      "source": "The Brussels Times",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbEhpR3JDNjRKVnI2R2J2RDg1TWhZT1BUWnd5cVVpcjYtcmhlQkJjVFZxU1h3MTlnRTd4Xy1fWWVURER6Wmk1RVRQN0t2U2RFWHJrb0ZxY2FjczI4RDZBWXdBMzk5UG9QSmJ0REc0THRCenlsRWh4R2ozaTByNEpOTU9td2JaX0RNQ1VHX1E1UlNQenJzYUJ6MDBCYkRXeHUxRklveVZzYVVjeDJOYkI4?oc=5",
+      "publishedAt": "2026-12-02T00:51:37+00:00"
+    },
+    {
+      "id": "8a232ca71a030692",
+      "title": "Asia Specific | Has Australia outplayed China in the Pacific?",
+      "region": "Oceania",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0M3dFMHVCMnFLNG9sUWRicjUtYjQybjRaQ1Z5NkV1X28xd2x3dmRvNW1MbWM5Q0p0aUhObmU0S2VXSndoUm9jZUd1VkYtYU9q?oc=5",
+      "publishedAt": "2026-12-02T00:18:16+00:00"
+    },
+    {
+      "id": "ed1511ad851df24b",
+      "title": "Warren Buffett was America\u2019s greatest investor",
+      "region": "Americas",
+      "source": "The Economist",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOWR5VFF6NlRxcDhpZkpXWUhHRkxwZThhZW5CZjlSMFFaSWZDbGIyQ3B3YUtPSGpBNVNIUHJQNEpUNHhpdjdLLUxRdFh5ZDkwb0VxbnIycjVwcGUwSjF2ZUNsVkxnOGdiUDJ1bFFYQ0xhZzdXNHZBS2cyczRyUGl1UTJqNWtWb2RrdEZJNTNnYjNEZTZ0c2c?oc=5",
+      "publishedAt": "2026-12-01T23:59:38+00:00"
+    },
+    {
+      "id": "f7dd6e26d0b14be5",
+      "title": "A look at the far right in Europe, ahead of consequential 2027 elections",
+      "region": "Europe",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRVBqWUM3Y3FaM0wzYmUwZk1yNVZsbm5Yem45bkxIc0xEMk54dzE1WnkyWEg4STcxU2NtWW5rRndMZTJhcGc1MjliemJsaGxXb25ibjkyX2VFNnhlcHVCbEQyLXNkN3ZrNExIYWppSGZoMl9DWEVFbUY4Sjl2aTlvdmVsR2ZWLXdBN0Y2OER6NDVUOUwtTXljbGw4ZE9CZDdwcGhvbDlSZWFUMmF1azRHOTZVREFoTW8?oc=5",
+      "publishedAt": "2026-12-01T23:52:18+00:00"
+    },
+    {
+      "id": "2362b429ce25f2c2",
+      "title": "Oil Futures Pick Up as Middle East Tensions Persist",
+      "region": "Middle East",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT2lmRnNkZk4xMmU5a3lHTWEwV3JfZ2pfUW55aTJUNi04clZpa2E4dDJacWRnQVRjMzRFX3FfSFA1c203SFhvd0tHOTZWTUloNmhtTm91QS1raEwwNWJKaUpaZktCbGlFRzRlMXA1ZTFUVHZKWGMxVWswU0JyUWRSNEtxSFBBUnN2ZGxfazFpTEw2QkJpUC1WUHJ5TnRxaFVSa0VZaFJodmZrUkJZNXY0OEVsYXNGek4wTHp2OEczai0?oc=5",
+      "publishedAt": "2026-12-01T23:33:17+00:00"
+    },
+    {
+      "id": "4d1d724e1fb6bf06",
+      "title": "Australia-Solomons treaty good but save the victory lap for later",
+      "region": "Oceania",
+      "source": "Asia Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajRJSVh5eFpxZHUyS0M0UUdZN2F6a0g5bVd1MTd6UTNJN1dlSE5YYVRYbU02UGVNTldRUmthdklaMm14dHZ6UFpZcTE5TV81UXhiSzZxbk4zRGVhN3A5U05xektmYTItS3NVbC1HSTJrOXVieGNTSmZWRVpUbTFBX01HdTh6aEI1QlRXcW5DMnltOW5YVG1zSkh6cHc?oc=5",
+      "publishedAt": "2026-12-01T23:04:58+00:00"
+    },
+    {
+      "id": "3efe3f07d1d1023b",
+      "title": "Aurionpro forms strategic alliance with Samvad Consulting to drive growth across ANZ and Pacific markets",
+      "region": "Oceania",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORF9jTnN3Yjl4NWVFN2k5QnBBc1RkRVMxdVJYX1hDODVMV2FlS2FSV0huZVNUWUVTVjkxOFV6SkYtTlBYdnI5T2VoTktWS2RWeXBGZWdWOXRLTXY0dGpTUnVnZGhOM2E5b1VGS2hUQlpSZkJCRF8xTWZEV3pLR2pLSlExbERZQkIwRmRMWVVfWlBLYWNmNWVaUjVYc2RYVjFoSk5pcUhyb1A0Z2hNQlZZbkVCcVJ0MkVLUkRaN2Y0dFNSb3dlMnlJYjJBYkgwVW41SWFUN0xCaUlGOUU1akw3cWtiRVhFeGRlS0xmLXFLaWR2bzMwcl9oag?oc=5",
+      "publishedAt": "2026-12-01T23:00:00+00:00"
+    },
+    {
+      "id": "66e6dde54f6a0d3b",
+      "title": "Opinion | Trump Makes a Strategic Play for Central Asia",
+      "region": "Asia",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWWFCQ0RER1FVWDFMS1BxaVlubHNTR2NDamdCTXdxWkIxMXdaVU9EZUdnRUtHUzFjbWUzaVhqNHgxeXZfZVh5Z1BmZUlCc2lNcjJudTZPMmhLVjBPU3VZSEV3V1JkRzROdEx2V3F3VXhoLVlVN2dZcUwxclQ5M3YtVWpOaUdUaWdNTFE?oc=5",
+      "publishedAt": "2026-12-01T22:21:00+00:00"
+    },
+    {
+      "id": "ba6312e970924197",
+      "title": "A pope of the Americas: Leo and Peru",
+      "region": "Americas",
+      "source": "America Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaE1QaHJVUWNNWmRRRlhzQmhRMjNMUEdJaWFncjhsMGRqbGhVS1JCYXdNQjQ1dTZKSU9hMEd5QjNZbjlWalRjVzBZeE10SGE5aTk3VkJPOFlhQVp6YXBzZVFBRXZtaDdZYURjYkxmTElwelBySDZ1U2prZkk0eHd1dW41RU1UNUlfeUxOUzRrejE3d0U?oc=5",
+      "publishedAt": "2026-12-01T21:56:57+00:00"
+    },
+    {
+      "id": "d9af8b08c7ebb9f1",
+      "title": "America\u2019s Cup: Naples\u2019 toxic controversy",
+      "region": "Americas",
+      "source": "Scuttlebutt Sailing News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQakU1VXZ1MUZ1SmpkbEVtRkdiVGtuZm5UcFRZN2hTcS1RZ1h4eUJ6YUVUajd1TFpaOE9RSWoyNEdsbHE3WmJDYmZHVmkyM3FrR1BtTjJEck5kcVV3eVdyZEhVMHlteVhLcVp1NWp2RUZlUXZDd1RwaHZYdW91M1ZTNnhGV3NQZ1ZmS2lzag?oc=5",
+      "publishedAt": "2026-12-01T21:30:23+00:00"
+    },
+    {
+      "id": "16a1fc09332da211",
+      "title": "Khaya v Cook County: The Framers Could Not Have Imagined America\u2019s Mass Shootings Crisis",
+      "region": "Americas",
+      "source": "Balls and Strikes",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0dGUW56QjJLazBsX0NRbzNTWk93ekNwQjh6Z3JGTUlEa2hxekR6cW9tNDd5MjJvbC10cjZtOWc1WERMS2d6bjhXTmJTb1dlTnVVOUxQc0JNSjZOZnhWdHNkZTh5LXFHVThvWkhIOXpWQndoalJaaFVyWEpOZ2xuVnFwZVhlakNoeVo0?oc=5",
+      "publishedAt": "2026-12-01T21:13:40+00:00"
+    },
+    {
+      "id": "fe43cc8e5f75036a",
+      "title": "Oil Futures Gain as Market Adds Back Middle East Risk Premium",
+      "region": "Middle East",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFJjU0hoM3FjSUxXZWpodnVNbi15TXIwQzBTd2VEQnFBSGxoVTNXbDNidGk2X3hiOVdlM0Y4cE4yWW1ZS29lM3p3WnphVG1GMjFXSm5JM25ieXlnNU5zQjNHeVVPakUzWWg5bGo4LUl2OEZlajZXTVFjS2xRclJINGJZUEN0aWpXYkh1X3oxS2I4dmJYLVpiQjdOS0NTcEU?oc=5",
+      "publishedAt": "2026-12-01T21:10:00+00:00"
+    },
+    {
+      "id": "6e2da21faa398e59",
+      "title": "Today's top news: DiCarlo on the Awake at Night podcast, Central Asia, Yemen and Libya",
+      "region": "Asia",
+      "source": "DPPA",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUkxtSjA1dl9vTVEzU25DX09qMnhvYVdud0tEVXZOanBPX3REQTBPazBWVDYzZXlTeFgtazVzSkozSGZMUUZoOEFxOS1rQlNvWm1QVjJSU01qc3hDZWVvTE5CTE5ZQmJvaDZkdzhYajJfTklOdzNsYWFXc0xDT3B0NFpWVW5sa2ZSbW9yLTZZZkhUMUpOVGh4V3JvWWhLQTNfZy1JdmEyUUJGbGxOU1pB?oc=5",
+      "publishedAt": "2026-12-01T20:42:37+00:00"
+    },
+    {
+      "id": "e941d044f20eec2a",
+      "title": "Oil Futures Rise as Middle East Tensions Persist",
+      "region": "Middle East",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1pWR1E0d2gxc0RKc3F3SlhDd1Znd1NvX255emVDYkNaY2NVdzBrSDI4ZEN0aGZLRlZKanN3ZEVrT3RWbGZ5b0hqVnJGVHRZbU5FdWVDZ0VScmN1LUJESGNhV2xmbHNoek5FMHVPbDMzR2tMRFpERERLOVRHMzJDYTF2TFM2X2RBeDVqQnNQS0xRbWJBZzcyRGtYLUZUS3NHLXVTbjU0czA1MEU3YW9HeFIyZ3pXdVpDaTVYNWV3TQ?oc=5",
+      "publishedAt": "2026-12-01T20:30:00+00:00"
+    },
+    {
+      "id": "838e6ad2b401d2f1",
+      "title": "Nvidia CEO faces US congress as chipmaker expands in Middle East",
+      "region": "Middle East",
+      "source": "Al-Monitor",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMjJrOG55a2pqTGZ5MTFObnZRQWEyQXVzRW10aGp3TEFfWV9leElvQ3BNUmlvdTBrMzFCbF9WUFVrbmo0Tm5hbXotb2kwVzZaekRUSkhXak5FMUtkX0N1ZzlzZ0Jrcm8yV0FXVl9FNXVjazlielVreV9NLVVnajkyQ1NNWldsSFFvSHp6eGZKVTkwV0lsUWFicG80QVVUUWhrblhtWEVR?oc=5",
+      "publishedAt": "2026-12-01T20:01:36+00:00"
+    },
+    {
+      "id": "6aea25209e15032d",
+      "title": "Building a family-friendly early childhood development ecosystem in South Africa",
+      "region": "Africa",
+      "source": "Brookings",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd1BBdElIUHZZSjMtNk1fMTlWbVNtcmtLekZqbEt6cWRQVWhtZEpQWmI0cHJiR3BPdF80UjBwY3FOeDVrc0VBcDNHU0h1OUtkU1F6eHZqUU5wYUxXQ0ZmR29od3QteUo5QmJCWXc0Q2ZyM0pScGY4Z1gwOVBrc0ZucW9udVZ4SS1pOUphd1lnNWxvaVZQUWIyR0ctNGFkLWNkbVB3dnVhTmJFVl9DNlhsdnZkMUxLMEE?oc=5",
+      "publishedAt": "2026-12-01T19:28:34+00:00"
+    },
+    {
+      "id": "03d9b5c4ed62dabe",
+      "title": "America\u2019s 21st-Century Mortality Paradox\u2014Part II",
+      "region": "Americas",
+      "source": "American Enterprise Institute - AEI",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUxDS0lpX2VEQkZMT1FNcVBWTkE3b1NqOWI0LVFZQTdmTEdVUHRUQmpiYUdPYnpTOTFQWUZxTG5HVzl6SU12clc4eFNyWV9lYWV4Q2pKeWFwazdhTENiUjNBcmtfV3BpZkZrRWhjSnpnRl9YQzdVd1pOX3ZIQUVNakdGaklsRXBCWWpvRjRqRDF3SkR1VGNzSWRVQQ?oc=5",
+      "publishedAt": "2026-12-01T18:47:56+00:00"
+    },
+    {
+      "id": "ea36b05888ad76a2",
+      "title": "Houlihan Investigates Head of Special Situations in Middle East",
+      "region": "Middle East",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN0pFR1VoWDZOSVE2MFFYSGRpZmZXbmpFYWFRbWF1UFNQMUFiME5fQnZ3RFFTd3BEQ0VMMkFuSEZUY29iZFkzRUdVS0RtTkhsWlIzWHVSZG9kamVYRDc0dGhtb3ZJTFhqY0J4UnJkSUtBYWxVbzRhTDV0OGwwdUR6Y3h6UzF5QkFkN1h6SF9kWW9PRTAtQjJVOWNsS1R6cGU0THhwQmgtLVlDNTZfS2JRUDMtb1c?oc=5",
+      "publishedAt": "2026-12-01T18:39:29+00:00"
+    },
+    {
+      "id": "4e65e3d78cfa4eb3",
+      "title": "Tesla registrations rise across Europe in November, Norway bucks trend",
+      "region": "Europe",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT3BJNnJfQmdPaGx3NEFtdF9yMUVBS0JZRDQxMXlmdEFzb05tdlk3OHdGYzBsSWVBUDc4V05yNkpCTl85cEoxbDI5ZUNVV3FqeUdYN3dxZnpOQUxnMDU5VDUtbm90TXdiUmpSaEVkUGI1SlYxN0ZFWEtaZV9NUmdQSzdSQjNhMlNWTldybFg4X1RHeFdlX29KTU82U1paSkRYRi1pX1o2NjB0TzBZVWloRmVWbUQta2g5aEpIbERFLTlXSGFkcDB5aXBGN0xOVDlpUEJrNw?oc=5",
+      "publishedAt": "2026-12-01T18:08:47+00:00"
+    },
+    {
+      "id": "a7511af685c06039",
+      "title": "UNOCA (Central Africa) , December 2026 Monthly Forecast",
+      "region": "Africa",
+      "source": "Security Council Report",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbmJsWDk1S2N1c3dOcHZYNndNSEtseGZXcmVBN3VCa0I5X3RlSTBpMkVzU3VhVWpXWXdfZS1Vb1VJdG45dnN5aUZ1MVpRZWM2NlQ1aE9Sbm1YZnpwT1RwRjcxdmJBVWhVMnlDcUxYMzVweVN0ZU9LaHJXdFlTZ0ZuYk9WVFZFREFScjlINGNNMjl4VEFv?oc=5",
+      "publishedAt": "2026-12-01T18:05:12+00:00"
+    },
+    {
+      "id": "0f791dd206061f0a",
+      "title": "The Line\u2014First Ascent of Duality of Man, America\u2019s First 5.15d",
+      "region": "Americas",
+      "source": "American Alpine Club",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdEI0eEFYZHF1SEw0OFB2Vms5WC1yVWtyd3JrMHJiVXhNbDlYNWVjYURIOEpzeFAyQTZoSDJNYmtHaDNaTXprZ3ZXUmxJVnZfRzM3ZjRvc1NQT3puWnJfNmpNV2VuaFpoRHc2a3JrV0pmSkNrVnZXajFXbjFfVHNDb255WjZDbF9rTjFzd1RtZGxwd1Y0Q0ZqV3N6V3V2b3h2T3c?oc=5",
+      "publishedAt": "2026-12-01T18:00:11+00:00"
+    },
+    {
+      "id": "baa5cb9e700a358e",
+      "title": "Ford GT41 Hypecar: A New Chapter for America's Race Team",
+      "region": "Americas",
+      "source": "Ford From the Road",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVDZ0Z3IxUkRBcUNocC1USlI3TERzQmpzTnc3a2g2VURabnVqRHl6NTRCRkctNTRTRFhFWFhpenBERVo0V1R5d1hXSjZCc0JiT2NuZmJlclFDRVE5bW11UWd0N1dzSEJVTmNVQ3pJTmVwRWMydXVPYzhMUHBEazdDUmo3WXZWZnBvX1MxSkItNA?oc=5",
+      "publishedAt": "2026-12-01T16:18:16+00:00"
+    },
+    {
+      "id": "1cbaa57afb9f2276",
+      "title": "China 2027: What to Watch",
+      "region": "Asia",
+      "source": "Asia Society",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGVW13eWtTZXJaaFdtcloxUWV1QlBvZE5DSEJINmpzWjRCRTdyem1YVVprTG9lRTlEOEU3OXI4WUtJRDBLeHI5YjVRUW9DWDZELWExNjVOQ18wcWEyaXZtcUx4ZnlUWDkxV1U5NTRYaw?oc=5",
+      "publishedAt": "2026-12-01T15:20:47+00:00"
+    },
+    {
+      "id": "115cd59c547db4f4",
+      "title": "Solomon Islands Ditches China Pact for Australia",
+      "region": "Oceania",
+      "source": "https://globalpost.com/",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX21qZTNGc25TcWpTWWFIU190VFNFSXZZem1KTTE0WXFubGx4aXNNbUJmajN0WEhkMmNzS3NnQmYwbEZjRURaVlFnR1JZTTlGNDJyWXR0aEFVLU1EaThDTEg2R21DX2V2NGlXSThuNU5OVlJtQ2dOVkJWb3F2VDJLeHRpTUxvX2s?oc=5",
+      "publishedAt": "2026-12-01T12:27:32+00:00"
     },
     {
       "id": "0dd5e673c3f216d9",
@@ -83,436 +699,12 @@ window.INSIDE_MAURITIUS_WORLD_NEWS = {
       "publishedAt": "2026-12-01T10:53:06+00:00"
     },
     {
-      "id": "40849e41695ea598",
-      "title": "Crude oil is caught between Middle East tensions and weakening demand risks",
-      "region": "Middle East",
-      "source": "investingLive",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGU4RGpjeU9UYkhmNnFxelRDbkszQ3VqLW9YN21tX1I5UFNNd1FkX2VfQlVfN0xvZzBIaWpDTkRPY3prNEh6ZzQ2OHdscXJsZVF4WE9CN2xmVmpWTURKSXh5N1htMkZ5M3lZamR0Z0FlUmhuMU15RVJkOXNaUmhtanBTY01ETEpmcWtSWGMtZ3hxXzdEVTJ2UjE3UGlTTWhjTDQ5SGNBRERQZks2b284ZEprdjg?oc=5",
-      "publishedAt": "2026-12-01T10:45:16+00:00"
-    },
-    {
-      "id": "2a7a72560fa1eba9",
-      "title": "Three in four Asia Pacific hotel operators expect revenue growth in 2027, less optimistic on profit",
-      "region": "Asia",
-      "source": "Hospitality Net",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdHBTY0NnTzU3RXJOYW10b0JGeXpTTktUaVRvR2J2LVMta3drQ0VWS3NYVHR0aVZSWG9rUERBczV3bnV2dDctTGx6bnV0WlhQRzRMcHpkUEVLRHItX05ldzlpQUxfS1ZNaTBVZG9LczZoeGxrM3FUQnZmOHVWNFRZUDVoTTRmR3JRc3h0cmpzZ0pTRG9tXzRneXB4RlRpczdZZk1jZ2VMYURVRnktNDQzMUNoQldSRnVNeFQtVHpHeU45MFlxZlJIcF92My1ycEd1MVkzNmtRTFc4Zw?oc=5",
-      "publishedAt": "2026-12-01T10:34:58+00:00"
-    },
-    {
-      "id": "6b77f82334eca8aa",
-      "title": "'Tons around': Huntsman spiders likely established in North Island city",
-      "region": "Oceania",
-      "source": "1News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbG10TGhnNnRJY1BTYkZtd2xFbTZZRHZYVU82RFFGVU9wazFHRjZTaE5mSHFEWTlFVjhnTzNsaEgzOGU0X0l5WnMxUEhLelFzWFJrV0wtcFZtVGJNYVFJOXVBZ21CU1RQZFBVUThfVDkyRjkxT3ZpSlVpSV9nZzZVbGJYeGNjRjUzQW85RF9vTWRycjBzYk0tY013WjdqczFodkUwWUtuOA?oc=5",
-      "publishedAt": "2026-12-01T10:28:12+00:00"
-    },
-    {
-      "id": "2a2a3305109b143a",
-      "title": "Space, robots, and semiconductors: Takeaways from the GCV Asia Congress",
-      "region": "Asia",
-      "source": "Global Venturing",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1RjRjQ5a1U3bjdlSklManMwOVRhOHF6eGVMcVFnSEtQVDVidE84eUJEclctTjkzZ0YyalRfTXh5Z19DZHdGWm5GRmpNYkpuRktSc3NXaGVDYk5FS2pXVkJSR1ZMb3FHSTE5bERZa3NIb1N3NUg2UGVrVnNTM1BzeklDNVlyU3pTb3BsQi1WenNOd244Vkg5RU00N2JzSjVISncxS3NZeGw2WkhmcjdKNTVR?oc=5",
-      "publishedAt": "2026-12-01T10:23:37+00:00"
-    },
-    {
-      "id": "7bba5643e1170d87",
-      "title": "THE TEAM BEHIND THE TEAM: THE UNSUNG HEROES OF THE AMERICA\u2019S CUP",
-      "region": "Americas",
-      "source": "Louis Vuitton 38th America\u2019s Cup",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTVZTkdpVnFDUTRYd1l0THFpVkxSNmlBTXpFVlhSZ2ZQUFdiMjdWd2tCQldyanJfc2t2ZGZONzZydnl5ZGg1dlIzdnUtanJpSXFaWmctbnJyUXluT3FpR3p3YUd3RFZOdmR5Y180enV6MmlLcHAwNTBBRkdQZ0lNWWpwNzg4ZHBfOVotQ2lnZ29wRHBMMHJRM1lGOUJ5N1pYSHc?oc=5",
-      "publishedAt": "2026-12-01T10:13:14+00:00"
-    },
-    {
-      "id": "486ee2e3bde17d97",
-      "title": "Predicting the Rain Is Not Enough: How AI Can Help Africa\u2019s Farmers and Governments Navigate Climate Uncertainty",
-      "region": "Africa",
-      "source": "Microsoft Source",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMG9DMnVhS09xWmJCamdNTzNESzlqNmV6RnRzR0kwOHZQTEF3TmI3cm4xUjFzX0VXQl9RTTd3RTlQdDlXd3gtQVYzSGdHWWdaU3hEQktpZVhBRGR5VnJHTWpFQWowWEdETlNLVk9BQzhYVnM3ZFR1a192UTVqQjB6MlZyb00tOXQ1dmt1NzdOQl9QMUNQWnE5Y2t0bDVIVDdoUHNxTXBEbTA0VVJrdEE5MXhqak5wbmRIWGpUNHZyVkI1bmdpZi1PdmREamZOaGtuSTVtUnhXODk5OVp5cGstYVl6cUs3STF0SnJiYnRvVV8?oc=5",
-      "publishedAt": "2026-12-01T09:59:25+00:00"
-    },
-    {
-      "id": "26b6baf83481a784",
-      "title": "Lion's Mane From South Africa: Why Mushroom Origin Now Matters",
-      "region": "Africa",
-      "source": "MycoStories",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONDdUejdLV3FMWVZOS0xtbW1taTQtQUVLUDVRaEFubzJHUDRLOWFmSlFrYTBzVy1jc3hSa0M5TkZTWU9uakFRQUI2VFhmbDJzUmwyMWlaNUl1bEJLWFowSEVwUUFpRjhHNDFrZkR4X0FYNVd6MFkwcG1YZXZsUEZ5NlZRRklMTm0wWkhMQ2d4ZlVmb0NqWC0xa0RR?oc=5",
-      "publishedAt": "2026-12-01T09:45:31+00:00"
-    },
-    {
-      "id": "c58e0a1a669b945d",
-      "title": "Christina Markus Lassen, Permanent Representative of Denmark to the United Nations \u2014 Statement at the UN Security Council on the Situation in the Middle East",
-      "region": "Middle East",
-      "source": "The America Times",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOaHR4X0V6eG5VVWQ3dG82NjVHSmxCMC10cXZBa2ZVLWJLTjhaYWdGQWdjWUUyNnRhajVmWW45WW9fWlNJWHYwMUV0cFoxc2NKaGlieFlKbi1Fd2Rnb0pDaElvM1NJTUh5Y2VITVpKNkZNaW9qZnFuek5pRTRVRk1OQjgwZ2dnNlRSdkNjamNzSzdTSmFvME51MmUtZ1pucndfUXZmV1ZLYWJ1NEdsNmYwS2JmbXIwalpoczNwRUZBNS1NYW0zYVhtWTg5TkNsemszS1NQZ2hXRlZ0b3FKMTBYVlcxdzdYZG8yQ2ttc2JVYTNiT21hWVNDNHhxY1F3WE1CM0JDUjcwV0I1VVEtY183ektOWQ?oc=5",
-      "publishedAt": "2026-12-01T09:42:24+00:00"
-    },
-    {
-      "id": "85d2270d649de63f",
-      "title": "Stranded servers, stranded debt: SE Asia\u2019s AI credit crunch bites",
-      "region": "Asia",
-      "source": "Asia Times",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMUFxUmpKN3pjWEdRZkIzWE5lMC02dGpzTnZzN1d0aXpUSndUeTlJNGZXakl1TEZDRWR5M0dIanZ6V29SUkNBVC0zNFNJbjFNM2VRaXVwa081WUV6QmI3NkNQWE9JNE1tMEhEaWhqZW5aNkQtdG44TU1xckc4MFUxTWhTNmU4VlRFTV8zeXBDR1otWUg5a1J5bg?oc=5",
-      "publishedAt": "2026-12-01T09:39:09+00:00"
-    },
-    {
-      "id": "6d3c3d9601e312f1",
-      "title": "South Africa's factory mood sours on weak demand and logistics bottlenecks, PMI shows",
-      "region": "Africa",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMmlzdTBVaUROMzlmNjlDRUVKb3lwVDI4bzVLLXdvTTJ6RmI3WWRXb25XQ0tMTy1WbTZjTTZtTGJBVkI0M1JpSS1hYVNrSzdVVjZjV0xjc0M3d2xuZGs1bnVKU3RlT1BHTTZHYjRFRTJKc3lWck41dEw2cncxR01WWXNXV0dUMUxEdlMzS0tFM1NrVHRPYkN6eEJKa0pIRmswQ21UY25VakQ4OUdoeE5YUktFZGFBdmR0emZXNkFqamw3VmM?oc=5",
-      "publishedAt": "2026-12-01T09:38:34+00:00"
-    },
-    {
-      "id": "2362b429ce25f2c2",
-      "title": "Oil Futures Pick Up as Middle East Tensions Persist",
-      "region": "Middle East",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT2lmRnNkZk4xMmU5a3lHTWEwV3JfZ2pfUW55aTJUNi04clZpa2E4dDJacWRnQVRjMzRFX3FfSFA1c203SFhvd0tHOTZWTUloNmhtTm91QS1raEwwNWJKaUpaZktCbGlFRzRlMXA1ZTFUVHZKWGMxVWswU0JyUWRSNEtxSFBBUnN2ZGxfazFpTEw2QkJpUC1WUHJ5TnRxaFVSa0VZaFJodmZrUkJZNXY0OEVsYXNGek4wTHp2OEczai0?oc=5",
-      "publishedAt": "2026-12-01T09:24:43+00:00"
-    },
-    {
-      "id": "e68b712d6e3e1ac3",
-      "title": "Southeast Asia misses green energy opportunity as it turns to oil stockpiling",
-      "region": "Asia",
-      "source": "Green Central Banking",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdC1kbV9IcnVHdGZrVlNNZVBjd3NBSHdncjFKLXQ5RE5wbFVkem80SHhjSkRlMlI1SUJlN0wxY244VXlrU2RtV0E2Q2dpRTVLaXExRFNVRU1OdXJNaGlRZVN0YzNWb085WW9SNmRYdkRBVk5oVVF6a3BxSGh3OG1uTFFIclpzQ0Y3YTJocGRIU0hwNVVvSmN1V3V1bEZfZURmaEVhWVVLREFqb0lXeW9TakpyQUx0Y1p2RGlRMEZB?oc=5",
-      "publishedAt": "2026-12-01T09:03:49+00:00"
-    },
-    {
-      "id": "53346f7a11d5402a",
-      "title": "The AI Boom Looks Alive and Well in Asia",
-      "region": "Asia",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzcxanlfNkJiU3dmTFRfQnJvQmZZb3dHYUpzWFdfZUs4SGNMN2x4TzJCYzRHYV9sN1JaMmw0SHptNzdQUWZsWUdzWldLTmZCZ0l2TUdUUXdoMFNDSVlLYUZNOUlnQUtYM3FJNWtRdHNWX19rbFI1YjA0NDZEQlJKLWNSUQ?oc=5",
-      "publishedAt": "2026-12-01T09:01:08+00:00"
-    },
-    {
-      "id": "9b93756f23a944dc",
-      "title": "Altilium reaches supply agreement with two Asia-based firms",
-      "region": "Asia",
-      "source": "Recycling Today",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3c0VFF6a2Vpc2lOdXJ6X2NiMmJxaXVFalFXR25fWFNUOHY4ZmJrQ1h5QUZtaHdwdVZRX1BVb1ZzZG8xUXhnblMwQmkwM3BrMTdSN2NvejJuNmFkblNzVnp6X0JzRi1OV2dzYVBOS0R5VVBFb1lqUW9KWm5qaGRfb0JpdjdsRjlZSjBXbkdUYVA2eXRUQzFLbVdiSjJEQkowNDE5MUhPVWlSVS1rdkpzckVuS2JTUDE0?oc=5",
-      "publishedAt": "2026-12-01T08:54:00+00:00"
-    },
-    {
-      "id": "cbbd87f80c989ae0",
-      "title": "Epidemic and emerging disease alerts in the Pacific as of 01 December 2026",
-      "region": "Oceania",
-      "source": "ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbktrX0w2S0RQek1DU3pySW5tQUxTYVRWbjRRRkxZU2lDNTNsQW9sc2NEeTUwaUlEeXBPekx5aDc4MHU1T0ZtWUpwUTc0czhEa1JjYURlSUs5SHBabWxvYWxESFhXOGVZVE1MaXN5SGkteU1rekxQUzhQOTBYSGJzS2x1VlRQYzdxODJaMVlLYVgxNkRFY29zYw?oc=5",
-      "publishedAt": "2026-12-01T08:52:04+00:00"
-    },
-    {
-      "id": "be2602e667b4751e",
-      "title": "Asia's Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound",
-      "region": "Asia",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSUxIX2FFMUFQclhQZUV0NFRtT2JoMXVBQlN6VGJVS09UTFVkTlJaUnV5TlpFYmpNWW1GNHhReFJtT1dwa0NRUlpRZExFVmo3alhvZWxIdWduX29xck1DS3ZCdDY1aXRHZkdBMEVTcjlpZ0VYbWNfWExxZ0NFcDhiTzFsTGlCczBpUGxUVGxReGQxVWhJaWp0bEx2XzJ0eTE4WV9sNlJIWWtROEFBYUUycU85Q1lQb0ZNcEF1ZF9nTElDV1R3YzJsVFBRVdIB0AFBVV95cUxNWTlBdEtpN3huTHVyVndYNHhWYTV4UnEyYkpKNHo0cHN6dzJEbXZqOEpwc3dJa1JKZVFOX2JreWVjQTN5WUJjOE9DbDhWblduNmlTTzdCMjliWjliY0xxVWxWRDFUai1KcmVGYWpfejZyMkdoc2NvVXROOWFyeHNJYWM1cW1KYnVodTFybWJCV2JYUlNVTW9XTEJyRE9lQVB6NUFORjNVdGRsbGpXcHY3RjFyRVVNSTYyX3ZNb05DeVZoeEpHQWs4Z2RLcWgyWFZh?oc=5",
-      "publishedAt": "2026-12-01T08:45:00+00:00"
-    },
-    {
-      "id": "5b7d3bcc5f7d5bab",
-      "title": "Central Africa assesses timber investment needs ahead of 2028 log export ban",
-      "region": "Africa",
-      "source": "United Nations Economic Commission for Africa",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOamVfcEtCdE5pR1p4OTZaWEZLT1U5UHVlcVAxdGoyV3JYaVk5Zkt3WTBRUERfcW1RdjJqSVQ3MUs1NG5QUHJJWjJxOUFXU1M0Nk1tczZJRmwxZWhic2xIUTdXbHhON1JlZDRnODdCanFnek11M2U0NlZVazNNalpLRGJxdGxubW1vUU04T2pJbzlyMzgzdmlxYnFyNDBLQ1dOSDNqeWxn?oc=5",
-      "publishedAt": "2026-12-01T08:41:31+00:00"
-    },
-    {
-      "id": "8cccac61cfaf93d0",
-      "title": "Opinion | Asia must act on Myanmar genocide verdict so Rohingya can go home",
-      "region": "Asia",
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd1lwMk03TktHRDExUWlBdnk1T0JFU0VGa0J0VWc2U3dyUkZaYWQ0TDBzU3BqZlN5S2R3OXNiLUVzZUJlVkxZMUFBdmVnZUZPOTZZR0lKc3htVlJFYWlxSEZjNGNmSUZwU0VWWGRzT3gxQ3YxenlyeDIzYnBocFlVam1YanJXV1ZBTzBVZElFQlg0ZEV3Yl9UY1ZlTTNxTEFtUWRBU2czQ0p1OFZraWtlZ05EUkxHSkVVZlJoc9IBvAFBVV95cUxOcG5DXzlnSVZuMHlNV3g4TFRyT2ZYN0FjdUdjVjl3dGplZUF0RkpvX3hEM1V4a0E4M25EcHpMb0p0ZzV3VjA1SUV6cXlqT2pCNXhsdkhuanRwcTROTmpqSzRoa3lWRjk4bHJQenFMOHhrOFpKT0ZJbEZ4WG5ZREptN01BZ00xMng4bnBhdFRLZGRhVW9uRHlrR0VOVnRnU3FkNmlUUmZrc1Rmc2lKZXdjd1p1TnhQTmJmN1QxRg?oc=5",
-      "publishedAt": "2026-12-01T08:30:07+00:00"
-    },
-    {
-      "id": "d4116660210e49eb",
-      "title": "Tourist killed by hippo while walking with husband in South Africa",
-      "region": "Africa",
-      "source": "ABC7 New York",
-      "url": "https://news.google.com/rss/articles/CBMijwdBVV95cUxPY2Z0ZUQtVUdvR3ZpU0lRZkVsX3hBNVBGUGlwS2NtbDdTZ1RDRXpEbmptMHhFRlloaUtQWmJhczc3V3BBYmdiLVBYMjIyRll5clQyNzFSVUdyWTVkbHBLdUEzWkhCWU1tUEVZd2pHMTRja2VkNGl5Qll1UjJmNURfeHRCNDFoRFJTRmJHZFlsZGVYeXhLU0hDMXJOaEFLTmNyX0VfX0NxUHpha1B3QkNVNlhPa3hKUTNrZGgyemU4d25tazczSWpPQkFSaVZXdURobXRQc2dSWmlLTEhfek14amdIelJRUDdJR0lDM1VSMUZWSUZ0Zm9kQ1RXUmY3NEtSY0ktUC02RjFpVmtmSjM1WXVtTmRhV2h1SHgyN1lqaUVXN1hqblVLb0JKbG5xNDZqcjFIYVB3d0JPdDJhZlZNSVJnZXQ5cGo4b0hjT2gxRUVyTmVpVHZUbGF2eXc2SkRKTzdYU2VsNkVNTXM3SkpFejhmLTJoVmhZTW85bEFpQ3YyUklfSVlkM2RhZExSLXFCU29tWWVSd0VXaVdXZ1V0a2sxb2FtNm5fbE4wWjVHdjM5TWJfVjlsTVVFY1hoUkREY2tSWkUxQmZEdEpHMTVCTDBpSDlrOUZRV2R5R1FCWXpTRG5XVVlWOWxzUi1IUk1sVjN4a09FSmdYV2xEaTU5a0tKdklSS1FLcmdvU2NyTG9JbTRiWjN6Y1Aza0Uza29YQlRvUWJreDlkOVFGRERheDN4Qk9kdHozeDViX1VvLW5yNXVOckd6LWVOdHJvV0QzemdxSzhJc2twdmxpenlxcnZha3c3SzRfYzZuRXFEZlRvY1o3UF9MdTU4emZjTE5KQzJKX3ZxUUkwMWVVZEJpOW1uRlF0bXhDZUZGR3BBbGI5YUVZVzA5WTE5WmZKT25zQndtM1hkY1pFazY5MTF2MTZiN0xQWTBhM0pYM1pnY0liWER2THE2UnBqdXdWUGdPTktNVHRIdGhsZE1fb3p5bVpjamdsclp5bnE1b2IyTlo0d2JySFc1XzdCcUJ4MWZ2RWFrM3l0dG9XaWZGNVJQeVBsQUkwTDk4NjlRX3JWbU1XWXJfMU9DRkR2VlBqeGI4Q05CV3BBM0RUMDNJNE5jM1BXSFJmU1Q3QUd6RGM0czhsY3hpUEg1WkZZR0hEM1M1bkRBbjB4ZDB2cVpQZWN5bkFza3BTSVFOcGtKOHNLdw?oc=5",
-      "publishedAt": "2026-12-01T08:29:37+00:00"
-    },
-    {
-      "id": "0b13ace6f22c251c",
-      "title": "Watch Dangote Refinery\u2019s Record IPO Offers Blueprint for African Listings",
-      "region": "Middle East",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWF8yRmRsd1lSQURtTWxRSW9sLUYwX0szZ1E2MXRycVQ0V1NpWktadFlHZjhJR283bTRxWWdjZnkzVGE2ay0wX2hFTzlCVG1qdllYeVZQd21fYmRuN1UydkdHVzFvZlBYeVE3ZWZOVXlkOWVTMU0tMVlYckJlX19rVDdCVkE0alFfS1VzeDh0NXJIM2EyamN3?oc=5",
-      "publishedAt": "2026-12-01T08:20:57+00:00"
-    },
-    {
-      "id": "8cede28968e14c09",
-      "title": "Democrats in US Congress and the Middle East",
-      "region": "Middle East",
-      "source": "The Arab Weekly",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjVmw1WlVOU0lTRzM0X2xlLUFRa3hDTmZMSjBMS0lwNjVPakt0Vms2clVXSzYtMmFBMVZFLUxWbE4teGJHeGlYMEFXa01lUXo3YWxUUlRIeWRCY3dMOUg2RWpuQmdFbHVhblV1cEpxRFU?oc=5",
-      "publishedAt": "2026-12-01T08:18:05+00:00"
-    },
-    {
-      "id": "19bd5fab7b35e72a",
-      "title": "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight",
-      "region": "Asia",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUZCNVpVdW9yVXlHUDZ6cUdfNXhtQS05TEVreVRHNFM2NlR0WEVSM3FKZ2hROWtVelVwcnhwU1RxRUw5WF9lZG9VV0dqcVRUci1FQUNpeG05U1pOU3FYaVpHTG1sM1EzOFpoVlRuSWxqRlRxXzhlc0ZzVjB4Y3NDZllwVU1TMVQ0RnFKVm1LNXZxRGd6cndQV1ZLU3NmZUctc1E4aTBRR0l2cWlGb2h4SWU5dWIwcnRPRll3QzZVLS1HeFdCUGRydGJCUDNmNUQt?oc=5",
-      "publishedAt": "2026-12-01T08:13:19+00:00"
-    },
-    {
-      "id": "b710dd46815d22ab",
-      "title": "Highlights of Environment America\u2019s work in 2026",
-      "region": "Americas",
-      "source": "Environment America",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFNsbWtRSklLRFVOOFoxNWRxVFJzZVFrYVF2X3hJYWs1TXdSajFXX0hONzBzTWdwSUdhaVJTWmgtRUsyTVY0QkcyR1B3M29JdFBKTkJIb3h0dU96M1NmbkR0QmJ1cEZIR3ozeVBKTUtPMWVfNHdHM3BucDFYY184d0ZFZ3ZOSFBTcDIzTUNFZjlxQQ?oc=5",
-      "publishedAt": "2026-12-01T08:11:54+00:00"
-    },
-    {
-      "id": "392774c8b5497e27",
-      "title": "The Price of Unicorns \ud83e\udd84",
-      "region": "Africa",
-      "source": "Africa: The Big Deal",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05NVc3WVpXamFlVW44ajZpVFAyRndnbWJPaXZOWHZNN3VNOURGOTh5ZUhjeVBldlhzbmpjanZMQ2JoWlFPUzFkX2V2OHdvVGNZVDZxTQ?oc=5",
-      "publishedAt": "2026-12-01T07:54:35+00:00"
-    },
-    {
-      "id": "5d4a89365af59e2d",
-      "title": "South Africa Stocks Beat EM Peers as They Skip Worst of AI Drama",
-      "region": "Africa",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdk1MSmhCdVRzc2dpNlB1NTdISlc0YlJCVV9HU1hhS3kyQ2FDYmNjY0JDOGRsd3QtUDJsdzdLZXRWZV9wQW1tX2syUjVId1BlMDFkbHFnQ3NHZXlzcUF1cTdsTWJGQ1ltY0E3cHhxakI2VkFwLTNmQXhXWXVvMjJ4QnhHS09fX0lYbEtnamFRbFZGNHhyZWRUclhIdHdabXpWbVFuNFJsQTljR2stMUJuWDRfY2dzQQ?oc=5",
-      "publishedAt": "2026-12-01T07:53:00+00:00"
-    },
-    {
-      "id": "229eb82c92eec63d",
-      "title": "Morning update",
-      "region": "Middle East",
-      "source": "Middle East Eye",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlZYUEtWNUY0WmJSWnJNU2ZpRkR4NXVvRHR3TXc0eVAyZnJXNk5zY3ZhVGFxQXhnT2xtT3pOTEFvUzFVaVRtZWh1STJwaExyY05YNTVpcUxHZWRTd3VzVWQxRmpubHJFTU1Lem42YjVmN25Nd1otcmVlYjM1cGwzUw?oc=5",
-      "publishedAt": "2026-12-01T07:51:00+00:00"
-    },
-    {
-      "id": "dde11c04c6d05ee6",
-      "title": "From Minerals to Manufacturing: A Different Path to Green Industrialization for Africa",
-      "region": "Africa",
-      "source": "Boston University",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdjFmMkhPUmxzOUZiTHhid2gzZDY0YnlHMWszU3UyXzBncFAyNDR6UWpwZ0ZQVkxpcFRJRmZoTzlBem12a3NodzU5N0lvRFRYY1BhbWduTkdXdFI4MjdoNFhyTVd3Ym00OV90QUdRY1VrUng5Uk1PM2ZGNExHdFBfVVlENjl4YkJORExZVDV6MFJsZEpXWUdib1Rrbms3LVNHdktTVU82MDdTU3pMS0dfbFE4a2lPUl9SUGR3bQ?oc=5",
-      "publishedAt": "2026-12-01T07:41:15+00:00"
-    },
-    {
-      "id": "18c507653e0e3fc2",
-      "title": "Mondesire Moderates Discussion on Black Internationalism and East Africa\u2019s Place in the Global Order",
-      "region": "Africa",
-      "source": "Boston University",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcnhZa2VYZjVVUXkzTGNxd3pVbUxOcVFISF95R0VFbTUxaTJLMm9GRXplYVRNSTJHUVR6d1Z5ZXliLUdiMFcwN1lCN214Vm5HZHlaR2V0VGI3bl9oV1FGWVlubGp5TzRsQTlDTzU2bEZBaWNhY3JvalhsbWRHSEo4dEkwSktsQUI2UVhQT1doSXhHV2VZQ0xDYTVwRl9pX2VhaFlkUHdqdEN5cmNYbmRDNDBOMWh5d1c5eWhBNERsdXIzVHNWckVCMjVDSGlfZWk3Z01Ia0VpUVBzVlk?oc=5",
-      "publishedAt": "2026-12-01T07:39:18+00:00"
-    },
-    {
-      "id": "93e2ca89873767f5",
-      "title": "Middle East",
-      "region": "Middle East",
-      "source": "MUFG Research",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rUzl1YnprS0pFYmtYSF8tS0Q4VC1RSjJfcHcwUThJb2dPQTItR0ktU3BPZUV3Y21GM2tRZzBSUXZwbVA0VlBON09Da3J6c1pLWXFqSVQ2R1hFQ0w4VGRqY0VyNnZ4bEp0bExaRW50VHQ0Yl9DUC0zMEF3?oc=5",
-      "publishedAt": "2026-12-01T07:20:35+00:00"
-    },
-    {
-      "id": "4e025edd0e5a7b2a",
-      "title": "America Is Helping Putin Dream Big",
-      "region": "Americas",
-      "source": "The Bulwark",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkRmajZWeURGWTNjT2o3QWcyaE9GZXhYcGo4TS1JbjR1TFB0MFdmQTFkZFF4UnhxNTVRN2lGbWZsVkhWYlNyVzNsNkxaWGF4VmRRRDdNSmQyR2pjTFo1NzJpUFNGdU03T3ZFZGlPRFdSYzNxOTdLbnVmZE1XOWNfVFdQaUtYaTNkeFkzVElwOU9URl9vOHhJbGs2ekJ2Zw?oc=5",
-      "publishedAt": "2026-12-01T07:17:21+00:00"
-    },
-    {
-      "id": "091b992c0a998af8",
-      "title": "America\u2019s Power Grid Expansion Faces a Hardware Shortage",
-      "region": "Americas",
-      "source": "Kleinman Center for Energy Policy",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmlVVkF3cHBnandHOUFFSDRXU0h5eXVnSkozY2ZYUGNXQlMtWDY3NHZnU0lCb3R3eWw0X1ZLdmFxcW50OFY1Rmg5cGtNa0RXdXVMOWtlY0sxZDJzck12OG9YM2xKWGtfaUNldVJiWFU3SHQ5b2JBNEpLQU9VMDRmSUVOU3VheDh3YnlLYml1WTJ1anlMdDlkRkRlMHlwODRJMDBvX0lIN2tjQ1V6?oc=5",
-      "publishedAt": "2026-12-01T07:15:04+00:00"
-    },
-    {
-      "id": "4f5b20bfe6078ea4",
-      "title": "After Chicago Bears Beat Lions, The Bears Are Now America\u2019s Team",
-      "region": "Americas",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUllUM3BBeTd6ekljZW5nU1puTGw1cDI5MjN1aWJjNERwNG9WZnh3SWdmWFE0blhteFR4M3diSHRTZTJUbFFpV2UtZzlkcUJEMkxGTlZ0bGJFNUtCOFF4Ri1faEdNQktYWkU0NTRoN0czNmsyZXo3aHVkcE4tdm5YZTYzWXk2OGg2RXRld0Rsa1ctZVZ6YlI0LUNwanZYcDRQMmlQcXZzZ3pLZkdxd3g3SHJsa2d2elFST2c?oc=5",
-      "publishedAt": "2026-12-01T07:15:00+00:00"
-    },
-    {
-      "id": "e941d044f20eec2a",
-      "title": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
-      "region": "Middle East",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1pWR1E0d2gxc0RKc3F3SlhDd1Znd1NvX255emVDYkNaY2NVdzBrSDI4ZEN0aGZLRlZKanN3ZEVrT3RWbGZ5b0hqVnJGVHRZbU5FdWVDZ0VScmN1LUJESGNhV2xmbHNoek5FMHVPbDMzR2tMRFpERERLOVRHMzJDYTF2TFM2X2RBeDVqQnNQS0xRbWJBZzcyRGtYLUZUS3NHLXVTbjU0czA1MEU3YW9HeFIyZ3pXdVpDaTVYNWV3TQ?oc=5",
-      "publishedAt": "2026-12-01T07:05:00+00:00"
-    },
-    {
-      "id": "497021420d1bb825",
-      "title": "Asia tech shares edge higher, dollar supported with AI, Fed risks in focus",
-      "region": "Asia",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlNhVWJ6cUhZakRqaVBXM3R3MURZWkdyaUxNdWhPX1p4QlpkMnJ0Y2VkRllkbEVJcGVjREdsTEJ3eEsyTi1OZVRLNWhtWU5PTUMzTklROGlCMTItY21yYmVXMlFsSFNsRkQxT0hqRFFZeEpVM3c0WWxvMjFtYVBaajVUOTN2UktVenlnRHZzTlRNTjBIQVhnTlVjZVdTMm1VVFRFenVwOGtJUQ?oc=5",
-      "publishedAt": "2026-12-01T06:56:00+00:00"
-    },
-    {
-      "id": "ab706eade57b66c8",
-      "title": "Experts Agree: Rising Debt and Interest Rates are Harming America\u2019s Fiscal and Economic Outlook",
-      "region": "Americas",
-      "source": "Peter G. Peterson Foundation",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbENia2VLV3hPN3Y5elhYUWNueDJzNXYyOV9GZFd2dk5JUHlROXY3Zk9aNzJfMS0tMVNDSE80RW40VjlkMDRoNDQ1c1RWZXJlWGl1VzZhV0RnWVFvbTRmdGhYOEZwc1NQWER6VWFMaXA5T2dGS0F0cWRKNGNFaHRGS3NINDUxQlZsSTJwelNIWHg0YnAteDdSSkJnaG5mXzZsN0lZY3JFNXh3QXdaRlhWQVczR21qQWxZaWdPMl82a3I?oc=5",
-      "publishedAt": "2026-12-01T06:34:45+00:00"
-    },
-    {
-      "id": "ffe3cb42c2491d66",
-      "title": "Why Spain's election is a disaster for Middle East peace",
-      "region": "Middle East",
-      "source": "Responsible Statecraft",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DazZlcTM5cDYzU0I2OGVlbVJ3REd3RnFiZUtiZEFiQVF6d01LbEpqTmVLRkJxeGVrcXFDSmVzV0otdmlCSVRKZktmVFlSZzJ1VTV3TmlwZ1k5cUpZaEI5ejZSX01odHhUaFpF?oc=5",
-      "publishedAt": "2026-12-01T06:07:29+00:00"
-    },
-    {
-      "id": "85653a303f8cf2fb",
-      "title": "The America\u2019s Cup, Naples and a toxic controversy: \u2018We can\u2019t watch a circus for the rich\u2019 - The Athletic",
-      "region": "Americas",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMzhMYUJLSFBxVnlXWlpzWmZIM2tIMFlTWmMtWW1hV25fVzhxdGxCdGNoU2hzUkR5LUxvWW9NSDRtWUZXdHdabGp2d2g3bDBodkdET2lxcnBPNzZFZkNrWnRFN21aTUpvM1hiWjFZRkV3a3FWY3FDWkxsVWtyczVBYjdfbVZ2V3lo?oc=5",
-      "publishedAt": "2026-12-01T06:00:39+00:00"
-    },
-    {
-      "id": "ecf5c4c643fc9a15",
-      "title": "Africa\u2019s Loftyinc Capital closes $60M fund to back early-stage startups",
-      "region": "Africa",
-      "source": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0l1VkJFdTdqSndxN1lxd0pnakJ0VTRVcUJFZklPRmpqdFpnRFlGN1JlOW40NWJXamJCbGczMlY0dWFsc2ZkQmZ5XzJIdWNTRTluMkFDQ2lwY0w0djI3OTFBZFI5Qm1JZVRUbEpXRS1hTlhIbk1Rb2JRQWRhMEFNSWlQWFo3OUZLaUdROUh6TXlmQmM0cF9rXzVYMUVXUnFETUlYcjdWUlNBcXBGQkhsSHlUWE5STFpq?oc=5",
-      "publishedAt": "2026-12-01T06:00:00+00:00"
-    },
-    {
-      "id": "b0635b98030733b6",
-      "title": "Africa CDC Staff \u2018Under Pressure\u2019 To Sign A Letter In Support Of Director-General",
-      "region": "Africa",
-      "source": "Health Policy Watch",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkhqRDVJQjBUZjFjQ19xUUJpX3ZFSk5BWVBGV3BKS2VhNkFKRzJSZUJwcGoweVoxNHBTelpLQy12dmsyZm1zZkxwZmRSNXlIbEZUdE1fYmFuVmNPYXJiR3hYbWZMeXVDU3JUaVJ4NkFnZFE1UXgwYXhxWVliRUwzWUotRUlWTGdheTlWeUg5eEhpekRzVnd5c1B1Rk12emhGSTVnNjJ0S3pQc2ZQVHlNd2J3?oc=5",
-      "publishedAt": "2026-12-01T05:46:06+00:00"
-    },
-    {
-      "id": "3779427fb4941932",
-      "title": "Camden: Finding America's Fallen",
-      "region": "Americas",
-      "source": "National Endowment for the Humanities (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JemhzV3dyOHdqNHRHaDkxWi02a3ZBcW9QRDhVLVJCRERVQ3lDWHRnaUtyNzZ6VTRTYkZFbHlxcjRpTC1YTGhDbzBIWllMSDNNMTBmbjVGT3V6WkZLLW9RUHd5bzlpdDBtZ3c?oc=5",
-      "publishedAt": "2026-12-01T05:31:59+00:00"
-    },
-    {
       "id": "54bb7cd57963238f",
       "title": "Is China losing the battle for influence in the Pacific islands?",
       "region": "Oceania",
       "source": "Responsible Statecraft",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QeWxodXVicFFFVDdtTkUtVC1tSzdlRHVBWnpaYll4WDJOcEF3cXN6Njg3cUFIOS1Relgwa005eWlZZFVrb3Z0YmtnQ0h1cl9RSnV4UmpKN0RhZjZFZXNOaGx0c0l1NjFuWXNxVA?oc=5",
-      "publishedAt": "2026-12-01T05:31:39+00:00"
-    },
-    {
-      "id": "cf4ed2b668a2fcd0",
-      "title": "Lessons from Africa for Adventism Elsewhere",
-      "region": "Africa",
-      "source": "Spectrum Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDJXcENuaFBXbFZ6U1BXeXNnRkRqTWlnSGgyLXlxSFhUTjY5UUdCZFRqZnYtSlQ3eVJtaHNoODNON21JRVhnOW43Tkd0aE1TWWJVSGppQzFyN3dpZFlqb290MmdaeHZXcE5JcmttUUtTTEp0b1RFc1ZTQW1ZcmNqbWJXVW1WQk5kS1lvb1hsQXpGdklGdl9mbGZtcTdsMFFXblNxMmJ6WF84QQ?oc=5",
-      "publishedAt": "2026-12-01T05:17:14+00:00"
-    },
-    {
-      "id": "1ea0a08f83168a5d",
-      "title": "Watch Asia Extends AI Trade Rebound; Nvidia\u2019s Huang to Face US Congress",
-      "region": "Asia",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ0FWN0pjLU1CVVpwQXZXQ24yMXdVTzlPazl2UzVlZG9QS0F5U3hJelRlOUFYUnQyemxRa3VWekloN081TWg5Y3JyeG5TYkIta1A1X2hOY1N0SklLRTNYdkNfQTVQdjhoSWMtdjBoNVlQUzFoWHlyZ2g5eVc1Y0NWYWQwbzdvdw?oc=5",
-      "publishedAt": "2026-12-01T05:07:23+00:00"
-    },
-    {
-      "id": "b834a8ff04a69a0e",
-      "title": "The Group Ride is America\u2019s Most Underused Advocacy Tool",
-      "region": "Americas",
-      "source": "Streetsblog USA",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNzQteW8xX2Z3VUJUYlRDcVdtelhDRHhBdG9FRS1vQkQ3UFMxVDNPdFRnZVZId1M0V3RQZUxhWlpaU1NsUFlWek1iTVhxMGl0WEIzNzMxdHA1NkxFQUVsT3Z1ejVZcUJ2NFY0YXV0cnhWcU9sTjB1Mkg5WjNsMldrdXZmbXFDTG5ob3JmdzdJdWZQaUpyeHh5UktR?oc=5",
-      "publishedAt": "2026-12-01T05:03:00+00:00"
-    },
-    {
-      "id": "3af5a1ecee2877f4",
-      "title": "Middle East powers brace for Democratic probes of Trump-era dealmaking",
-      "region": "Middle East",
-      "source": "The Christian Science Monitor",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWlJEbkRoVk9zM093YkRhQVFnQlhkS3BQaURTeDlpU3FWcXlGX0h2bnZOQ3RRNkc5R29rMHlmSTdnblRnQlJJcnRLbEJ1TkhnTEJESlEtLXlRSWVic2VRYXR4a1FacWpvaFUtWVM3TnV1LU9JLVhJaW1Rd29veDllWGQ5Um1SQWJScVl2bmYzWTV6OVMxekF2bWh4MTN3MmxVRHFkUEF6SkdRdUE?oc=5",
-      "publishedAt": "2026-12-01T05:00:00+00:00"
-    },
-    {
-      "id": "5d43d73306071257",
-      "title": "The hidden strength keeping peace in the Pacific",
-      "region": "Oceania",
-      "source": "Islands Business",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDM4NDdYS09jZFlpY0M2Q2lkTU9wTlo4XzBKOWZ2ZG9HLUM2YkhwX1JRZ1AzZDRORmJsMm1fVTYwRy1Ed2E1eWplcUp0emZTT1h2ZTY5WFctN0RkTTh5el9iSFZDOEpCbGI4RGhxaTlqaG96TloxN09fRFZhMnBhLXVGSEdLNXloQUhxR2VR?oc=5",
-      "publishedAt": "2026-12-01T04:53:59+00:00"
-    },
-    {
-      "id": "9545108b9bdcb164",
-      "title": "EU-New Zealand Joint Committee affirms excellent state of partnership at Wellington meeting",
-      "region": "Oceania",
-      "source": "European External Action Service (EEAS)",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR2hEQjZHRFBZQWRRZEpGMnFPQzFNX2I4N1lDUC1mZ0lGM2RGY190VGJ0UDF5eWRtSmkySjlRUjIyYlI4WFRMVnNBcUxRSU1YN0ZVMnlLRGY4eGx5WkFOdDh0LVRtbUxDVzdjYlRjQ3lWU0o5RUpwNS1iUzJfNlFuek1ya0ZrSmNrMzVfTmJ6cUJrU3JWcnB0UHhEV1pMNF9YMXV2TS1uaWwtMndLdlVFUGZoVEJHOEtXLTh6SzNacEdIbjYza3hqajd5eTdsUGVHNDg3eEgxYmtCQmR2bHlwd3dB?oc=5",
-      "publishedAt": "2026-12-01T04:48:59+00:00"
-    },
-    {
-      "id": "89bd2ed82f2fd2d1",
-      "title": "Visa eyes next phase of Pacific digital payments",
-      "region": "Oceania",
-      "source": "Islands Business",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEMwUFNmdklWcXA0UnhoXzRxUWUxcnFjYnhHZ1FybmNjOTE1U0lYYUdtckYzM2hoRlJpRTZnUUtJQTNzZ3NBSko3T3piY3JwVmlyUnVZYVBrZy1wbVRpaGVpa0JDOTNyRFdTR0FiY1g4enhYc3R4LV9rVE9JcmlsR1p1OWcxLWFMV1UwOUZqZURrdw?oc=5",
-      "publishedAt": "2026-12-01T04:28:59+00:00"
-    },
-    {
-      "id": "8ec3c6f70efa69c3",
-      "title": "Penn hosts visiting scholars from the Middle East",
-      "region": "Middle East",
-      "source": "The Daily Pennsylvanian",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1QyaXcyeGdGMmI1em5aa1JtWllmN19mdDlqRWViX2JGajNkeDRDXzZWUlI0UEtKRm13SUcwbEhULUhqQnhaOVB6NGhCN1lFZ01ORmNVN0FFM3cyaUROX3N2OWctRmVScHlsdzVDRUhkbW1IT0FLQlA3ejhSdjlHY0Zqa1B4X2U5R1VCbzNMRHhCU3c?oc=5",
-      "publishedAt": "2026-12-01T03:57:18+00:00"
-    },
-    {
-      "id": "1fe62ef1ac1de081",
-      "title": "Pacific islanders vow to fight US deep-sea mining sale",
-      "region": "Oceania",
-      "source": "France 24",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmF1c1ZCTFdRVGVib0JFTDVIdVdDZjB5bEpPRXFFWmhtMzdKQmphTnVLeDNXRG5GU2EyQmU0RkhZMmRGWWhwZEE4YnVpbUcxcTVqTm5fMU1VZWdJMnkxZFVGeF9iMXBfSzVwbWdRV2lSajVRWWdGSTJlQXhyUUh6SVBqRGdyOFlFc2ZZUE42amUybFNyZkNRR2ltRnZJeWFvRmxj?oc=5",
-      "publishedAt": "2026-12-01T03:53:15+00:00"
-    },
-    {
-      "id": "f0d02727fdb02890",
-      "title": "A blueprint for Japan\u2019s Pacific strategy",
-      "region": "Oceania",
-      "source": "United States Studies Centre",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCZlZ4anJ4RUM3QjQxNlU1YWtKZlRqcDNfaEV6Y2JOX1dWa0FYVWdEYWd0R01CeWNDV05VLVZhNV9yU21xbkJXYjZvLUY0bTBfZU4yckptU3RuMTZHTnhld1ZGOFVESDhTWnVWSWZTaG8?oc=5",
-      "publishedAt": "2026-12-01T03:31:52+00:00"
-    },
-    {
-      "id": "284783da9193c514",
-      "title": "Chinese Embassy in New Zealand Attends the 110th Anniversary Celebration of the New Zealand PoonFah Association",
-      "region": "Oceania",
-      "source": "\u9a7b\u65b0\u897f\u5170\u5927\u4f7f\u9986",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1LVFaQVc3Q20ydkNuRWxRQWY1c3BQSDVYM1BfaHJyZUhYNzVlc253LTQ0a3BfUmMyd2Jab04yZnBuNWdpbVBINjJUdm8tMGVRVks3c21lc1FzMW9HMW4xSGw2b3RGTW9aVGVJeThsWmdzZzNCbDlWWFRRYw?oc=5",
-      "publishedAt": "2026-12-01T03:23:00+00:00"
-    },
-    {
-      "id": "48f5190640dc7f7b",
-      "title": "West Africa - Food Security Outlook: Conflict and El Ni\u00f1o production losses limit seasonal improvements across West Africa, October 2026 - May 2027",
-      "region": "Africa",
-      "source": "ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQ2ZNVXpsLVlRRHBxTmNhaWpTU1VZUmM1QkY0U3JicGEyOUh5Ump3UEU1WlZ4TENZbkZINFVnU1Nzd3dmQkk5U1NLdXdpT3JDY3RfSDB2RWpvR2NEbkc2WHdvWFF0XzhvZ0ZPNkY1MjQwNVNJZ3JPX3dNekJOeW5MbW1sU0ZtWTBORVdhSXlnaExoTFBzeXp1dzR6dVE3MjVReVRqYnBxSzRjRDlOUENweWpqbTFVRkNfc2NRVlpBaTNGZm9qZUcwZTFVRm9fV1paVHJhNS1zd3ZncEZNODlnR3ljTGpUNWMyUUVfT0czTURFeENlVXMwTHJlQXhVLWpheFlQNUppb00xdTFLZC1NSA?oc=5",
-      "publishedAt": "2026-12-01T03:10:08+00:00"
-    },
-    {
-      "id": "43a5f205c39bb490",
-      "title": "Australia-Solomon Islands Treaty a Win\u2026 for Australian Politicians",
-      "region": "Oceania",
-      "source": "Australian Institute of International Affairs",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZnVaY2lkVHlzWno4WHZ4VEgxVnQzbXVzVTAzNFR6WENzeTlaSEVoUy1BbnQyQ3YzdUxKaUdNeERaX3czR3g2Vi13SjVuVkNCYUpaWU9pNjctR1FHaVZfTXRDWWN4dmFrb0h2TDk4Yll1cEZmYkdpTEZTekN0aElMZWNGWm9jbmxuVjBLcVNoNllPS0VUa3FBN09DSGhKM3FSbVExTHExNUg0cFZzaUViaWdJTlBiZ0RpaFJKdUYxSEJSdw?oc=5",
-      "publishedAt": "2026-12-01T03:06:07+00:00"
+      "publishedAt": "2026-12-01T06:07:29+00:00"
     },
     {
       "id": "a788c44513b21cb8",
@@ -523,76 +715,12 @@ window.INSIDE_MAURITIUS_WORLD_NEWS = {
       "publishedAt": "2026-12-01T02:44:00+00:00"
     },
     {
-      "id": "b1d549e32d0c8d2e",
-      "title": "Opinion | America\u2019s Great Wealth Migration",
-      "region": "Americas",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSWZJSkZjXzhScDVHUjNReC1pWmc4cC1QN2FiYk90Y1dvejNGOGFUOG9DQl9CMndvbmZSQmtWSkRfeEpPS3VtSUk5SHVrX2Y5a3F2OW9iYjMwOXNHNVRmeVFjMkFfWVFWZW5saUZ3ZUNRQ0lyMC01enlENTZMSGM?oc=5",
-      "publishedAt": "2026-12-01T02:24:00+00:00"
-    },
-    {
-      "id": "66e6dde54f6a0d3b",
-      "title": "Opinion | Trump Makes a Strategic Play for Central Asia",
-      "region": "Asia",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWWFCQ0RER1FVWDFMS1BxaVlubHNTR2NDamdCTXdxWkIxMXdaVU9EZUdnRUtHUzFjbWUzaVhqNHgxeXZfZVh5Z1BmZUlCc2lNcjJudTZPMmhLVjBPU3VZSEV3V1JkRzROdEx2V3F3VXhoLVlVN2dZcUwxclQ5M3YtVWpOaUdUaWdNTFE?oc=5",
-      "publishedAt": "2026-11-30T23:25:00+00:00"
-    },
-    {
-      "id": "2cca40d63b7014b5",
-      "title": "Today's top news: Middle East, Burkina Faso and Mali, Central Africa, Cyprus, Tajikistan, WPS",
-      "region": "Africa",
-      "source": "DPPA",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcTlCY240THNQbUZnbEgxZU42eGZKcFNfR3J1MDJISUF5S3NLUmtIcmlYdUd5OFR5ZmpxOVhjdDJZaEhWQ0RaYzBZMDRpRGRtdzN1MGhLaUo2UHlWdGVWUldURFczVE9RX2tJeG9DQjczQW9sTmxUWGpCZWdOSE5sVTBQaXNvY0MwNVZMbFp5QzE0Z2ZCVTl3Y2NUUjBJUVZ3N3ZIOWdrc0g1OEdQd3NnYm5wNnQ?oc=5",
-      "publishedAt": "2026-11-30T22:47:10+00:00"
-    },
-    {
-      "id": "ef384d14eb6d048c",
-      "title": "Hidden bat diversity in the tropical Americas points to overlooked conservation risks",
-      "region": "Americas",
-      "source": "news - Mongabay",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVFJaFZCVzlKZ3FINEQzb0hqNWUxdkZlaHRER3lJMXNvSXhQV0RUSDN5TV9SUjNtdEpFOUFvellTVHptMmVjSkFRbm9ZaURzX2tvUnBFUndUM1p3dGtiaFB6cC1GN2dlV2lobWtkRFdaVVFkeW9NeDdQUnA3MmhqOGtBclZ0SFRrc0t6Y1RmazNwVlJPSUNvQTVnYjBJY0hmWlgzeTcwQUV0Nl9FOXA1OEJmVUxCNm1oSnZPdNIBwgFBVV95cUxNNjF3c3hZYUVZaGJaVGNUVUhaZ0h4TFh2bm5hcE9Cczc0N1FGVEVzSWNzblo5eHIwSzByYy1jaGY0Z0s4ZTlYajdzZGpiWlYwaWxRMUhRazFfUW1mc2preE5KdW1JS1YySmcwMWhYZHFCekJoRnBlT3YxZUUtSWRiZEJENEtqV0NqVmhpZjBtN2xVdGs4c2RnNWtqWUZKbi1OQWxROGxiMnBJeTc3aUFhYnRDYTZkSk5zbTJvZDFJMTJ0UQ?oc=5",
-      "publishedAt": "2026-11-30T22:00:50+00:00"
-    },
-    {
-      "id": "63cdab22e3d701f2",
-      "title": "Pro League 2027: The important second year",
+      "id": "d566f2edec530bad",
+      "title": "Solomon Islands signs treaty with Australia that checks China's influence in the South Pacific",
       "region": "Oceania",
-      "source": "Football in Oceania",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQek9nVVVkbGZLUTVyQjFaVTZEWExCNHdBdkU1Xzd1WUpybndIaHQ1RVF3a1BJSTYwODBreVZDZy05cHlkOEl0V2xMMUUydFo2YUhHSW5hdXBRN2oxdVNvUzBDYjdjTGxpeXBfTDlGeDJaWFdXMmQtcW00UmJKMU1meU9EMkRMcmlW?oc=5",
-      "publishedAt": "2026-11-30T21:01:23+00:00"
-    },
-    {
-      "id": "8a0ca9bf8d4a3204",
-      "title": "Trump news: Jared Kushner is America\u2019s most dangerous fake diplomat.",
-      "region": "Americas",
-      "source": "Slate",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbVVRYTdFWUc1Z18xSHhGZ1EyWnozZjd5RGV5aGlfTUFkMGRZR1l1ZjdEc3pPbkJxalNHRU5LRjRRb1R5QlBPVERpeFlWRW5jOGpxakY5WFN1RTNCUkdyUHQwQXdWV1J5WWJXTlI1ZXRCV0pwSmtwR1UxTjJwaDQ3S1BSVlZxbUluNkpkTnRSWFcwM19CUWxtWEREeDY0Zk9tcHc?oc=5",
-      "publishedAt": "2026-11-30T20:17:00+00:00"
-    },
-    {
-      "id": "e1e091a6a6996a1c",
-      "title": "Polk State College named one of TIME\u2019s America\u2019s Best Community Colleges",
-      "region": "Americas",
-      "source": "Polk State College",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcXZvM2N5aUJ4QzZiWkdEY2ZuRUMxR0FKU1hRUjY5eFB3clpWX1Z2NVprRWs2OHNjN2ZaX2JKa1JSeDFHU25nalVuekxZNFRuazBDbEtESkxDTkdsY0liaG9DMW13Ym1yNTkySU84NUJ4a2x0ZVRxcUcteGp3cV9vZkNOQS12X1N6dkstS3pQNHRjNkNEMFRNMVhZWFFOQQ?oc=5",
-      "publishedAt": "2026-11-30T18:44:14+00:00"
-    },
-    {
-      "id": "115cd59c547db4f4",
-      "title": "Solomon Islands Ditches China Pact for Australia",
-      "region": "Oceania",
-      "source": "https://globalpost.com/",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX21qZTNGc25TcWpTWWFIU190VFNFSXZZem1KTTE0WXFubGx4aXNNbUJmajN0WEhkMmNzS3NnQmYwbEZjRURaVlFnR1JZTTlGNDJyWXR0aEFVLU1EaThDTEg2R21DX2V2NGlXSThuNU5OVlJtQ2dOVkJWb3F2VDJLeHRpTUxvX2s?oc=5",
-      "publishedAt": "2026-11-30T14:28:49+00:00"
-    },
-    {
-      "id": "6e79011f2b8946ab",
-      "title": "Watch Uzbekistan vs. Ghana Live Stream Online | DAZN US",
-      "region": "Oceania",
-      "source": "DAZN",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVW9zWEdFS0Q5X0g2amlhcW9fblIyeno3Y0ZEeVp2cDQwbDVSdi1ZUDRhRVp4cHZxNHVaQzBGZk5FRXM0OTFmdVdvbS1XUkRWbWVXN0NmNnNTY09IVEhLU05tYU5FMlRlNjlEeWh3MjByLW9mSVNoQ2tKWXRYNThDTF8tY280V0NPaGdlYg?oc=5",
-      "publishedAt": "2026-11-30T10:27:46+00:00"
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMjNYNmZTMVhnWDlFM1VsaWMtQzRfcWVobzdHUUJ5OUpRWkJSN3E1MGs0ZEFWcnNnSlp2SEpvNm82N0xYdWZHd25pRTFYTkRCMU5qWUNnX3QydVJNME1RMTNGb2NrQ3NrSHk0dTA3WWcyMExQVzV4YzdNb3BfeVVhRlJEaFhXMkEtWmhfRV9rOUpocHpCOC1EMl80eVNuQXNVVG53MkNoRVBvcjdwSHZVTGZtUy1KUU3SAbwBQVVfeXFMUHZPOEhSOFY2RWp3TG9GWDRzdlJ2Y2NMOXQtcVVIaDJxVko0THNyblpwQVFENURDelA0QkRQNWQ5V2ZoQXg3RmxURHV3Q3pxQjUta2RQWVAtaG1FYlMyczgzcHU1QzYyc1EwY1hSRkF5M3J5UURLUmp1dlVKV0YyZEwxT0JxenMxV0FWNnc5SV8tYzhpdkNpSU9GNy1GTEcxbXdEVUg0VGRvYTI4dUtSQ2J4RkpuZDd1bFNZdUY?oc=5",
+      "publishedAt": "2026-11-30T21:53:06+00:00"
     }
   ]
 };
