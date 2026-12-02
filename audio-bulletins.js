@@ -38,5 +38,45 @@ window.INSIDE_MAURITIUS_AUDIO_BULLETINS = [
       }
     ],
     "generatedAt": "2026-11-27T09:12:50.196742+04:00"
+  },
+  {
+    "date": "2026-12-02",
+    "edition": "morning",
+    "audioUrl": "audio/bulletin-morning-2026-12-02.mp3",
+    "headlines": [
+      {
+        "title": "Don saoudien de Rs 283 millions pour les mosquées : Le projet toujours en attente",
+        "sourceUrl": "https://ionnews.mu/don-saoudien-de-rs-283-millions-pour-les-mosquees-le-projet-toujours-en-attente/"
+      },
+      {
+        "title": "Permis de conduire : Les démarches administrative passent au numérique à travers l'E-appointment dès ce 1er décembre 2026",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMGwzTHJZcmMzeE1EdURwTHAwaXlOOHU4TVlDZUlFdWFsTWJaVGJHaWdlb1hJM3hfRXVsRGJlb1poMVZNcngwV1pyNnNBQXQ3eGkxaFJXTjlEVERiQW11SVFHeTFsc05hMG1JSXBWRU1EOTRlRmFZcldNYmVxLXJ0akN2dk1WVXdTTmFsd2tuMnhMcGlmcjJWa0R6WVB6Z0xOTHRuRV9SMnZlcGJxb3ZUOXhXaDhZNFk5cFFHdUdoeldyM0dn?oc=5"
+      },
+      {
+        "title": "Maurice–Afrique du Sud : ce que la coopération universitaire pourrait changer pour les étudiants",
+        "sourceUrl": "https://www.inside.news/maurice-afrique-du-sud-cooperation-universitaire-etudiants/"
+      },
+      {
+        "title": "Rodrigues : Un financement de Rs 9,5 millions en suspens pour un projet de conservation marine",
+        "sourceUrl": "https://ionnews.mu/rodrigues-un-financement-de-rs-95-millions-en-suspens-pour-un-projet-de-conservation-marine/"
+      },
+      {
+        "title": "Un agriculteur soupçonné d’avoir détourné l’eau potable pour irriguer ses cultures dans le Sud",
+        "sourceUrl": "https://ionnews.mu/un-agriculteur-soupconne-davoir-detourne-leau-potable-pour-irriguer-ses-cultures-dans-le-sud/"
+      },
+      {
+        "title": "Football féminin : Corinne Diacre en mission de tutorat à Maurice dès ce samedi",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkR2b1RWTzJuNkh5SFdvSzFYZUN4OXlXMzNXT2V0V3FnZFVFVzU2TDRmTWpqTjlxZkRZTzY5VEJudjB2Q0tHQmpoMGRGdDQ4emViRFl1Ti1QYkNnQ0FjVjlWb3JFY0YzTGFKT3ZQLVJUUHhjSkpCUVdTSlhvOGI5SWtrZFhBUnJheUtPNkdnUDdKWE5wRkxnZllZQ3V0QmZDZHFiUkF3?oc=5"
+      },
+      {
+        "title": "Rénovation des mosquées à Maurice : le don saoudien de 6 M de dollars toujours attendu",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUnhvMWVtUWpVYk5yMzQ5ZDJycFZIZXpzeTN2Q2dBbE5DU2VjS252TWluRUV2UXNIUmpLdTFVTlhFNmtQYm5lbldiR3hUSHRnaXlhY1BOZFdQTDBxRWh5VUx2Y0gzV1B3R2NrcWF0dHNZbzNSZVlqa3BDVGtlU0x4cmdaWU1vbUVaVDFVUk1IQlRNRGZ5Uy1MN1dVdENxTXFaajIzWlBEbTIwZkZveXE4?oc=5"
+      },
+      {
+        "title": "Industrie manufacturière : les prix à la production en hausse de 0,2%",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR1dIcmI1bmVzOFM4cXkzU0dqY1NWaTJWektIbDh0NGlPZmVrU2Y4aDA1b0loMzUzZDQwNy01Mll0YlE1ZGpyUW9ybUtMTlVjSzl5SGhYc3BiWVNaa0dHNG1GcDNIZW40c0ZqT0ZoejdueVU0bDcwR0JlYkpKZVRXX0NwaDNDMjdEd1l4WnVvV0g4bWlZUHc?oc=5"
+      }
+    ],
+    "generatedAt": "2026-12-02T08:38:32.067443+04:00"
   }
 ];
