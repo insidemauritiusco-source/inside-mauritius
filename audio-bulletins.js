@@ -38,5 +38,45 @@ window.INSIDE_MAURITIUS_AUDIO_BULLETINS = [
       }
     ],
     "generatedAt": "2026-11-27T09:12:50.196742+04:00"
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "morning",
+    "audioUrl": "audio/bulletin-morning-2026-12-04.mp3",
+    "headlines": [
+      {
+        "title": "Cabines d’essayage à Maurice : une cliente affirme avoir été filmée, comment protéger notre intimité ?",
+        "sourceUrl": "https://www.inside.news/cabines-essayage-maurice-intimite-voyeurisme-recours/"
+      },
+      {
+        "title": "Cœur de Ville Flacq inaugure une extension de 13 187 m² et 360 places de stationnement ce samedi",
+        "sourceUrl": "https://ionnews.mu/coeur-de-ville-flacq-inaugure-une-extension-de-13-187-m%c2%b2-et-360-places-de-stationnement-ce-samedi/"
+      },
+      {
+        "title": "Lutte contre le sida : Le partenariat entre le Mauritius Prison Service et renouvelé pour deux ans",
+        "sourceUrl": "https://ionnews.mu/lutte-contre-le-sida-le-partenariat-entre-le-mauritius-prison-service-et-renouvele-pour-deux-ans/"
+      },
+      {
+        "title": "France : le Parlement échoue à trouver un accord sur le logement, que va-t-il se passer ?",
+        "sourceUrl": "https://www.inside.news/france-crise-logement-echec-compromis-decembre-2026/"
+      },
+      {
+        "title": "Un homme de 30 ans arrêté avec 52 bandelettes de papier imbibées de cannabinoïdes synthétiques",
+        "sourceUrl": "https://ionnews.mu/un-homme-de-30-ans-arrete-avec-52-bandelettes-de-papier-imbibees-de-cannabinoides-synthetiques/"
+      },
+      {
+        "title": "Nouvelle-France : Un homme de 40 ans arrêté avec 25 g de cannabis",
+        "sourceUrl": "https://ionnews.mu/nouvelle-france-un-homme-de-40-ans-arrete-avec-25-g-de-cannabis/"
+      },
+      {
+        "title": "Chagos : le projet de loi opposé au transfert de souveraineté reste en suspens à Londres",
+        "sourceUrl": "https://www.inside.news/chagos-parlement-decembre-2026/"
+      },
+      {
+        "title": "Olivia : 41 plantes de cannabis déracinées dans un champ de canne",
+        "sourceUrl": "https://ionnews.mu/olivia-41-plantes-de-cannabis-deracinees-dans-un-champ-de-canne/"
+      }
+    ],
+    "generatedAt": "2026-12-04T09:56:36.712442+04:00"
   }
 ];
