@@ -38,5 +38,45 @@ window.INSIDE_MAURITIUS_AUDIO_BULLETINS = [
       }
     ],
     "generatedAt": "2026-11-27T09:12:50.196742+04:00"
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "evening",
+    "audioUrl": "audio/bulletin-evening-2026-12-04.mp3",
+    "headlines": [
+      {
+        "title": "Alerte aux méduses à Péreybère : Baignade déconseillée dans les zones concernées",
+        "sourceUrl": "https://ionnews.mu/alerte-aux-meduses-a-pereybere-baignade-deconseillee-dans-les-zones-concernees/"
+      },
+      {
+        "title": "Petit-Verger : Un homme armé d’un sabre arrêté après le braquage d’un commerce",
+        "sourceUrl": "https://ionnews.mu/petit-verger-un-homme-arme-dun-sabre-arrete-apres-le-braquage-dun-commerce/"
+      },
+      {
+        "title": "Saisie de drogue à Grand-Baie : Rs 65,3 millions de stupéfiants découverts, deux suspects arrêtés",
+        "sourceUrl": "https://radiomopep.mu/saisie-drogue-grand-baie-65-millions/"
+      },
+      {
+        "title": "Egallys contre l’ICTA : le Conseil privé ordonne un examen de la contestation sur le fond",
+        "sourceUrl": "https://www.inside.news/egallys-icta-conseil-prive-contestation-fond-2026/"
+      },
+      {
+        "title": "Policier révoqué : la Cour suprême annule son licenciement et rappelle le droit à la défense",
+        "sourceUrl": "https://www.inside.news/policier-revoque-cour-supreme-maurice-droits-defense/"
+      },
+      {
+        "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5"
+      },
+      {
+        "title": "How Europe is working to make housing affordable",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMkxOZ19WZ0p0NkpuVXZMVlRJdFFRQjJwcjJIRDVXSmM0YUhPQlgwNWhUMktvMHZXLUN0Q0ZNYXBZWkRQTmZ6M3hzU1NRRFVRLTF5WVY1a2Y5NzhMY2c2bXI5TmRQYXhPM0poNTRhTkxKR2xfaDBfcGk0ano4VTVlOEdQcjI?oc=5"
+      },
+      {
+        "title": "South Africa assumes Chairship of International IDEA",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd2JtN3o0SjZZaGlQc21POU52dlY0M2pqSVNmeTNOUi1tSml0c29LaXo3c2xkTmdvZTNIcVYyZUFxRHZvV1pRVTNKX1pGSl9Pd04tQ3FrVnBNZDAwdEcwd3lzYXpUWXZKa2R0eEtfc2J0d1Z6bW1KUTFjNHJmRkpGVw?oc=5"
+      }
+    ],
+    "generatedAt": "2026-12-04T18:46:02.446474+04:00"
   }
 ];
