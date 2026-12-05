@@ -1,42 +1,42 @@
 window.INSIDE_MAURITIUS_AUDIO_BULLETINS = [
   {
-    "date": "2026-11-27",
+    "date": "2026-12-05",
     "edition": "morning",
-    "audioUrl": "audio/bulletin-morning-2026-11-27.mp3",
+    "audioUrl": "audio/bulletin-morning-2026-12-05.mp3",
     "headlines": [
       {
-        "title": "ASEAN must move beyond its fear of external support",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVZQZkRyY2FxLUhMLXc5Tzl3XzRIT3V4R3VsYVFUVnZrb3VwLW8yMnBvNElEX0RKY1MzNk5SYVNxdGUzOHUyNjdRdkd6bHV4cHYwdHR3Y3ZGRzdGazlZaW83elBwQVRiTnVrM0V3b3luMHVyTjFZaGIyV216dzdOVmxzWjFjazJ2ZzhJRExQRTZvVms?oc=5"
+        "title": "Météo Maurice du 5 décembre : jusqu’à 33 °C et des averses le matin et la nuit",
+        "sourceUrl": "https://www.inside.news/meteo-maurice-5-decembre-2026/"
       },
       {
-        "title": "Bolstering resilience in the Pacific: The building blocks for a regional partners agenda",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3YyMmJ3MjRlMVZQMnhMZDE1U3FXbGRVMWViaUxXU3FsSWFjMHRiOFZBZGFHNTlEckdPOFE1MkN4MHZOdmwzOTVPVlVKNVQ1c1Z0di1JdUJEUEZXR2VxUmpLRTYxOVpBb3RETURrUnB5Z2dyZWNpcXRyeGpnd3JaOFE3OHFmNjUzdjBpN1NzSTJHUnVGTUdOS3hOU1prVTREa1ZHcGdQaU5lTDNWdDlMNg?oc=5"
+        "title": "On-the-job search in Europe and the US",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mTTEtYTBONHl1Q1hMVWpIMVZUdmtfak9PaWhLV3BBNm5Ga3hWUld2TWQwS3dQVmp2cm5ZRTFDUTdMWVlqaF9xTFNJUlRUQlkzMEdDOWtoX0FpUDh2OXdKMERJTGVzZw?oc=5"
       },
       {
-        "title": "South Africa and New Zealand Players Not Post-Match Drug Tested in Rugby’s Greatest Rivalry Series",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS1RHYnU0RGVRWWtSdjFjUjlyckw5VnVuN1RwWWROalBSZk5NNjZRcjBOM1hTdkFQTEZkUFFtQ2o2aF9YQ1prRURGZk12TXVaVVJKMWZqS2pMYThGM0tPV1NobU5GeTJmLXFUVGNNbExvb2JoWTJSRUxrLTYzTFpNdExEaTdGVjNjQTVSNUZwRW12WXJ6QUpSZGUxX1VhWEp1OGc3U0luMGtralh3ZkFPenI0YnRidW44WXNieXNOWElCM2dEQm5IWU5scmlRT2U2cHZvRnJveTlSajZWLXpKRkNvR2taMFFLOEE?oc=5"
+        "title": "U.S. F-16 downed near Hormuz, pilot rescued by drone boat",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WaFAzdFhZbElrSkhLSE9rck5FZnRmRE9XeURCVW5OWkhTWVVUd2FodFNfVzYzYTJBOTlDcDBEd1IzUk4weFlzYnJrdmI4YkNjbjMyQjBranF6a25fRmZ6ZlJyM2pLSWdYOUY4dw?oc=5"
       },
       {
-        "title": "The dangerous illusion of Middle East peace",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjBmV2dGcUtiU3A2ZmtWQWhtNGxpZjRoQ213eFI0em93VkZSbGw4d0hORHZac2I5UTdXdTNMRnY2M3Z3ZFgyZm83ZHNCdEgzTGF5MHZxRHUxOHF0X2FwLTlmSVZFSEhLTm5TRGRWYXhqRUYxcThaN0xTalhBVVQtS09hd0YxZ2NucVE?oc=5"
+        "title": "America and Europe will not agree on Ukraine",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzhiUzBWU0NKNkpwcW5MN0tYZjc0cUh1UlpveGdOMDFfYldlOTBMdE44NzNodWhGNzBZdVBzVm01NzBHQ0I4Qmh0U05jRjNIN3hZa1B3U3Y1UUZaRkE2SW55Z2RkNlFBTEhUd29IODdzRDYzYVNUcmxUR2tFTFFXcVdkLUhhZGtOWGg2cWVjU2U?oc=5"
       },
       {
-        "title": "Norse Atlantic suspend ses vols et avertit d’un possible dépôt de bilan",
-        "sourceUrl": "https://www.inside.news/norse-atlantic-vols-suspendus-risque-faillite/"
+        "title": "RH Makes Middle East Debut With the Mercedes-AMG Petronas Formula 1 Team Abu Dhabi Club",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdTczNG1fR3Ntb2RSaV9CRldZM3NRVkpXZFVNSEM1ZHJfcHZmZUM4ZlZPMDhBVHRmVlJwSW9QWXduRlI4enAtb3hWMzhEOVFLVDNXZkhVd09NbmlWVDRJM1hoODNfb2RtNFRNWXcxMFJiM2laVzhLaE14WlVqUUY1UzIzMWRWNWkxMzZHa3RIOWMyeG1hdXF4Zm9GRUQ2NWNJUmVldHZ6Z3VDdG93MlZoQ29hbw?oc=5"
       },
       {
-        "title": "Jensen Huang: How the Nvidia scandal exposed the risks of Asia's big AI bet",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51TDBpUzhfN1drWDJYSTJWWE02Z0REZmJ0emFrUE1ldXU5X0JQVTlqOVNHUTdZV2g2RS10SmliRnJWNnNZeTcyYnlFQ0cwbnNkVVNvR0Jqdk9jQTQ?oc=5"
+        "title": "LNG’s waning reputation casts doubt on future growth",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN0FkaDVlQVBwN3pPemI4cW1DN2djdEhfMnIxeXBkUlB4VUFDQ1FjVlRTaG9COERINEhXWEVBTC02WXFXUVY1MEtRVXRSNm5TNkFOZ0JoWURKWU9vTHlSUE94WlRYOENlcDlmQmh4VmhRa181MmY2bkFvX3kzMnlVLVFwNG1LOTZQZnNFc0NKR2RqTUE?oc=5"
       },
       {
-        "title": "The IC Story – How we helped shape journalism in Africa Part 1",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSy1LTnRwMWJnd1JtZkROSWxrTkh1cFYtRGtMeUl5Zlg1RDhNZVRXRC1rUy0yaW9LU2xnV1NraTh4by0zRWsyMXhkOEN6cGhpMDJmTjdabWhoYTRNZ05FQzdRSnIwbEhwcXVYcTdfMVJsaEVCMDNvbFNlQkpybW1oSnNOVTFQazdsM2pBaUxLbHFYRy1kUmJ2ZWcwWkdCX3ItRDVlZEN3?oc=5"
+        "title": "Conflict in Middle East creates conflict in Westchester County community",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdktnREdhamRqdFQzSlY5UlNjVEZEVDk2MnNhcXpBOVFWN1JnaTQwSUFvTk1wRkpiQjltY1ZmaVpFNHZCb1k4V1ctTEpRRGVra0dPMlpJdkM4amVMZGNqOXY2bmdvbWZwLW5QakZ5blZjNE53Ui1sVjQwRVFNMUVQQk9oRW5xbC00SU4tdEM2bDNOYW1uWHZVR3JsX055NGdjZVU1YnpDWQ?oc=5"
       },
       {
-        "title": "Trump says he asked Putin to 'pull back' military aggression throughout Europe",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTBqZDFmdVZMYUhDSHRObmlwNXBGNXRpXzdBVnBTc2hZTk54NU9BYThqQUswalJPMklvaGhHNmJiNW5venFCYk1FbjdNQUdJU1RISjlXbGtpc0lWektRUThRNEhOdFdSZ3B3cGZTSlk5blFMWnhGOGNfaEFjbzBha29XdlNxTXUzemUzR1FIc0FPc0kybGZLSmp5OVNNSGRLOXNZM21pd0Fac2prOVoxcC1rMnFIUQ?oc=5"
+        "title": "One of the world’s largest insects is making an incredible comeback",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JSlBwcVJVdl9SeUhpZzhTTFBjVVlxYmVfUUZzSTdqUVNLLWMxM1pYWmhEeGh0SEo3Wndod3JrU1lkbW1VQUd4ZVV3UjlpVXRvSzJDeDl1a24wVGlQVVFzeHhKRzg1Z2dtTXF3bDdLQQ?oc=5"
       }
     ],
-    "generatedAt": "2026-11-27T09:12:50.196742+04:00"
+    "generatedAt": "2026-12-05T08:19:04.824592+04:00"
   }
 ];
