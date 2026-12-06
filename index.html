@@ -543,5 +543,19 @@
   </main>
  <div class="container"><p class="im-live-time" aria-label="Current Mauritius date and time">Mauritius time: <time id="im-mauritius-clock">Loading…</time></p></div>
  <footer class="site-footer"><div class="container footer-top"><div class="footer-brand"><a href="#home" aria-label="Back to Inside Mauritius homepage"><span class="footer-wordmark">INSIDE <b>MAURITIUS</b><span class="heading-dot">.</span></span></a><p>Local stories. Wider perspective.<br>Made for Mauritius, open to the world.</p></div><div class="footer-links"><div><h3>EXPLORE</h3><a href="#home">Home</a><a href="world-news.html">World News Desk</a><a href="live-updates.html">Latest News Updates</a><a href="statistics-2026.html">Statistics 2026</a><a href="election-statistics.html">Election Statistics</a><a href="fmp-statistics-2026.html">FMP Statistics 2026</a><a href="#latest">Latest stories</a><a href="#videos">Video desk</a><a href="#events">Events calendar</a></div><div><h3>MORE</h3><a href="#about">About us</a><a href="#contact">Contact</a><a href="https://www.bbc.com/news/world" target="_blank" rel="noopener noreferrer">BBC World News ↗</a><a href="https://www.tiktok.com/@insidemauritius" target="_blank" rel="noopener noreferrer" aria-label="Follow Inside Mauritius on TikTok">TikTok ↗</a><a href="#top">Back to top ↑</a></div></div></div><div class="container footer-bottom"><span>© <span id="copyrightYear">2026</span> Inside Mauritius. All rights reserved.</span><span>mr.insidemauritius.com <span class="footer-heart">♥</span> Mauritius</span></div></footer>
+<script>
+(() => {
+ const clock=document.getElementById('liveClock');
+ const date=document.getElementById('liveDate');
+ if(!clock||!date)return;
+ function tick(){
+ const mut=new Date(Date.now()+14400000).toISOString();
+ clock.textContent=mut.slice(11,19);
+ clock.dateTime=mut.slice(0,19)+'+04:00';
+ date.textContent=mut.slice(0,10)+' · UTC+4';
+ }
+ tick();setInterval(tick,1000);
+})();
+</script>
 </body>
 </html>
