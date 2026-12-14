@@ -1,42 +1,42 @@
 window.INSIDE_MAURITIUS_AUDIO_BULLETINS = [
   {
-    "date": "2026-11-27",
-    "edition": "morning",
-    "audioUrl": "audio/bulletin-morning-2026-11-27.mp3",
+    "date": "2026-12-14",
+    "edition": "evening",
+    "audioUrl": "audio/bulletin-evening-2026-12-14.mp3",
     "headlines": [
       {
-        "title": "ASEAN must move beyond its fear of external support",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVZQZkRyY2FxLUhMLXc5Tzl3XzRIT3V4R3VsYVFUVnZrb3VwLW8yMnBvNElEX0RKY1MzNk5SYVNxdGUzOHUyNjdRdkd6bHV4cHYwdHR3Y3ZGRzdGazlZaW83elBwQVRiTnVrM0V3b3luMHVyTjFZaGIyV216dzdOVmxzWjFjazJ2ZzhJRExQRTZvVms?oc=5"
+        "title": "Europe To Scrap Gas Storage Rules",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOejJ6S3VXR3MzWFc4aEpNVk1PYjhqSkFpRlNVblM5aVI5d1VWTk4wZVFZOFUwN08tNnpuZ3BDUXBEVXNxd0s2S3RQM3gtTjBYbXQxVnFGZDdISmpyY191UDJwS0lKZnlzUGwzLWVoZGFoMHYtZVhyQ2NLd2VURXdIQ2t2a2hiQVZ4ZG9sa2Nn?oc=5"
       },
       {
-        "title": "Bolstering resilience in the Pacific: The building blocks for a regional partners agenda",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3YyMmJ3MjRlMVZQMnhMZDE1U3FXbGRVMWViaUxXU3FsSWFjMHRiOFZBZGFHNTlEckdPOFE1MkN4MHZOdmwzOTVPVlVKNVQ1c1Z0di1JdUJEUEZXR2VxUmpLRTYxOVpBb3RETURrUnB5Z2dyZWNpcXRyeGpnd3JaOFE3OHFmNjUzdjBpN1NzSTJHUnVGTUdOS3hOU1prVTREa1ZHcGdQaU5lTDNWdDlMNg?oc=5"
+        "title": "OPINION: Japan and Israel: Defending freedom at both ends of Asia",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uMUIydXpwNThBalRlaHozZnRzSVo4SThxWFFqTGRvWURRWUlyZ1h5ZTVHRnh4VTZZVkY4T1Z2T3hzVU5IcFNkVHEtSW9IQS10TUkwa29pakIxZw?oc=5"
       },
       {
-        "title": "South Africa and New Zealand Players Not Post-Match Drug Tested in Rugby’s Greatest Rivalry Series",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS1RHYnU0RGVRWWtSdjFjUjlyckw5VnVuN1RwWWROalBSZk5NNjZRcjBOM1hTdkFQTEZkUFFtQ2o2aF9YQ1prRURGZk12TXVaVVJKMWZqS2pMYThGM0tPV1NobU5GeTJmLXFUVGNNbExvb2JoWTJSRUxrLTYzTFpNdExEaTdGVjNjQTVSNUZwRW12WXJ6QUpSZGUxX1VhWEp1OGc3U0luMGtralh3ZkFPenI0YnRidW44WXNieXNOWElCM2dEQm5IWU5scmlRT2U2cHZvRnJveTlSajZWLXpKRkNvR2taMFFLOEE?oc=5"
+        "title": "The case for Europe 'no longer makes itself' - EU parliament chief",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzBfQjlTSVlrZlhGQXBzNWM4MlhBejhmWEJtc3NKSDJ6c1hQcHluQlFkT0l3UVdHTnROLVFncjBEdDdYRkg5eGRyYUIyWHJiS2R2bDktNDRaX3hleXVzaW56cTlVSDlvbnhISEdtZ1Z6UVZFTkMxZU4zc0Nmai1HYU9ET1FBVm9ENUJya3JMeWZxLXNRUHZrTW8zVkZkUVF5ZkJKeWw1dG9DazBVRXc?oc=5"
       },
       {
-        "title": "The dangerous illusion of Middle East peace",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjBmV2dGcUtiU3A2ZmtWQWhtNGxpZjRoQ213eFI0em93VkZSbGw4d0hORHZac2I5UTdXdTNMRnY2M3Z3ZFgyZm83ZHNCdEgzTGF5MHZxRHUxOHF0X2FwLTlmSVZFSEhLTm5TRGRWYXhqRUYxcThaN0xTalhBVVQtS09hd0YxZ2NucVE?oc=5"
+        "title": "What the EU AI Act means for hospitals",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY2l6SlMydDZmUUhKMTBkVXcyVnBsWGdmTEFsYlFxVlA5X2hSVllwMjc5LU15M1ZSWlU1VlJ2Z0JaZElfR2c0MXN3MWRCaHl1NHg1a1RIOWttVHpqdDc3MkNOdUNGeGZVdkNJelBDSmt1aHhRMlVCRFJSU3c1ZFF1OEJ2cw?oc=5"
       },
       {
-        "title": "Norse Atlantic suspend ses vols et avertit d’un possible dépôt de bilan",
-        "sourceUrl": "https://www.inside.news/norse-atlantic-vols-suspendus-risque-faillite/"
+        "title": "ASEAN’s place in a divided Southeast Asia",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wT2lqMS1BMVViSmJxUjJHNmI4ekFORFRUT2xMTHM2eklPclN6dUM4TVppYWVPQTZ1ODNOM0E2cENkWkw4RHJuQ24wRkFGUVRXeXVNZkJDTWJydw?oc=5"
       },
       {
-        "title": "Jensen Huang: How the Nvidia scandal exposed the risks of Asia's big AI bet",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51TDBpUzhfN1drWDJYSTJWWE02Z0REZmJ0emFrUE1ldXU5X0JQVTlqOVNHUTdZV2g2RS10SmliRnJWNnNZeTcyYnlFQ0cwbnNkVVNvR0Jqdk9jQTQ?oc=5"
+        "title": "A Peace Dividend for Whom? Transactional Peace Mediation in Africa - Insights from an Expert Workshop Conducted in Berlin in September 2026",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdURrc2YxNmdfa1VOYzJVUi0zMU80X3ZOUnNvQ0dQc1RxWl93SmZmdTNEY0dCLWRCNVUxLVViN3gxUU81YjBwVEE0TWxDcVhtRDd4V2dJUHR0LWlZN0RqdUVpVTUxMkU1bWNSZlljSFBUZTdxY240MHV3Q1E1V19SdE82R01ZTnFMSnA0Z3lMdWVEUm9hcy1veXQ3U2lQRGFnT1BiNjNxYlNVNWwwbWEtS01HVUcxemtlVTVsNHNNQldjS3RUQkVQUzgtZ243SGVKUXVTa0ZXeTd5Z0x3YUQzNC1R?oc=5"
       },
       {
-        "title": "The IC Story – How we helped shape journalism in Africa Part 1",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSy1LTnRwMWJnd1JtZkROSWxrTkh1cFYtRGtMeUl5Zlg1RDhNZVRXRC1rUy0yaW9LU2xnV1NraTh4by0zRWsyMXhkOEN6cGhpMDJmTjdabWhoYTRNZ05FQzdRSnIwbEhwcXVYcTdfMVJsaEVCMDNvbFNlQkpybW1oSnNOVTFQazdsM2pBaUxLbHFYRy1kUmJ2ZWcwWkdCX3ItRDVlZEN3?oc=5"
+        "title": "Central Asia emerges as a new focal point for Donald Trump at G20",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GZlB6YUFnUUdsaUowWWN6SUpOVHZCRkxYQUhnbTAtamUzUGtrM1BvZ2YyMVJUeEJHb2FJcldDSnp4YUw5YkV2Rlp1UkQzOThWR1N0cFpRN3J2WFMzclM0?oc=5"
       },
       {
-        "title": "Trump says he asked Putin to 'pull back' military aggression throughout Europe",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTBqZDFmdVZMYUhDSHRObmlwNXBGNXRpXzdBVnBTc2hZTk54NU9BYThqQUswalJPMklvaGhHNmJiNW5venFCYk1FbjdNQUdJU1RISjlXbGtpc0lWektRUThRNEhOdFdSZ3B3cGZTSlk5blFMWnhGOGNfaEFjbzBha29XdlNxTXUzemUzR1FIc0FPc0kybGZLSmp5OVNNSGRLOXNZM21pd0Fac2prOVoxcC1rMnFIUQ?oc=5"
+        "title": "South African rand softens as focus turns to inflation data",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnUycjctcERpTmFfN3hvcmNrMzlDRkpEdWZiZUMyam9OeWlCMWhuTk9kYVJ0cXRsMmJnYTlFaWh4bm9pSHNjZXdXTGRHVHc0bk9yX25ta3o2R0RCeDFEWVo0WEdHYzBZc2JDTkNyeWctcjMxWGRUV2lvWGlOQncxRWZGbVlJdVNVWkxDUXpxUEdjV3gtZ093ZFVCaFdsTlF6RkVLag?oc=5"
       }
     ],
-    "generatedAt": "2026-11-27T09:12:50.196742+04:00"
+    "generatedAt": "2026-12-14T19:37:39.960761+04:00"
   }
 ];
