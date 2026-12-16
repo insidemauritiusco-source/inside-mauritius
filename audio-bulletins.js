@@ -1,42 +1,42 @@
 window.INSIDE_MAURITIUS_AUDIO_BULLETINS = [
   {
-    "date": "2026-11-27",
+    "date": "2026-12-16",
     "edition": "morning",
-    "audioUrl": "audio/bulletin-morning-2026-11-27.mp3",
+    "audioUrl": "audio/bulletin-morning-2026-12-16.mp3",
     "headlines": [
       {
-        "title": "ASEAN must move beyond its fear of external support",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVZQZkRyY2FxLUhMLXc5Tzl3XzRIT3V4R3VsYVFUVnZrb3VwLW8yMnBvNElEX0RKY1MzNk5SYVNxdGUzOHUyNjdRdkd6bHV4cHYwdHR3Y3ZGRzdGazlZaW83elBwQVRiTnVrM0V3b3luMHVyTjFZaGIyV216dzdOVmxzWjFjazJ2ZzhJRExQRTZvVms?oc=5"
+        "title": "Dentons advises Mihad on its strategic investment in TGCC Middle East",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLVpXUmtMWm1MV3NWR09lbG9mekZUTHQ4d295c2tTOXozdWt5c19tOVJNNmg1dW1oSEFESzhRNVJkZDBQaV9la0Fkd3ljSExRUFZPTGZZejI5SV9hMklqcW5NWkFKUnBIN3RlbDh3SmZRNmtuczRqQTRONU9NZlB5ZFAtTDZMQnNyTGF6dGFsU21fM2I2N1hmMU1VZHJKM0prb3ZnZXFka19WTkJpN3FOVV9DZVhsSTR4NUNpU2FaRmhLSG0wOEtjQW9SYk9LRTA1QlFBQUNHZ2s4WWFzS1VNSjBRODRmOWc?oc=5"
       },
       {
-        "title": "Bolstering resilience in the Pacific: The building blocks for a regional partners agenda",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3YyMmJ3MjRlMVZQMnhMZDE1U3FXbGRVMWViaUxXU3FsSWFjMHRiOFZBZGFHNTlEckdPOFE1MkN4MHZOdmwzOTVPVlVKNVQ1c1Z0di1JdUJEUEZXR2VxUmpLRTYxOVpBb3RETURrUnB5Z2dyZWNpcXRyeGpnd3JaOFE3OHFmNjUzdjBpN1NzSTJHUnVGTUdOS3hOU1prVTREa1ZHcGdQaU5lTDNWdDlMNg?oc=5"
+        "title": "How Southeast Asia can make US–China cooperation work",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2VEdGR6M2w2TEpYUU9MWnAxQ2haUFYzMWQ4RnZybWQzYTBmdHhjLW10bmdUWV84ZFMyajQ0Ri04eVpEQWlJTUVqNDIwYS1BY1FFZXhxOHdyXzNrbG11RlNnU2xnOURJREdMdFdvQnUtcjFpUElvQ0lZUkdFTTJnb0w5VWt2V1pRNFh5bXBvN0tEZ0Q2eTdsYjg2Z0ZqNUpZ?oc=5"
       },
       {
-        "title": "South Africa and New Zealand Players Not Post-Match Drug Tested in Rugby’s Greatest Rivalry Series",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS1RHYnU0RGVRWWtSdjFjUjlyckw5VnVuN1RwWWROalBSZk5NNjZRcjBOM1hTdkFQTEZkUFFtQ2o2aF9YQ1prRURGZk12TXVaVVJKMWZqS2pMYThGM0tPV1NobU5GeTJmLXFUVGNNbExvb2JoWTJSRUxrLTYzTFpNdExEaTdGVjNjQTVSNUZwRW12WXJ6QUpSZGUxX1VhWEp1OGc3U0luMGtralh3ZkFPenI0YnRidW44WXNieXNOWElCM2dEQm5IWU5scmlRT2U2cHZvRnJveTlSajZWLXpKRkNvR2taMFFLOEE?oc=5"
+        "title": "Office Hours: Intro to America’s Seed Fund at NSF | NSF - U.S. National Science Foundation",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNENucGhLV0RybUg3Si1BRmJubkhMU2lJZGNjdmFzaWZYR19CcXZ2Qi1KZ1NkMm04VHJnM01MaklfYW9TMEdLaVl3cVdLZmZNLWRRdzdENDBCaVQ2TDBKeXF3ZGRabXlTTEEtWjEyZWhSVHZWSlIxN29NY2ZfU19KazAwZ0lpLVVL?oc=5"
       },
       {
-        "title": "The dangerous illusion of Middle East peace",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjBmV2dGcUtiU3A2ZmtWQWhtNGxpZjRoQ213eFI0em93VkZSbGw4d0hORHZac2I5UTdXdTNMRnY2M3Z3ZFgyZm83ZHNCdEgzTGF5MHZxRHUxOHF0X2FwLTlmSVZFSEhLTm5TRGRWYXhqRUYxcThaN0xTalhBVVQtS09hd0YxZ2NucVE?oc=5"
+        "title": "Understanding China’s Critical Minerals Strategy in Central Asia",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0M4QUx5SnA4b1NyTVo0V2JFbjNIOW1WX3pNRFdobFdIQUpPVUdXT01GZHRZTVdEbHo5YlVEQ3lXUGl0aDh3ZVd1c3R2bTlUZncyNG1FYkN3LVMwYkJtcGY0UHpxVXhpc1dKeHNEQU9EUmZaTGNkbFYzZzNaRmc1ZA?oc=5"
       },
       {
-        "title": "Norse Atlantic suspend ses vols et avertit d’un possible dépôt de bilan",
-        "sourceUrl": "https://www.inside.news/norse-atlantic-vols-suspendus-risque-faillite/"
+        "title": "Today’s top news: Libya, Sudan, Central Asia, YPS",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mbVBYTzhnT1VYV1dzT0I4OHR3WGZQZ0Q0MHNqZFdMZG41X2lzZHpKRlZaTmRqNUJPakk2OERsUWhzMEVCSVUya2VDWWdHS3h0aHJPS1d0dG9UQ2xzOUZlYVJTSGpkZk5kaVIwOEV3SGVBdjB1RnZxX2dFV3g?oc=5"
       },
       {
-        "title": "Jensen Huang: How the Nvidia scandal exposed the risks of Asia's big AI bet",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51TDBpUzhfN1drWDJYSTJWWE02Z0REZmJ0emFrUE1ldXU5X0JQVTlqOVNHUTdZV2g2RS10SmliRnJWNnNZeTcyYnlFQ0cwbnNkVVNvR0Jqdk9jQTQ?oc=5"
+        "title": "VIDEO: Cornyn Chairs Hearing on Bolstering America’s Defense Industrial Base, Addressing Workforce Shortage",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZTM1VGtTNXptb2RpSi1UVUE0NjNtOUQtTmFVYXM4YzZPSlJmNk5yWjYtcmVMMVJ6UUFoNUhiTjRYYzVfd1Axd1UzbXRjUUJ4bmhXSzhTMU8yUk1zMWxzYkJRaDR3bnNqemFSVm9aUnpsVi1ZSHFucDFrNUR4bnZjS19rUXNvZVkyaGt6dUJhaUN3aTBxcEVtZXNEVWtSbTAtejBQU0ZJVVh0S012Z1VDZUpkUXdLYUE3eU5zR0pEaGhBclg2Wm5aUXRQa3haRnZlNXA0azBMNA?oc=5"
       },
       {
-        "title": "The IC Story – How we helped shape journalism in Africa Part 1",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSy1LTnRwMWJnd1JtZkROSWxrTkh1cFYtRGtMeUl5Zlg1RDhNZVRXRC1rUy0yaW9LU2xnV1NraTh4by0zRWsyMXhkOEN6cGhpMDJmTjdabWhoYTRNZ05FQzdRSnIwbEhwcXVYcTdfMVJsaEVCMDNvbFNlQkpybW1oSnNOVTFQazdsM2pBaUxLbHFYRy1kUmJ2ZWcwWkdCX3ItRDVlZEN3?oc=5"
+        "title": "New feed database to guide climate-smart strategies in Asia, Africa",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kcW5jR3JDeGtQMm9TM3NTWnFmdFp4Z2xPSkpFZWFGLXZzTTIxNnhmV0h3LW0xTEZDRzVSUVhyU3FMOElHUWJzYU5ORHRDV3VVYklRa0t5SWtzOTZobjdmTXBBbURUZGxScEVLVDYxdFAxc002eUNBVFVXcTRHQQ?oc=5"
       },
       {
-        "title": "Trump says he asked Putin to 'pull back' military aggression throughout Europe",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTBqZDFmdVZMYUhDSHRObmlwNXBGNXRpXzdBVnBTc2hZTk54NU9BYThqQUswalJPMklvaGhHNmJiNW5venFCYk1FbjdNQUdJU1RISjlXbGtpc0lWektRUThRNEhOdFdSZ3B3cGZTSlk5blFMWnhGOGNfaEFjbzBha29XdlNxTXUzemUzR1FIc0FPc0kybGZLSmp5OVNNSGRLOXNZM21pd0Fac2prOVoxcC1rMnFIUQ?oc=5"
+        "title": "Bulldog Pub named ‘America’s Best Soccer Bar’ for 2026",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWWN5a1U0M2dfQTJ2cmJyRldRSWhqdXRoWGpBSjJ2YmxTcUY5TGktX1ZLQU5VWThuYXltM2hTR2FYbFAzVGdEcXBucHVmN2lidEEzdzhfYThHQ0NvaWlqSWVORE9ucVo1a3FkbzVXTlY2dnU2T3VSRmdqVVRGYWhEbnptVjdHQQ?oc=5"
       }
     ],
-    "generatedAt": "2026-11-27T09:12:50.196742+04:00"
+    "generatedAt": "2026-12-16T10:33:32.259297+04:00"
   }
 ];
