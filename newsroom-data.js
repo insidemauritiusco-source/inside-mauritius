@@ -95,22 +95,22 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQU5IWWZkQXNlbU1kMWtqZExEMlFZdXp4VVBSTHZuSDJCMlNQekpXMHZlQkxOVWZiVkIzWWFDMkZfMVVGdG1Gd2tsOXk0NC0zOTFIUV95Ujh4LUNON2ZGX0g2N01BQzFSNXlxQTFPZS1fcFA0NHZIUllHZFBualk0MGFGRWJKYjAtb1hsN1pGQ19WNFpPVTBoRkl2aHBfdnJRWUNiaFRnVmtFVVhsMmViV2g0SXphQ2YxeHpBT3J1VDRBQQ?oc=5"
   },
   {
-    "id": "source-d76ad9146f3f733f",
+    "id": "source-0b57b88d99314e68",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
-    "title": "\u00c9conomie bleue : Maurice vise 25 % du PIB d\u2019ici 2035 et mise sur des investissements de 325 millions de dollars",
-    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
+    "title": "\u00abMes enfants attendent le P\u00e8re No\u00ebl alors que je me demande comment remplir le r\u00e9frig\u00e9rateur\u00bb",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
     "date": "2026-12-17",
-    "publishedAt": "2026-12-17T15:49:00+00:00",
-    "author": "Top FM (external report)",
+    "publishedAt": "2026-12-17T15:57:44+00:00",
+    "author": "L'Express (external report)",
     "image": "cover-mauritius.svg",
     "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
-      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 17 December 2026 at 19:49 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 17 December 2026 at 19:57 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
-    "sourceName": "Top FM (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObElnT0k1VVVrczFLSGpmLW9RNWhnalowWDRxd3NIdTMzQy1EelY1SkdIOE1OZmVCYzJiT1oxTTRNbHA0VG9COG9HaFI0bnpJa0NDRzh4M1BfdENoc0M2MlBzWF9JR0Q1dDdPX2VHQ3VHRXotcFZiWUxNMWRJUEVjeFFNeVZwdldtbzNSQW52Wjd0cHdRSGNHS1RxUkVXYkNRS2hmVWJoU3NXNVQ2VE9rbkd4Mzh4TTFCQVdaUzg2aW53R0ZhNlVmbG9B?oc=5"
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0dzN1JsellLNlVDMFBSV1BJdVU1MU9lSjhCWEh1WE1iVG04akFqQS1NR0VTTkVvTDdKTzJwaGZScmNJbHQwbnBlYnctVmFodGs0WnJtTlNHMjd0b0s0SGUtaHBpRzlfZGdhNHhlVWVkUWFIX2hZakxVUnh2S2V0Y0xEYlJlT2YyQk5HWERybG9fcEwyanAzZVJLdzlMdV9YTlNLbl9VM0Qzc3pnYmlLNmc4Y05OWHhRVWxvTw?oc=5"
   },
   {
     "id": "source-40d2745f6ab5befa",
@@ -883,6 +883,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10cFBVRWw4c3k1NVd6cTUtYmFjbHRVbkVSTWZVVXJVbjAtZGFGWkpqdVJsTlg5MC1rNHR6dm9XQUxsR2tYb3piWnU4MklDcm51X0pFUlJOUXFHZjJVLWhFVEpaempQaTNuZUYtaEMxRGdBN2ltamJiTg?oc=5"
   },
   {
+    "id": "source-50c1a98776a1f865",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "NCE 2026 : Un taux de r\u00e9ussite de 70,2 %",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-17T05:57:27+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 17 December 2026 at 09:57 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHVXdLQUlpeHh1LU94cE1Vd2h0Qnd1YUxKeUtFTmN4clFHdDZRWHMta1JvdXVfajVGaXVva19xQW5qSWpBLUlUdXNJUGh2UHlsREFnaDFUWnJwMzVKSXV2R09KaTBROWR6R0E?oc=5"
+  },
+  {
     "id": "source-a9c24b69c360652a",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -991,24 +1009,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WUFZLYUZDTFB5NDFHZTkydFpCbFpUUHAwNlFBbzJlLTl3aVFaYVgtWWZFbXctV01SZnZTTlN2WnFPZmU4Q2tZbjJOdFBWTkxRM29xOS1Hd1U4TnU0WExBdWh3RVFuRzlyYzRVc1lEZkFqRy1HWXc?oc=5"
   },
   {
-    "id": "source-98cbd5654e432800",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Les 82,5 kilos de cannabis d\u00e9couverts dans un appartement \u00e0 Grand-Gaube sont-ils issus de la cargaison du yacht ?",
-    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
-    "date": "2026-12-16",
-    "publishedAt": "2026-12-16T17:07:42+00:00",
-    "author": "L'Express (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 16 December 2026 at 21:07 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU3J0YnM5RkgwcjRxN0VieHo5ZjlkZV9NVnFlbjJpRWN4bzktSUY0WWN0RFVXekw3WU0tb0NFWmJlcHc5R2ZUV21xZkdkbjRTWm5ZTkNWN2hpQjNLdzROVlBMeUpSZXFqcUt2TEJ5czExWGVfc0lpNk5wSy0wV1k4RTB6M1JEaWJSTkQyc3llWU44MUIxWFo0a0JDZDlxQ2g4WDFUM09mV0hQOEx3SDhaWlpicXZKT2g5cmFJc1dmbGRIb2NkNVhvZjRyVm9fTVExYWx5NTFB?oc=5"
-  },
-  {
     "id": "source-5d81e7fe36da2a7d",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -1063,24 +1063,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZGNicWlFSHdZYmw4U3NJM2ZzOTduLUk5N3B1SVZUMmZLSDFxQzR0bkRPS2t5X2FTa1Y4ZG4zRW41Tk00OWZfcWtXR2pkSlJEeXh4YlB3NzdVMzdZUkw3UFB3NXE2ZmkyemZDd0FRY05JWlEzWEVxUWVTbDNiNloxemg5cTRnZUNqcFlyTTNPYlRDSjRUeXdIMFZpX2d3U1IxNW9pZkg0ZUZkT0tuSnN3OXQtbExjUQ?oc=5"
   },
   {
-    "id": "source-2fbbeb6a6c5c2481",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "M\u00e9tier : Saddat Barkatoolla, cordonnier par passion depuis 30 ans",
-    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
-    "date": "2026-12-16",
-    "publishedAt": "2026-12-16T15:56:37+00:00",
-    "author": "L'Express (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 16 December 2026 at 19:56 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHRYdUJFb2dsN2lCdEp1NjdzZkpZekJTNFcwS3BwRlBoTTctVXVsZGp5S0RUQTQ1Um5oenlGb19ETTFBRGloOUJDSWdJaEJXN0dSN1ZVQ09fRFUxdGR2OGpMQUJKek9DNGdOUDB4bjJ3bWZyTHRmZDBjTFJSSDNMZjljUXJlaEcxTi15OQ?oc=5"
-  },
-  {
     "id": "source-9a41eb29ac76aae1",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -1097,6 +1079,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaml6bnNsWGZ0UUFnQkU1QjlncTVtendFYkdZNGJubzNHVzlfTmhqWHpnaGNoVUlVa2VZeWEtSGZ3UDFqdGE5bGZQNUZFOENrVmlHS1BqMThvbHZ0MHdleWpXaTV3Mkx6bnlWY1NSUkFRcG8xMEU1YjB2aUd6VTkxUk5CM19zUQ?oc=5"
+  },
+  {
+    "id": "source-87338dd54397a752",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Bilan des minist\u00e8res l Osman Mahomed : Des r\u00e9formes engag\u00e9es, du chemin \u00e0 parcourir aussi",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T14:12:06+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 16 December 2026 at 18:12 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWDZIbDVTMzZkWkdEVkh2Rmotd3B5eW5VVmRiN00zcmFyUVVMOF9jNjE4RTBUUlM1TVRUNGRtTlhyQXV3WjE0bGRMekRNUmJ2U09IbmNSZ181a0h1akN2R1czWHNjVWh0azdKRkxKTzV1bmkyMHZkc2c3S2t0MkJrcW5fR0NQcHVqZHRYbnktcFdaLU03VXNZ?oc=5"
   },
   {
     "id": "source-70aab726bf0d6bdb",
@@ -1135,6 +1135,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iREJ0a3czdmpCZnV5b1lPY0hULVA5QlBZSmxvd0dWOFpKVkF6Q2tBVTM4QzNuODVpbDFCeTM0Y1QwRUZsZ0xiNGF2Q1YxcTA1U1dDcU94eFJTOHNDTHZTU19VR2RtazNmWFhaaFhYbTNta1k?oc=5"
   },
   {
+    "id": "source-87ac82753088cf6c",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Kevin Ramkaloan : \u00abAucune contribution politique ne doit acheter un traitement de faveur\u00bb",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T11:03:53+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 16 December 2026 at 15:03 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1BrSkpiWC1fQThjbDFJaURQcV9KZkk3SUc5M0psSG5pVXNJWFlpa3ZGUjhrdndYdUZJd3V4YTFPdTY4ajJ5eGdGMW5rdWV1MHRpTHVqUldfZXJPMnFnb3hHZlhKWnlsUWY5VkcxWkdlbE1KRnhIVUJIYThBMWpWTnNKOTU0RXdQQWJna2U4OWwxSHRYa01LR1pXLU5ieDUwaTJjTzJreHpXOFpsZ1BXb3NkaHU?oc=5"
+  },
+  {
     "id": "source-38998a7488ffc9cd",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -1151,23 +1169,5 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ283VWVXbXg5cmxRNXZObGFRQkRsQW9wd2dpRENVbnpaYnVQdURoNDA4OERWMTZsazBWQnUzdHJVQzR0UFh4aGpkT1NJTHpBT0d4VTk0ZzhkRFF6N21BcEROTzlXMzVWQ0Q3WkVzVkN6V0lmal96Z2FBOG1SVndVaURWaVBpN3k0UE85OGJRc21IcGhKblhZVnA5ckJsQk5FWHNzRVVVckVidw?oc=5"
-  },
-  {
-    "id": "source-3f5081791b073765",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Cybercriminalit\u00e9 : les g\u00e9ants du num\u00e9rique font obstacle aux enqu\u00eates mauriciennes",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
-    "date": "2026-12-16",
-    "publishedAt": "2026-12-16T09:20:00+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 16 December 2026 at 13:20 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2NYM2VfV0hwUkd5X3RtMkFhendPZE9XTkZBWFFNZGJRVEVUaUpGTDJEMV9sV0pkZ29NQWxSb0FOT2JwN205cVN6dGxtaDYxMlVZMjNuQTBoVFUtU2xVWXJ6OWc0Mnd2Q1pzWVQzUFZ2aUx0SjNMbXAyWTYyMmFfVmp4S2l1SWtCcHR5alZLVTNoNTJ4TEdRbGNmQjVBMFRlUDZUTDFn?oc=5"
   }
 ];
