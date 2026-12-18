@@ -1,7 +1,7 @@
 name: Natural Voice V3 automatic review
 on:
   push:
-    branches: ['review/natural-voice-v3']
+    branches: ['review/natural-voice-v3','review/professional-reliability-20261218']
     paths: ['.github/workflows/natural-voice-v3.yml','scripts/natural_voice_v3.py','scripts/test_natural_voice_v3.py','live-updates.js','live-updates.html']
   pull_request:
     branches: [main]
@@ -16,17 +16,32 @@ concurrency:
   cancel-in-progress: false
 jobs:
   review:
-    if: github.ref == 'refs/heads/review/natural-voice-v3' || github.event_name == 'schedule' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'review/natural-voice-v3')
+    if: github.ref == 'refs/heads/review/natural-voice-v3' || (github.ref == 'refs/heads/review/professional-reliability-20261218' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')) || github.event_name == 'schedule' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'review/natural-voice-v3')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - run: sudo apt-get update && sudo apt-get install -y espeak-ng ffmpeg libsndfile1
-      - run: pip install 'kokoro==0.9.4' 'soundfile==0.13.1' 'langdetect==1.0.9'
+      - run: pip install 'kokoro==0.9.4' 'soundfile==0.13.1' 'langdetect==1.0.9' 'transformers==5.24.1' 'torch==2.15.0' 'huggingface-hub==2.5.0' 'spacy==3.8.18' 'thinc==8.3.14' 'misaki==0.9.4'
       - run: python -m unittest discover -s scripts -p 'test_*voice_v3.py'
+      - name: Smoke-test French and English synthesis without changing cached recordings
+        run: |
+          python - <<'PY'
+          import pathlib,sys,tempfile
+          sys.path.insert(0,'scripts')
+          from generate_headline_audio import synthesize,valid_mp3
+          with tempfile.TemporaryDirectory() as folder:
+              pipelines={}
+              for lang,title in [('fr','Bonjour, voici les nouvelles de Maurice.'),('en','Here are the latest news headlines.')]:
+                  path=pathlib.Path(folder)/(lang+'.mp3')
+                  synthesize(title,lang,path,pipelines)
+                  assert valid_mp3(path),lang
+          PY
       - run: python scripts/natural_voice_v3.py --limit 30
       - name: Validate V2 preservation and all registry files
         run: |
@@ -47,7 +62,7 @@ jobs:
           print('Preserved',len(prior),'legacy recordings; manifests and MP3 files validated')
           PY
       - name: Verify both bulletin editions against real cached audio (review only)
-        if: github.ref == 'refs/heads/review/natural-voice-v3'
+        if: github.ref == 'refs/heads/review/natural-voice-v3' || github.ref == 'refs/heads/review/professional-reliability-20261218'
         run: |
           python - <<'PY'
           import datetime as dt,json,pathlib,shutil,sys,tempfile
@@ -119,6 +134,7 @@ jobs:
       - name: Record validated audio removals
         run: git diff --name-only --diff-filter=D -- audio/ > v3-audio-removals.txt
       - uses: actions/upload-artifact@v4
+        if: github.ref != 'refs/heads/review/professional-reliability-20261218'
         with:
           name: natural-voice-v3-review
           path: |

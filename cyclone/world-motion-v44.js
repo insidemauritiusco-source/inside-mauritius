@@ -17,12 +17,16 @@ function draw(){
  status.textContent=new Date(f.time).toLocaleString('en-GB',{timeZone:'Indian/Mauritius',dateStyle:'medium',timeStyle:'short'})+' MUT · '+(index+1)+'/'+frames.length+' · NOAA delayed IR · 60°S–60°N';sync();
 }
 function startPlay(){stopPlay();if(!active||frames.length<2||document.hidden)return;play.textContent='Pause';timer=setInterval(()=>{index=(index+1)%frames.length;draw()},1400/Number(speed.value))}
-async function load(){if(!active||busy)return;busy=true;const current=token;try{
- const r=await fetch('world-motion/manifest.json',{cache:'no-cache',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error();const next=validFrames(await r.json());if(current!==token)return;if(next.length<2)throw Error();
+function preload(f){return new Promise(resolve=>{const im=new Image();let done=false;const finish=value=>{if(done)return;done=true;clearTimeout(timeout);im.onload=null;im.onerror=null;resolve(value)};const timeout=setTimeout(()=>finish(null),12000);im.onload=()=>finish(f);im.onerror=()=>finish(null);im.src='world-motion/'+f.file})}
+async function load(){if(!active||busy)return;busy=true;const current=token;const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);try{
+ const r=await fetch('world-motion/manifest.json',{cache:'no-cache',signal:controller.signal});if(!r.ok)throw Error();const next=validFrames(await r.json());if(current!==token)return;if(next.length<2)throw Error();
  if(frames.map(f=>f.file).join()===next.map(f=>f.file).join())return;
- const loaded=await Promise.all(next.map(f=>new Promise(resolve=>{const im=new Image();im.onload=()=>resolve(f);im.onerror=()=>resolve(null);im.src='world-motion/'+f.file})));
- if(current!==token)return;frames=loaded.filter(Boolean);if(frames.length<2)throw Error();stopPlay();index=0;draw();if(auto&&!reduced.matches)startPlay();
- }catch{if(current===token){stopPlay();remove();frames=[];index=0;sync();status.textContent='NOAA world imagery unavailable · wind mode remains available; use official viewer.'}}finally{busy=false;if(active&&current!==token)load()}}
+ const loaded=(await Promise.all(next.map(preload))).filter(Boolean);if(current!==token)return;if(loaded.length<2)throw Error();
+ stopPlay();frames=loaded;index=0;draw();if(auto&&!reduced.matches)startPlay();
+ }catch{if(current===token){
+ const fresh=validFrames({schema:1,source:'NOAA GMGSI LWIR',bounds:[-60,-180,60,180],frames});stopPlay();frames=fresh;index=Math.min(index,Math.max(0,frames.length-1));sync();
+ if(frames.length){draw();status.textContent+=' · refresh unavailable; retained validated observations';}else{remove();status.textContent='NOAA world imagery unavailable · wind mode remains available; use official viewer.'}
+ }}finally{clearTimeout(timeout);busy=false;if(active&&current!==token)load()}}
 function off(){if(!active)return;active=false;token++;stopPlay();remove();frames=[];index=0;sync();button.setAttribute('aria-pressed','false');bar.hidden=true}
 function on(){if(active){off();return}window.dispatchEvent(new Event('cyclone-imagery-off'));window.dispatchEvent(new Event('cyclone-atmosphere-off'));window.dispatchEvent(new Event('cyclone-marine-off'));active=true;token++;auto=true;bar.hidden=false;button.setAttribute('aria-pressed','true');map.invalidateSize({pan:false});map.setView([0,0],map.getMinZoom(),{animate:false});status.textContent='Checking NOAA hourly satellite sequence…';load()}
 button.onclick=on;play.onclick=()=>{if(timer!==null){auto=false;stopPlay()}else{auto=true;startPlay()}};seek.oninput=()=>{auto=false;stopPlay();index=+seek.value;draw()};speed.onchange=()=>{if(timer!==null)startPlay()};

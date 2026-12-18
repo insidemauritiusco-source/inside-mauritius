@@ -1,5 +1,5 @@
 """V3 review builder. Reuse V2 MP3s; generate only missing French/English titles."""
-import argparse, datetime as dt, json, pathlib, re, subprocess, tempfile
+import argparse, datetime as dt, json, pathlib, re, subprocess, tempfile, traceback
 from zoneinfo import ZoneInfo
 from generate_headline_audio import ROOT, VOICES, PREFIX, read_data, entries, language, key, valid_mp3, synthesize
 MUT = ZoneInfo("Indian/Mauritius")
@@ -46,7 +46,8 @@ def build(root,limit=30,now=None):
             if created>=limit: deferred+=1;continue
             created+=1
             try: synthesize(title,lang,path,pipelines)
-            except Exception as e: errors+=1;print("Generation failed:",type(e).__name__);continue
+            except Exception as e:
+                errors+=1;print("Generation failed:",type(e).__name__,str(e)[:250]);traceback.print_exc();continue
         current.append(dict(title=title,sourceUrl=url,audioUrl=rel,voice=voice,language=lang,engine="Kokoro",generated=True,lastSeen=now.date().isoformat(),legacyV2=bool(old and (old.get("legacyV2") or not old.get("lastSeen")))))
     if errors: raise RuntimeError(f"{errors} generation failures; previous manifest retained")
     if not current: raise RuntimeError("Empty audio registry; refusing replacement")
@@ -90,11 +91,7 @@ def build(root,limit=30,now=None):
         if not valid_mp3(root/r["audioUrl"]): raise RuntimeError("Invalid referenced MP3")
     write_js(manifest,PREFIX,all_records)
     write_js(bulletin_file,BULLETIN_PREFIX,kept)
-    refs={r.get("audioUrl") for r in all_records+kept}
-    for r in expired+old_bulletins:
-        rel=r["audioUrl"]
-        if rel not in refs and (HEADLINE.fullmatch(rel) or BULLETIN.fullmatch(rel)):
-            (root/rel).unlink(missing_ok=True)
+    # Retire old registry entries without deleting existing original recordings.
     print(json.dumps(dict(current=len(current),retained=len(retained),new_attempts=created,deferred=deferred,unsupported=unsupported,bulletins=len(kept),failures=0)))
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--limit",type=int,default=30);a=p.parse_args()

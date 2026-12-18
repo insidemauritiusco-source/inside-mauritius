@@ -82,13 +82,17 @@ def waves():
             write("waves.json",wave_build(c)); print("Published wave cycle",c.isoformat());return
         except Exception as exc: print("Wave cycle unavailable",c.isoformat(),str(exc)[:200])
     raise ValueError("No recent complete wave-height forecast")
+def celsius_units(units):
+    # NOAA daily files use Celsius (CF/UDUNITS spelling varies by feed).
+    return str(units).strip().lower().replace(" ","_") in {"celsius","degree_c","degrees_c","degree_celsius","degrees_celsius","degc","deg_c","°c"}
+
 def sst_erddap():
     # NOAA preliminary OISST; exact timestamp comes from the dataset, not the request clock.
     base="https://www.ncei.noaa.gov/erddap/griddap/ncdc_oisst_v2_avhrr_prelim_by_time_zlev_lat_lon.csv?"
     query="sst[(last)][(0.0)][0:8:719][0:8:1439]"
     raw=read(base+urllib.parse.quote(query,safe="[]():,")).decode("utf-8")
     rows=csv.DictReader(io.StringIO(raw)); units=next(rows)
-    if units.get("sst") not in ("degree_C","degrees_C","degree_Celsius","degrees_Celsius","degC"): raise ValueError("Unexpected SST units")
+    if not celsius_units(units.get("sst")): raise ValueError("Unexpected SST units")
     grid={"nx":180,"ny":90,"lon0":.125,"lat0":-89.875,"dx":2,"dy":2}
     vals=[None]*16200; seen=set(); stamps=set()
     for r in rows:
@@ -124,7 +128,7 @@ def sst():
             try:
                 with Dataset("daily.nc",mode="r",memory=read(url)) as ds:
                     sv=ds.variables["sst"]
-                    if sv.dimensions!=("time","zlev","lat","lon") or sv.shape!=(1,1,720,1440) or sv.units not in ("degree_C","degrees_C","degree_Celsius","degrees_Celsius","degC"): raise ValueError("Unexpected SST dimensions or units")
+                    if sv.dimensions!=("time","zlev","lat","lon") or sv.shape!=(1,1,720,1440) or not celsius_units(getattr(sv,"units",None)): raise ValueError("Unexpected SST dimensions or units")
                     lat=np.asarray(ds.variables["lat"][:]); lon=np.asarray(ds.variables["lon"][:])
                     if not np.allclose(lat,np.arange(720)*.25-89.875,atol=.0001) or not np.allclose(lon,np.arange(1440)*.25+.125,atol=.0001): raise ValueError("Unexpected SST coordinates")
                     tv=ds.variables["time"]

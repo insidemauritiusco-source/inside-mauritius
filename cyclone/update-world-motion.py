@@ -18,6 +18,34 @@ def candidates(t):
     keys=[e.text for e in root.findall(".//{*}Key") if e.text and e.text.startswith(prefix) and "GLOBCOMPLIR" in e.text]
     return sorted(keys,reverse=True)[:3]
 def merc(lat): return np.arcsinh(np.tan(np.deg2rad(lat)))
+def display_values(sample,units,long_name=""):
+    # GMGSI v3 describes digital brightness explicitly even though its units attribute says K.
+    # Preserve these display counts; never present them as physical temperatures.
+    if str(long_name).strip().lower()=="0-255 brightness temperature":
+        valid=np.isfinite(sample)&(sample>=0)&(sample<=255)
+        return np.clip(sample/255,0,1),valid
+    units=str(units).strip().lower().replace(" ","_")
+    valid=np.isfinite(sample)
+    if units in ("k","kelvin","degrees_kelvin","degree_kelvin","degrees_k","degree_k"):
+        kelvin=sample
+    elif units in ("celsius","degree_celsius","degrees_celsius","degree_c","degrees_c","degc","deg_c","°c"):
+        kelvin=sample+273.15
+    elif units in ("count","counts","digital_count","digital_counts","1","unitless","dimensionless"):
+        valid &= (sample>=0)&(sample<=255)
+        return np.clip(sample/255,0,1),valid
+    else:
+        raise ValueError(f"Unrecognized NOAA IR units: {units!r}")
+    valid &= (kelvin>=140)&(kelvin<=350)
+    return np.clip((310-kelvin)/130,0,1),valid
+
+def valid_cached_frame(path):
+    try:
+        with Image.open(path) as image:
+            if image.format!="PNG" or image.mode!="RGBA" or image.size!=(1600,round(1600*2*merc(60)/(2*np.pi))): return False
+            image.load()
+            return np.mean(np.asarray(image.getchannel("A"))>0)>=.7
+    except (OSError,ValueError): return False
+
 def make(t,key):
     with Dataset("source.nc",memory=read(ROOT+urllib.parse.quote(key,safe="/"),45_000_000)) as ds:
         stamp=getattr(ds,"time_coverage_start","")
@@ -48,16 +76,8 @@ def make(t,key):
             j=np.clip(np.searchsorted(src,targets),1,len(src)-1)
             return np.where(abs(src[j]-targets)<abs(src[j-1]-targets),j,j-1)
         sample=a[np.ix_(yi[nearest(lat,y)],xi[nearest(lon,x)])]
-        units=str(getattr(var,"units","")).strip().lower()
-        valid=np.isfinite(sample)
-        if units in ("k","kelvin","degrees kelvin","degree_kelvin"):
-            valid &= (sample>=140)&(sample<=350)
-            bright=np.clip((310-sample)/130,0,1)
-        else:
-            # NOAA digital IR counts, displayed as counts without conversion to Kelvin.
-            valid &= (sample>=0)&(sample<=255)
-            bright=np.clip(sample/255,0,1)
-        if np.mean(valid)<.7: raise ValueError("Insufficient valid image coverage")
+        bright,valid=display_values(sample,getattr(var,"units",""),getattr(var,"long_name",""))
+        if np.mean(valid)<.7: raise ValueError(f"Insufficient valid image coverage ({np.mean(valid):.1%}); units={getattr(var,'units','')!r}")
         gray=np.uint8(np.nan_to_num(bright)*255)
         rgba=np.stack([gray,gray,gray,np.where(valid,255,0).astype(np.uint8)],axis=-1)
         dest=OUT/(t.strftime("%Y%m%d%H")+".png")
@@ -71,7 +91,7 @@ def main():
     for i in range(8):
         t=newest-dt.timedelta(hours=i)
         dest=OUT/(t.strftime("%Y%m%d%H")+".png")
-        if dest.exists(): frames.append({"time":t.isoformat(),"file":dest.name})
+        if valid_cached_frame(dest): frames.append({"time":t.isoformat(),"file":dest.name})
         else:
             try:
                 for key in candidates(t):
@@ -83,7 +103,5 @@ def main():
     frames.sort(key=lambda f:f["time"])
     manifest={"schema":1,"source":"NOAA GMGSI LWIR","bounds":[-60,-180,60,180],"frames":frames}
     temp=OUT/"manifest.tmp";temp.write_text(json.dumps(manifest));temp.replace(OUT/"manifest.json")
-    keep={f["file"] for f in frames}
-    for p in OUT.glob("*.png"):
-        if p.name not in keep:p.unlink()
+    # Preserve historical frames; manifest limits the active sequence.
 if __name__=="__main__":main()

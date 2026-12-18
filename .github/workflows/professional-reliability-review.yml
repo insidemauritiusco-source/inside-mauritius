@@ -1,0 +1,89 @@
+name: Professional reliability review (no deployment)
+on:
+  push:
+    branches: ['review/professional-reliability-20261218']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    if: github.ref == 'refs/heads/review/professional-reliability-20261218'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy 'Pillow>=13.0.0,<14' langdetect==1.0.9
+      - run: python -m unittest discover -s scripts -p 'test_reliability_feeds.py' -v
+      - run: python -m unittest discover -s scripts -p 'test_*voice_v3.py' -v
+      - run: python -m unittest discover -s scripts -p 'test_headline_audio.py' -v
+      - name: Strict timestamp and URL regressions in independent timezones
+        run: |
+          TZ=UTC node scripts/test_fmp_media.cjs
+          TZ=Indian/Mauritius node scripts/test_fmp_media.cjs
+          TZ=America/New_York node scripts/test_fmp_media.cjs
+          node --check cyclone/world-motion-v44.js
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python scripts/check_fmp_mobile.py
+  upstream-read-only:
+    if: github.ref == 'refs/heads/review/professional-reliability-20261218'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        script: [update-icon.py, update-marine.py, update-world-motion.py]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'eccodes>=2.42,<3' 'numpy>=1.26,<3' 'netCDF4>=1.7,<2' 'scipy>=1.13,<2' 'Pillow>=13.0.0,<14'
+      - run: python "cyclone/${{ matrix.script }}"
+      - name: Audit installed runtime dependencies (no fixes)
+        if: matrix.script == 'update-icon.py'
+        run: |
+          python -m pip check
+          target="$(python -c 'import sysconfig; print(sysconfig.get_paths()["purelib"])')"
+          python -m venv "$RUNNER_TEMP/im-dependency-audit"
+          "$RUNNER_TEMP/im-dependency-audit/bin/python" -m pip install 'pip-audit>=2.9,<3'
+          "$RUNNER_TEMP/im-dependency-audit/bin/pip-audit" --strict --path "$target"
+  voice-smoke:
+    if: github.ref == 'refs/heads/review/professional-reliability-20261218'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y espeak-ng ffmpeg libsndfile1
+      - run: pip install 'kokoro==0.9.4' 'soundfile==0.13.1' 'langdetect==1.0.9' 'transformers==5.24.1' 'torch==2.15.0' 'huggingface-hub==2.5.0' 'spacy==3.8.18' 'thinc==8.3.14' 'misaki==0.9.4'
+      - name: Synthesize two disposable clips and validate MP3s
+        run: |
+          python - <<'PY'
+          import pathlib,sys,tempfile
+          sys.path.insert(0,'scripts')
+          from generate_headline_audio import synthesize,valid_mp3
+          with tempfile.TemporaryDirectory() as folder:
+              pipelines={}
+              for language,title in [('fr','Bonjour, voici les nouvelles de Maurice.'),('en','Here are the latest news headlines.')]:
+                  path=pathlib.Path(folder)/(language+'.mp3')
+                  synthesize(title,language,path,pipelines)
+                  assert valid_mp3(path),language
+          PY
+      - name: Audit installed runtime dependencies (no fixes)
+        run: |
+          python -m pip check
+          target="$(python -c 'import sysconfig; print(sysconfig.get_paths()["purelib"])')"
+          python -m venv "$RUNNER_TEMP/im-dependency-audit"
+          "$RUNNER_TEMP/im-dependency-audit/bin/python" -m pip install 'pip-audit>=2.9,<3'
+          "$RUNNER_TEMP/im-dependency-audit/bin/pip-audit" --strict --path "$target"
