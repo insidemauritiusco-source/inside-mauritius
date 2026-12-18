@@ -26,6 +26,33 @@ class ReliabilityTests(unittest.TestCase):
         cycle=dt.datetime(2026,12,18,6,tzinfo=dt.timezone.utc)
         self.assertEqual(icon.field_url(cycle,12,'T_2M'),'https://opendata.dwd.de/weather/nwp/v1/m/icon/p/T_2M/r/2026-12-18T06:00/s/PT012H00M.grib2')
         with self.assertRaises(ValueError): icon.field_url(cycle,12,'UNKNOWN')
+    def test_dwd_coordinate_path_only_initialization(self):
+        cycle=dt.datetime(2026,12,18,6,tzinfo=dt.timezone.utc)
+        self.assertEqual(icon.field_url(cycle,0,'CLAT'),'https://opendata.dwd.de/weather/nwp/v1/m/icon/p/CLAT/r/2026-12-18T06:00/s/PT000H00M.grib2')
+        with self.assertRaises(ValueError): icon.field_url(cycle,12,'CLON')
+    def test_coordinate_pair_must_share_uuid(self):
+        cycle=dt.datetime(2026,12,18,6,tzinfo=dt.timezone.utc)
+        with patch.object(icon,'decode_coordinate',side_effect=[('grid-a',np.array([0.])),('grid-b',np.array([0.]))]),patch.object(icon,'target_indices') as sample:
+            with self.assertRaisesRegex(ValueError,'grid mismatch'): icon.remap_files(ROOT,cycle)
+            sample.assert_not_called()
+        with patch.object(icon,'decode_coordinate',side_effect=[('grid-a',np.array([0.])),('grid-a',np.array([0.]))]),patch.object(icon,'target_indices',return_value=np.array([0])):
+            grid,indices=icon.remap_files(ROOT,cycle)
+            self.assertEqual(grid,'grid-a'); self.assertEqual(indices.tolist(),[0])
+    def test_wrong_grid_reference_rejected(self):
+        meta={'gridType':'unstructured_grid','numberOfGridUsed':26,'numberOfGridInReference':1,'numberOfDataPoints':icon.GRID_SIZE,'uuidOfHGrid':'a27b8de618c411e4820ab5b098c6a5c0'}
+        with patch.object(icon,'codes_get',side_effect=lambda _,key:meta[key]):
+            self.assertEqual(icon.validate_grid(None),meta['uuidOfHGrid'])
+            meta['numberOfGridInReference']=2
+            with self.assertRaisesRegex(ValueError,'native grid reference'): icon.validate_grid(None)
+    def test_coordinate_field_metadata_and_sample_validation(self):
+        cycle=dt.datetime(2026,12,18,6,tzinfo=dt.timezone.utc)
+        meta={'discipline':0,'parameterCategory':191,'parameterNumber':1,'units':'Degree N','typeOfLevel':'surface','level':0,'dataDate':20261218,'dataTime':600,'validityDate':20261218,'validityTime':600,'stepType':'instant','gridType':'unstructured_grid','numberOfGridUsed':26,'numberOfGridInReference':1,'numberOfDataPoints':2,'uuidOfHGrid':'a27b8de618c411e4820ab5b098c6a5c0','numberOfMissing':0}
+        with tempfile.TemporaryDirectory() as folder,patch.object(icon,'GRID_SIZE',2),patch.object(icon,'read',return_value=b'grib fixture'),patch.object(icon,'codes_get',side_effect=lambda _,key:meta[key]),patch.object(icon,'codes_release'),patch.object(icon,'codes_get_values',return_value=np.array([0.,90.])):
+            with patch.object(icon,'codes_grib_new_from_file',side_effect=[1,None]):
+                grid,values=icon.decode_coordinate(pathlib.Path(folder),cycle,'CLAT');self.assertEqual(grid,meta['uuidOfHGrid']);np.testing.assert_allclose(values,[0,np.pi/2])
+            meta['units']='Degree E'
+            with patch.object(icon,'codes_grib_new_from_file',return_value=1):
+                with self.assertRaisesRegex(ValueError,'parameter or units'): icon.decode_coordinate(pathlib.Path(folder),cycle,'CLAT')
     def test_icon_validity_date_not_human_readable_endstep(self):
         cycle=dt.datetime(2026,12,18,18,tzinfo=dt.timezone.utc)
         metadata={'dataDate':20261218,'dataTime':1800,'validityDate':20261219,'validityTime':600,'stepType':'instant','endStep':'720m'}
@@ -42,7 +69,7 @@ class ReliabilityTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             dest=pathlib.Path(folder)/'icon.json';dest.write_bytes(b'original')
             with patch.object(icon,'TARGET',dest),patch.object(icon,'remap_files',side_effect=OSError('source unavailable')):
-                with self.assertRaises(OSError): icon.main()
+                with self.assertRaises(SystemExit): icon.main()
             self.assertEqual(dest.read_bytes(),b'original')
     def test_noaa_celsius_metadata(self):
         for unit in ('Celsius','degree_C','degrees_Celsius','degC','degrees C'):

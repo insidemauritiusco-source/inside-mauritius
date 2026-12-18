@@ -15,3 +15,13 @@ Review only. Do not merge or deploy until the owner approves and all live-source
 - 16 local Python regression tests passed; JS feed checks and syntax also passed. Real NOAA samples and the new DWD GRIB metadata were validated using temporary files; no generated data or samples are committed.
 - Mobile browser verification is pending because the local Chromium binary was unavailable and the Playwright download was blocked. A browser fixture checks 360px, 412px and desktop widths in the isolated review workflow; it does not certify a physical Samsung A25.
 - The review-only GitHub Actions workflow runs regression, official-source checks and MP3 smoke tests using `contents: read` and does not push, deploy or upload production data.
+
+## Step 3 — DWD secure coordinate recovery
+
+The first isolated GitHub Actions review completed four of five jobs successfully: all regression/browser checks (including 360/412/1366 px viewport fixtures), real French/English MP3 synthesis, NOAA marine refresh and NOAA satellite refresh. ICON alone failed because the external grid server refused HTTPS connections.
+
+DWD's official HTTPS ICON v1 parameter directory now supplies `CLAT` and `CLON` as native-grid GRIB2 files at the initialization time. They are approximately 2.6 MB each and avoid the retired remapping archive and the unavailable 1.86 GB external netCDF grid. Real 18 December 06 UTC fields have the matching grid UUID `a27b8de618c411e4820ab5b098c6a5c0`, grid reference 26/1, expected latitude/longitude metadata, exactly 2,949,120 values, and zero missing values. The mapper now validates both coordinate fields against their run, geometry, parameter identifiers, units, value ranges and each forecast field's UUID/reference before selecting the 16,380 two-degree target cells. A failed coordinate fetch tries an older complete cycle and never replaces the existing snapshot with partial data.
+
+All 20 Python regression tests passed locally, including wrong coordinate units, mismatched coordinate grids, wrong grid references, and preservation after a source failure. JavaScript checks also passed. No production data or output from the live-source tests is committed.
+
+**Real complete ICON cycle:** 18 December 2026 06 UTC: direct HTTPS downloads of both coordinate files and all 16 official GRIB fields successfully decoded. Four forecast frames at +0, +12, +24 and +48 hours passed grid, parameter, time and value validation, each with 16,380 points for wind U/V, pressure and temperature. Output was generated in a temporary directory and not committed. This replaces the earlier "full ICON grid publication is not verified" limitation for local live-source decoding; the isolated GitHub review rerun still needs to pass before deployment.
