@@ -25,8 +25,21 @@ jobs:
         with:
           python-version: '3.11'
       - run: sudo apt-get update && sudo apt-get install -y espeak-ng ffmpeg libsndfile1
-      - run: pip install 'kokoro==0.9.4' 'soundfile==0.13.1' 'langdetect==1.0.9'
+      - run: pip install 'kokoro==0.9.4' 'soundfile==0.13.1' 'langdetect==1.0.9' 'transformers==5.24.1' 'torch==2.15.0' 'huggingface-hub==2.5.0' 'spacy==3.8.18' 'thinc==8.3.14' 'misaki==0.9.4'
       - run: python -m unittest discover -s scripts -p 'test_*voice_v3.py'
+      - name: Smoke-test French and English synthesis without changing cached recordings
+        run: |
+          python - <<'PY'
+          import pathlib,sys,tempfile
+          sys.path.insert(0,'scripts')
+          from generate_headline_audio import synthesize,valid_mp3
+          with tempfile.TemporaryDirectory() as folder:
+              pipelines={}
+              for lang,title in [('fr','Bonjour, voici les nouvelles de Maurice.'),('en','Here are the latest news headlines.')]:
+                  path=pathlib.Path(folder)/(lang+'.mp3')
+                  synthesize(title,lang,path,pipelines)
+                  assert valid_mp3(path),lang
+          PY
       - run: python scripts/natural_voice_v3.py --limit 30
       - name: Validate V2 preservation and all registry files
         run: |
