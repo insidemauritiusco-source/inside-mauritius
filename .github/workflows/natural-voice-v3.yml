@@ -1,7 +1,7 @@
 name: Natural Voice V3 automatic review
 on:
   push:
-    branches: ['review/natural-voice-v3']
+    branches: ['review/natural-voice-v3','review/professional-reliability-20261218']
     paths: ['.github/workflows/natural-voice-v3.yml','scripts/natural_voice_v3.py','scripts/test_natural_voice_v3.py','live-updates.js','live-updates.html']
   pull_request:
     branches: [main]
@@ -16,11 +16,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   review:
-    if: github.ref == 'refs/heads/review/natural-voice-v3' || github.event_name == 'schedule' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'review/natural-voice-v3')
+    if: github.ref == 'refs/heads/review/natural-voice-v3' || (github.ref == 'refs/heads/review/professional-reliability-20261218' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')) || github.event_name == 'schedule' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'review/natural-voice-v3')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -60,7 +62,7 @@ jobs:
           print('Preserved',len(prior),'legacy recordings; manifests and MP3 files validated')
           PY
       - name: Verify both bulletin editions against real cached audio (review only)
-        if: github.ref == 'refs/heads/review/natural-voice-v3'
+        if: github.ref == 'refs/heads/review/natural-voice-v3' || github.ref == 'refs/heads/review/professional-reliability-20261218'
         run: |
           python - <<'PY'
           import datetime as dt,json,pathlib,shutil,sys,tempfile
@@ -132,6 +134,7 @@ jobs:
       - name: Record validated audio removals
         run: git diff --name-only --diff-filter=D -- audio/ > v3-audio-removals.txt
       - uses: actions/upload-artifact@v4
+        if: github.ref != 'refs/heads/review/professional-reliability-20261218'
         with:
           name: natural-voice-v3-review
           path: |
