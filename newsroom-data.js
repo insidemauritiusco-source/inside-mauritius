@@ -1,6 +1,152 @@
 // Automated source-linked headlines and original YouTube videos. Not independently verified.
 window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
   {
+    "id": "source-76daa02e0fcdc8fc",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "P\u00e9riode festive et forte fr\u00e9quentation des plages : les autorit\u00e9s se mobilisent pour renforcer la s\u00e9curit\u00e9 en mer",
+    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T19:43:29+00:00",
+    "author": "Top FM (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 23 December 2026 at 23:43 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Top FM (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGQyTmN6dWstRVhTOE5CS21OTm9JYmJFRENwZnliN1ZHbW5JZXZmNnVITFhUQi1nNENjdWMxLUZOeW9mT1o4VF9ERnQwS09vYlBCNFcwNkN4dGxyVEVfRGVub1lRN1hlTFV1Z3pNdWpaTUZ0cGtZdnJkOVhfRzZ5V0FNSHhxMEdnOEtBUGdrbkFjZFFzNlNYNnljREQtWmNaV0lRV3RxVnd6QkNTZ3R2Rmh1NndVN25CNUhuX1o0Rkl4VTdPYlE?oc=5"
+  },
+  {
+    "id": "source-c96df9efda60cb0f",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "No\u00ebl \u00e0 la plage pour Thungavelu Maurganen et sa famille : Du camping pour finir l\u2019ann\u00e9e en beaut\u00e9",
+    "summary": "Short excerpt from ION News RSS feed: Pour c\u00e9l\u00e9brer No\u00ebl autrement, Thungavelu Maurganen et sa famille pr\u00e9voient une journ\u00e9e de camping \u00e0 la plage, ce 25 d\u00e9cembre. Quatorze personnes sont convi\u00e9es\u2026",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T18:10:47+00:00",
+    "author": "ION News (external report)",
+    "image": "https://ionnews.mu/wp-content/uploads/2026/12/Copy-of-MASTER-TEMPLATE-81-1-1024x576.png",
+    "imageAlt": "Source-provided photograph preview, credited to ION News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to ION News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 23 December 2026 at 22:10 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "ION News",
+    "sourceUrl": "https://ionnews.mu/noel-a-la-plage-pour-thungavelu-maurganen-et-sa-famille-du-camping-pour-finir-lannee-en-beaute/",
+    "photoSourceUrl": "https://ionnews.mu/noel-a-la-plage-pour-thungavelu-maurganen-et-sa-famille-du-camping-pour-finir-lannee-en-beaute/",
+    "photoAuthor": "ION News",
+    "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-1d884c3abb17c254",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "No\u00ebl \u00e0 Port-Louis : Des activit\u00e9s festives pour sensibiliser les enfants \u00e0 la protection de l\u2019environnement",
+    "summary": "Short excerpt from ION News RSS feed: \u00c0 l\u2019approche de No\u00ebl, les enfants ont pu profiter d\u2019un moment festif tout en d\u00e9couvrant l\u2019importance de prot\u00e9ger la nature. Des activit\u00e9s de sensibilisation\u2026",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T17:34:04+00:00",
+    "author": "ION News (external report)",
+    "image": "https://ionnews.mu/wp-content/uploads/2026/12/Copy-of-MASTER-TEMPLATE-78-1-1024x576.png",
+    "imageAlt": "Source-provided photograph preview, credited to ION News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to ION News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 23 December 2026 at 21:34 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "ION News",
+    "sourceUrl": "https://ionnews.mu/noel-a-port-louis-des-activites-festives-pour-sensibiliser-les-enfants-a-la-protection-de-lenvironnement/",
+    "photoSourceUrl": "https://ionnews.mu/noel-a-port-louis-des-activites-festives-pour-sensibiliser-les-enfants-a-la-protection-de-lenvironnement/",
+    "photoAuthor": "ION News",
+    "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-f0e42410f94070ae",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "No\u00ebl et Nouvel An : Les plats v\u00e9g\u00e9tariens s\u2019invitent \u00e0 la f\u00eate",
+    "summary": "Short excerpt from ION News RSS feed: \u00c0 l\u2019approche des f\u00eates de fin d\u2019ann\u00e9e, les repas v\u00e9g\u00e9tariens trouvent \u00e9galement leur place dans les c\u00e9l\u00e9brations familiales. Entre les menus sp\u00e9cialement concoct\u00e9s par\u2026",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T17:18:33+00:00",
+    "author": "ION News (external report)",
+    "image": "https://ionnews.mu/wp-content/uploads/2026/12/Copy-of-MASTER-TEMPLATE-76-1-1024x576.png",
+    "imageAlt": "Source-provided photograph preview, credited to ION News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to ION News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 23 December 2026 at 21:18 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "ION News",
+    "sourceUrl": "https://ionnews.mu/noel-et-nouvel-an-les-plats-vegetariens-sinvitent-a-la-fete/",
+    "photoSourceUrl": "https://ionnews.mu/noel-et-nouvel-an-les-plats-vegetariens-sinvitent-a-la-fete/",
+    "photoAuthor": "ION News",
+    "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-1bf229a2572c257a",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Saisie record de drogue en mer : 331,87 kg et neuf suspects, l\u2019enqu\u00eate cherche les commanditaires",
+    "summary": "Short excerpt from Inside News RSS feed: Le poids brut de la cargaison a \u00e9t\u00e9 revu \u00e0 331,87 kg. Neuf suspects restent en d\u00e9tention tandis que les investigations se poursuivent. The\u2026",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T17:00:00+00:00",
+    "author": "Inside News (external report)",
+    "image": "https://www.inside.news/wp-content/uploads/2026/12/saisie-record-de-drogue-en-mer-331-87-kg-et-neuf-suspects-l-enquete-cherche-les-commanditaires-facebook.jpg",
+    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 23 December 2026 at 21:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News",
+    "sourceUrl": "https://www.inside.news/saisie-drogue-331-87-kg-enquete-commanditaires-maurice/",
+    "photoSourceUrl": "https://www.inside.news/saisie-drogue-331-87-kg-enquete-commanditaires-maurice/",
+    "photoAuthor": "Inside News",
+    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-dcec61e03a5f9b97",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "No\u00ebl 2026 : Go-Elite Restaurant propose un menu festif \u00e0 Belle-Vue",
+    "summary": "Short excerpt from ION News RSS feed: \u00c0 l\u2019approche des f\u00eates de fin d\u2019ann\u00e9e, Go-Elite Restaurant, situ\u00e9 \u00e0 Belle-Vue, invite les gourmets \u00e0 c\u00e9l\u00e9brer le r\u00e9veillon de No\u00ebl, ce jeudi 24\u2026",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T16:55:47+00:00",
+    "author": "ION News (external report)",
+    "image": "https://ionnews.mu/wp-content/uploads/2026/12/Copy-of-MASTER-TEMPLATE-74-1024x576.png",
+    "imageAlt": "Source-provided photograph preview, credited to ION News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to ION News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 23 December 2026 at 20:55 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "ION News",
+    "sourceUrl": "https://ionnews.mu/noel-2026-go-elite-restaurant-propose-un-menu-festif-a-belle-vue/",
+    "photoSourceUrl": "https://ionnews.mu/noel-2026-go-elite-restaurant-propose-un-menu-festif-a-belle-vue/",
+    "photoAuthor": "ION News",
+    "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-35084d953157fa52",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "[Info Soir\u00e9e] : \u00ab PE SANTI NOU TOUFE EK SA SALER LA \u00bb",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T16:55:01+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 23 December 2026 at 20:55 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xY3JqcGFjUVR0NnFoMHlLV2YwekVnenZhWVU4TDBQTHRieExaQkhGeVAzOVRuWFFXanhjbmZlSnlsaGFQLW44RWU0dndxNWJDNGVfMFJaZzdUeks5WkVpOWhKdTd4eFdYTU1rbWoxbE5QNXNaOHhR?oc=5"
+  },
+  {
     "id": "source-d186d776b51c9d16",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -21,6 +167,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoAuthor": "Inside News",
     "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
     "photoIllustrative": false
+  },
+  {
+    "id": "source-1e9273c0bb662a43",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Pression sur le r\u00e9seau du CEB : Patrick Assirvaden appelle \u00e0 la solidarit\u00e9 et sollicite les centres commerciaux",
+    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T15:35:56+00:00",
+    "author": "Top FM (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 23 December 2026 at 19:35 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Top FM (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQnhtMWIwQXV5U0s2YWlfQlM3OEktSWtlVlhkSGpCYUkzZUNwMXB1OXkwcl9xZWNMeEdUbnFjRUxrTjM5TmJYNVNQMVlsQXpoUmJjNjRtU1F4SlRGVkZjYkYyN3BaZUVqdUNVLVYyWjZzYS01UWk1cmdNMlF1c3liRE0yNDFieTBwMjdEWWpwdjJjQlNud1ZlRVJsNHlGeWRadVhBeXkzU0YtNllhWUxodnBidkt3T1F3dEtoOGd2RlI?oc=5"
   },
   {
     "id": "source-628ec83a87f0c12e",
@@ -67,6 +231,42 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoIllustrative": false
   },
   {
+    "id": "source-54b06304fe8f531f",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Meurtre de Jyoti Dussoye en 2021 : plus de cinq ans apr\u00e8s, son \u00e9poux toujours en cavale",
+    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T14:29:13+00:00",
+    "author": "Top FM (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 23 December 2026 at 18:29 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Top FM (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWWY0b2FKdDRRaV9YeEY0ZW5WdXBKbTV1SmU2NHdwQUxNSnRtNDZBWnhlSnQ5bzNGRFZiQ0taa0ZxYWRoSG5ZWjRWamM1UUFDN2p2bnBPUWhxTjNfTi1vNExjNzU1SFdNYnlyUWNSaWhxd0p4ek9uTG5nYUpwbVJCZFJxU2xncW5iVW94S1RqOHpkTXRSakR4ZnQ4WGg0OERkYmJvVjR3Sy1fMHRSWWtqRnEzRm5PQ3M?oc=5"
+  },
+  {
+    "id": "source-7d28195e7e01daed",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Bilan des minist\u00e8res l Du test de 2027 \u00e0 Vision 2050 : Une ann\u00e9e de r\u00e9formes \u00e0 confirmer",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T14:12:11+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 23 December 2026 at 18:12 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnkzR1RRVWdHQjJBSEYtaHNkakc1MGtlNGZTaEFpTkRBVUl4SHBnZ052NERKZFVmTXRNZHo4elRLOF9hRURGTlRlSV9qMi0tMEM3TWpES0xSWFRUNEZaXzdtSHBObVZFRlhqVk9SY2RDNFkwLW8xdzFnOTVkVDMtWTJ1M0pJYlROSjRfNGZJVllEYS1kelc0?oc=5"
+  },
+  {
     "id": "source-98d56180321418a1",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -87,6 +287,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoAuthor": "Inside News",
     "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
     "photoIllustrative": false
+  },
+  {
+    "id": "source-8aa763ee3157c881",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Fortes chaleurs : des temp\u00e9ratures sup\u00e9rieures \u00e0 la normale jusqu\u2019\u00e0 samedi",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T13:15:51+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 23 December 2026 at 17:15 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUdOVlpDdExEN1c3VGpCSFFfTXBiUFpVNE9Dd0I1TjBOajFPeTZCaWVlbGNObGpQRWx2S3hFS0pMeWpNUlp1OTJYNzZzeHhXSUdhTkFJLTNNLUF2SnJOa3hDaWZyT1BCV1FUT3Y1RURLSE9POGlVd0NNRkxka3RCNWc1ZkllTFJBM2dGNEkwY3RTRUU5bU80?oc=5"
   },
   {
     "id": "source-3eb0b0602582d9ee",
@@ -407,28 +625,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZVotTkRobVRoa2ZrbTRqQ0lDV1BRd1V1NHhrRXRNNXNvd3RnZTc2LXdrajVEaVpTSDcxS04wQWtvYWV5UFdPVUl2X2Z5Q3pNZUx2Zm80VmFIemhVOGViUE45OUtXSGdwODY0SGk5VGtISHBaTEF1N3ZNdjljQUhyM3BDM3kyREF6Z1dDeHBldlhZMmRtMmpsUGxmVEpkV1k?oc=5"
   },
   {
-    "id": "source-a70797dbac84a00a",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Maurice accueillera en octobre 2027 la 2e Conf\u00e9rence internationale sur les maladies cardiaques, r\u00e9nales et m\u00e9taboliques",
-    "summary": "Short excerpt from ION News RSS feed: Maurice renforce son positionnement comme carrefour de coop\u00e9ration m\u00e9dicale. L\u2019\u00eele accueillera, en octobre 2027, la deuxi\u00e8me Conf\u00e9rence internationale intitul\u00e9e \u00ab Addressing the Crisis in\u2026",
-    "date": "2026-12-23",
-    "publishedAt": "2026-12-23T11:23:35+00:00",
-    "author": "ION News (external report)",
-    "image": "https://ionnews.mu/wp-content/uploads/2026/12/cardiac-outpatient-department-1024x576.png",
-    "imageAlt": "Source-provided photograph preview, credited to ION News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to ION News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 23 December 2026 at 15:23 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "ION News",
-    "sourceUrl": "https://ionnews.mu/maurice-accueillera-en-octobre-2027-la-2e-conference-internationale-sur-les-maladies-cardiaques-renales-et-metaboliques/",
-    "photoSourceUrl": "https://ionnews.mu/maurice-accueillera-en-octobre-2027-la-2e-conference-internationale-sur-les-maladies-cardiaques-renales-et-metaboliques/",
-    "photoAuthor": "ION News",
-    "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
     "id": "source-6b548b8c292b438d",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -469,66 +665,22 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoIllustrative": false
   },
   {
-    "id": "source-bf9b43244c964eac",
+    "id": "source-e13c71bea786e72e",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
-    "title": "R\u00e9veillon \u00e0 la mauricienne : dix recettes simples pour r\u00e9galer toute la famille",
-    "summary": "Short excerpt from Inside News RSS feed: G\u00e2teaux piments, satini, riz parfum\u00e9, l\u00e9gumes, plats mijot\u00e9s et desserts : dix recettes accessibles pour composer un repas festif \u00e0 partager. The post R\u00e9veillon\u2026",
-    "date": "2026-12-23",
-    "publishedAt": "2026-12-23T10:45:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/reveillon-a-la-mauricienne-dix-recettes-simples-pour-regaler-toute-la-famille-facebook.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 23 December 2026 at 14:45 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/reveillon-mauricien-10-recettes-faciles-noel/",
-    "photoSourceUrl": "https://www.inside.news/reveillon-mauricien-10-recettes-faciles-noel/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
-    "id": "source-80d08cd1b586d438",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Faux policiers, fausses contraventions : attention \u00e0 cette nouvelle arnaque",
+    "title": "Les employ\u00e9s de World Knits : \u00ab Nou pa pou kile tan ki nou pa gagn la zistis \u00bb",
     "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
     "date": "2026-12-23",
-    "publishedAt": "2026-12-23T10:43:13+00:00",
+    "publishedAt": "2026-12-23T10:46:46+00:00",
     "author": "Le D\u00e9fi Media / Radio Plus (external report)",
     "image": "cover-mauritius.svg",
     "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
       "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 23 December 2026 at 14:43 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "Published by the source on 23 December 2026 at 14:46 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
     "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2dVanNkWnVqRzlVTGxHbGJHTHhBdEloZjdNamVWMzRvQmdWb1l5UlVHWWpiOWo2UjdnQXlsSWZfT2FKelZWVXQ1cHpnLU1JYzVnR2ZGbklqOU1MMF8wNU9ZQktHODBKcDR5dDFDb2F5b2x2alZxTTFwRDJYTXpqb0FiS0JURlBlSnZSYkpJcmVtQnpCR3FGcA?oc=5"
-  },
-  {
-    "id": "source-325a11b8a7e187c5",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Indice des salaires : Une progression de 5,7 % absorb\u00e9e par la flamb\u00e9e des prix",
-    "summary": "Short excerpt from ION News RSS feed: Au troisi\u00e8me trimestre 2026, l\u2019indice des taux de salaire a progress\u00e9 de 0,4 % pour s\u2019\u00e9tablir \u00e0 139,9, contre 139,3 au trimestre pr\u00e9c\u00e9dent. Sur\u2026",
-    "date": "2026-12-23",
-    "publishedAt": "2026-12-23T09:59:56+00:00",
-    "author": "ION News (external report)",
-    "image": "https://ionnews.mu/wp-content/uploads/2026/09/salary-web.png",
-    "imageAlt": "Source-provided photograph preview, credited to ION News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to ION News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 23 December 2026 at 13:59 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "ION News",
-    "sourceUrl": "https://ionnews.mu/indice-des-salaires-une-progression-de-57-absorbee-par-la-flambee-des-prix/",
-    "photoSourceUrl": "https://ionnews.mu/indice-des-salaires-une-progression-de-57-absorbee-par-la-flambee-des-prix/",
-    "photoAuthor": "ION News",
-    "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONEZJaFlOLVpUWlpYc0JNemZjUUNtcjloc29Db2dibjBhNy00bXdkMmxsNXJjekdTU2tjMGtzYTg4TmpZMEFONXFQbC1SWmdFN0NBdmtsNE5jVkV0OE03UHNwLVBwY1NvMkNiUXM4RHVjcTlQWEFfRzZJSWk0OVRDQjhhXzlRZGdDSmJ2N0xfNTI1Z05ldk5XQ3hUWQ?oc=5"
   },
   {
     "id": "source-5e305b69e0bc41e1",
@@ -549,48 +701,22 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTlBBYkwyaGlZMUQ1WTdhNDBrZEFvQkFRcEhUWTBwYnE0SHRmeTZRQU9BeHBxaEJFcnRmR3JocUVWbnQxM1lDWVB2Z3NvMXlCUktqLVBDdnZ3YW1Ea0JoYzlrMnJOZEljRzc2OGxiUVlEendCU09BeW5zTWdTUm9famg2emlqSWJTR05NaFdBbzVuaHBBZ2dGWXJ0dmFLR1FfU21veWF3cng?oc=5"
   },
   {
-    "id": "source-3f0213a143ee892a",
+    "id": "source-e82c4a73d6d84f62",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
-    "title": "Maurice-Ouzb\u00e9kistan : Une premi\u00e8re liaison a\u00e9rienne directe pr\u00e9vue d\u00e8s le 26 d\u00e9cembre",
-    "summary": "Short excerpt from ION News RSS feed: Maurice et l\u2019Ouzb\u00e9kistan seront reli\u00e9s pour la premi\u00e8re fois par des vols directs \u00e0 partir du 26 d\u00e9cembre 2026. Cette initiative vise \u00e0 renforcer\u2026",
+    "title": "World Knits : Chetan Baboolall d\u00e9nonce une situation \u00ab critique \u00bb",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
     "date": "2026-12-23",
-    "publishedAt": "2026-12-23T09:16:48+00:00",
-    "author": "ION News (external report)",
-    "image": "https://ionnews.mu/wp-content/uploads/2026/12/Copy-of-MASTER-TEMPLATE-71.png",
-    "imageAlt": "Source-provided photograph preview, credited to ION News; rights remain with the publisher",
+    "publishedAt": "2026-12-23T09:28:24+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
-      "This headline was automatically collected from a news feed attributed to ION News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 23 December 2026 at 13:16 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 23 December 2026 at 13:28 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
-    "sourceName": "ION News",
-    "sourceUrl": "https://ionnews.mu/maurice-ouzbekistan-une-premiere-liaison-aerienne-directe-prevue-des-le-26-decembre/",
-    "photoSourceUrl": "https://ionnews.mu/maurice-ouzbekistan-une-premiere-liaison-aerienne-directe-prevue-des-le-26-decembre/",
-    "photoAuthor": "ION News",
-    "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
-    "id": "source-ff57862bd79c6c69",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Saisie de m\u00e9thamph\u00e9tamine : Jameel Peerally r\u00e9clame des preuves face \u00e0 l\u2019\u00e9cart de 28,13 kg",
-    "summary": "Short excerpt from ION News RSS feed: L\u2019explication avanc\u00e9e par les autorit\u00e9s pour justifier la diff\u00e9rence de poids constat\u00e9e lors d\u2019une importante saisie de m\u00e9thamph\u00e9tamine le 16 d\u00e9cembre dernier interpelle Jameel\u2026",
-    "date": "2026-12-23",
-    "publishedAt": "2026-12-23T09:02:33+00:00",
-    "author": "ION News (external report)",
-    "image": "https://ionnews.mu/wp-content/uploads/2026/12/Jameel-Drugcase16Dec2026.png",
-    "imageAlt": "Source-provided photograph preview, credited to ION News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to ION News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 23 December 2026 at 13:02 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "ION News",
-    "sourceUrl": "https://ionnews.mu/saisie-de-methamphetamine-jameel-peerally-reclame-des-preuves-face-a-lecart-de-2813-kg/",
-    "photoSourceUrl": "https://ionnews.mu/saisie-de-methamphetamine-jameel-peerally-reclame-des-preuves-face-a-lecart-de-2813-kg/",
-    "photoAuthor": "ION News",
-    "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUnZGbTU2MVZMZjlQSVdORE91TUdQY1JNMlJ3cGFnRFdnZkRhM3NIZVY1U290UVQ3YTZmOUc4dUpWcmhucEtDMk80MjBHR3pDNWtVa1NGbk0zcFpKRXRwTkhpQ00zS0xwcEVNLW9nTXVfanIwMkM0a1pMTHR5enpTUHJGajd5dGoxTHc?oc=5"
   },
   {
     "id": "source-0de391f8a1489f7c",
@@ -837,42 +963,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkJGRmQ4Wng4SDVQa0dIQ1IyajNjQktfbW5ZZ2hSdGNHQndkY2pVN3BfckE2U2VUbmZMenhhcTRmRWh3blZfZDcteFJ3TURPazRuaXZub2thTm1yVFRaU3pVWlVudFFEb0pCS2F3S1JqQkNXYXhZOThkWk1aRF8xWFlfX1pobGhJaUU2aEtSQzZDdDFVSEdvMi1ZTkxxSGNmakdNNmxZc25TLVNFcTFPc1BUVHZmS3ZPcjBhM1c0SDIwSWpfVFEtMlNkb3A?oc=5"
   },
   {
-    "id": "source-661990d3c71ee739",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Grave s\u00e9cheresse \u00e0 Maurice : Navin Ramgoolam avertit d\u2019une possible aggravation de la crise et appelle \u00e0 la solidarit\u00e9 nationale",
-    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
-    "date": "2026-12-23",
-    "publishedAt": "2026-12-23T04:48:48+00:00",
-    "author": "Top FM (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 23 December 2026 at 08:48 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Top FM (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMjNYVUt4cEtBYXBYTUVlVjZQcWlmYnlVT2J2QTBtT1dXNGx3aGxFRlVqZkpWNmN1eG03WmJBbnhMQmhGT1RoZng0c0FrdlVCWXVVVXpiMTNqaWxQTkNkU1M2eC1BYmpQVnJWQWNRWEc2Ulo0WmJtWUZjSENKbnc3dmY4bGp6OHU3UDIxSFlaeUctdmNIazV0TDI3cXZYZTNSa0o4MGNUWnRyMllsV2h0X01pRGVIdDFNUlVDTmhKc1YzMmtGWW1URTVqY1Y?oc=5"
-  },
-  {
-    "id": "source-243cf82d941ceb17",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Depuis 19 ans : \u00c0 Saint-Malo, la solidarit\u00e9 de LSL garde le m\u00eame rendez-vous",
-    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
-    "date": "2026-12-23",
-    "publishedAt": "2026-12-23T04:00:29+00:00",
-    "author": "L'Express (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 23 December 2026 at 08:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONHVrVE9pWXRSY21kcW94YnNrMHFoUXg4NVJUR2tUaGwteVl2UUlkWWVvT2dNQnNMOWxaVnNjTU9UYk03aDBQb0RkLXFJVEp4Yi1JeWJDVHZyQVpMekNxLUZUblVxYm1qMDh1MXFvLWtaZUJqZ2dyOEtFaXNfOU9jS3M3bi1nVl9RMVZuRjF4YmZpQQ?oc=5"
-  },
-  {
     "id": "source-0967f5d1938f55b2",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -969,42 +1059,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZWFQeXAzQjhONjNMcXdEd3I5ajg5azlJMUZNYnJpT1NOZDY1a1pVajFVZ3Vaa3dINXp0LTlzeWd6NHRhVEdqcVlwYXBMeVBLNmswYlBNOUNOR3pZM0hkZTNDZ2FmQ2REUERUeGRJZk44Z0hGUU9jLXdJZXcyQW9aQw?oc=5"
   },
   {
-    "id": "source-d34fe2619e9f1847",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Internet satellitaire : Starlink actuellement en discussion avec l\u2019ICTA",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
-    "date": "2026-12-22",
-    "publishedAt": "2026-12-22T17:59:00+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 22 December 2026 at 21:59 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeW5qd3hSbmxsSmJCZGc5b3ZGZWdBVmVlR3hFRGJ4SkVHbW1LWURjWkduSmZMc2RwMGdwTlJsVndrX0RZSnNPZEUzMnBTZmxrS3BWQjV2eW01MDE4R29tQkpQQVZTcGlPdzN3bG9hYzlreUdUQ2lfNXVPOEhodFZ6X1pjUGVlTmlkTk9DYlRzOWJsUmJvS2c?oc=5"
-  },
-  {
-    "id": "source-cab742bd97689318",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "BRC : Me Sanjeev Teeluckdharry r\u00e9clame une r\u00e9forme en profondeur pour 2027",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
-    "date": "2026-12-22",
-    "publishedAt": "2026-12-22T17:26:10+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 22 December 2026 at 21:26 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMzlnUGFnN2xFRjdHYW4xM0xqTzRQYVNEYkZ2RGROekdPZ0tJVGxQRDE5VThmVU9xVTdUUk9mRVEwaTVGRjJfRThtRUx4VEw2ZWQ3cnQ3SnpFZ3RKc2kwV2ZqSG9ic0dEWmtKNFRneVEzb3ZnVS1Td1RLR3k2dm9Cekh3YjRHbVdqWk05WWVjRU1qMmw1ZVdaMXkycw?oc=5"
-  },
-  {
     "id": "source-1ee1354c6e2fa7f0",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -1023,24 +1077,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHpFd3hWWXRzY213OThMZkJPUjFQZXNzTF9fc0xfWEpVTkJfeE5jU05HUXN6Rk80amg3TElPWnBiWXhZeVVxckhQTWswNVJMRkZIT3h2djJHNEttRkFUdVlWT1pZdmQ5SmU3dnh2NzAtQlF0N2dhdHlEa1JINmlsN21sYS14X215TG9sUDJLQkR0V1hENHhxS1c4MHVIMm9jWHZVTzJaSHExY3R2aDVfM3JnZ2xWbGxFaFE?oc=5"
   },
   {
-    "id": "source-4a9973953cd72d86",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "[Info Soir\u00e9e] : \u00ab SERVI KLIMATIZER LAO 26 DEGRE \u00bb",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
-    "date": "2026-12-22",
-    "publishedAt": "2026-12-22T16:36:00+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 22 December 2026 at 20:36 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxbXhsbGR4U1h3dk9tbGJyeGJod2lOdmdyVEVoYkhXUHNRdU5VNVMxRjZrVXRIS2EzQnhtdF9wWWRtZmJ1TjZFWWJGWUZwUFVFQ0JCM285NFBoYnp4MmtvQ1pSTU0tV3YxT1NHUUNLdEM5dw?oc=5"
-  },
-  {
     "id": "source-f8d440c796ecc981",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -1057,24 +1093,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "L'Express (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORkh0SDJwanM0SHNCZ2k1VHdxSlBLcFBLaEktNTVmaTVmV0NERFhiN0VSWmQzeXAwS2MyUFJxdElNN2FhMk5mRGVGSU42QXNOZ1Ytckw4bENrNGRFZmNQUVNVVDlPeTA0XzdpekJtNVlqT1QxVEwzSmc2UERYd3o1b205Y0dxNllXdGRCZWZ3?oc=5"
-  },
-  {
-    "id": "source-4c58cf9a2dfe4fca",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "CEB en alerte jaune : un pic de 590 m\u00e9gawatts attendu, appel \u00e0 r\u00e9duire la consommation entre 18 h et 22 h...",
-    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
-    "date": "2026-12-22",
-    "publishedAt": "2026-12-22T16:06:18+00:00",
-    "author": "Top FM (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 22 December 2026 at 20:06 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Top FM (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWEVIcGdub3VRbGRvRnJPWGZ0eUkybkVSOFJ0ZDM1SEpfOHNuOTVVLVZ3T0pZc0pjVFgySHFLVFpjbzNFTDFXUEc4X1dMM2k5aVdHOTVsM1FqNWFtM01idU1yWWxyYXQwRTVqMk16VDF3MjVVMEhiZGMzYkdIU1Nqc2oybm4xVHE3bzBuaTZYYjFRcnNSdmpUT0ZJc0x6bEhlbjRkeUxfM1RuLTk5NnlfNkhkS2tReG4zYVBrMzFJRlZETDRxNzdzMDhGY28?oc=5"
   },
   {
     "id": "source-0e9c80e5411f22c8",
@@ -1174,28 +1192,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceName": "Radio Mo Pep",
     "sourceUrl": "https://radiomopep.mu/etats-unis-ventes-armes-israel-7-milliards-dollars/",
     "photoSourceUrl": "https://radiomopep.mu/etats-unis-ventes-armes-israel-7-milliards-dollars/",
-    "photoAuthor": "Radio Mo Pep",
-    "photoCaption": "Photo preview linked from Radio Mo Pep. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
-    "id": "source-67522d73a18e7ef1",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "OpenAI suspend une exp\u00e9rience d\u2019intelligence artificielle apr\u00e8s des comportements inattendus de ses agents autonomes",
-    "summary": "Short excerpt from Radio Mo Pep RSS feed: Un mariage virtuel et des ambitions artistiques L\u2019article OpenAI suspend une exp\u00e9rience d\u2019intelligence artificielle apr\u00e8s des comportements inattendus de ses agents autonomes est apparu\u2026",
-    "date": "2026-12-22",
-    "publishedAt": "2026-12-22T13:48:57+00:00",
-    "author": "Radio Mo Pep (external report)",
-    "image": "https://radiomopep.mu/wp-content/uploads/2026/12/Mariage-futuriste-devant-une-bibliotheque-1024x576.png",
-    "imageAlt": "Source-provided photograph preview, credited to Radio Mo Pep; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Radio Mo Pep. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 22 December 2026 at 17:48 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Radio Mo Pep",
-    "sourceUrl": "https://radiomopep.mu/openai-suspend-modele-ia-eim1-agents-autonomes/",
-    "photoSourceUrl": "https://radiomopep.mu/openai-suspend-modele-ia-eim1-agents-autonomes/",
     "photoAuthor": "Radio Mo Pep",
     "photoCaption": "Photo preview linked from Radio Mo Pep. Copyright remains with the original publisher.",
     "photoIllustrative": false
