@@ -1,6 +1,78 @@
 // Automated source-linked headlines and original YouTube videos. Not independently verified.
 window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
   {
+    "id": "source-90206cad2ccc24e0",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "[Info Soir\u00e9e] : \u00ab MALGRE BANN DIFIKILTE, NOU BIZIN ENA LA FWA \u00bb",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T17:22:41+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 25 December 2026 at 21:22 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVJVQnlhNHpzS3k4U1BLcE9mRzZYSzlwcElLeXJiSzVoa2NqdWxyWnlNUi1BeFdDLVNBYXVBUnhlSnEzaXhaSGFiQnZpbHVnZlVwMTJvaFBUa1RrYmRsQzJBN05HcGNGelgzZk1VTlR0ZW9jRFF5QUlYZXIwdDN2VjRHTQ?oc=5"
+  },
+  {
+    "id": "source-6500fac637dc4ffc",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "T.A",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T16:50:00+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 25 December 2026 at 20:50 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0zdGpyY1ZEeVdzUWcyRWNyaE5DRHNIaFZfclJoNkYwczItczN4NFNGU2lMRTQ0WVliRDJpaVM1V1FoQ1BT?oc=5"
+  },
+  {
+    "id": "source-f6165f0746d3fa7a",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "[Info Soir\u00e9e] : \u00ab YER KAN LINN ALE LI PA FINN RETOURNE \u00bb",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T16:38:50+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 25 December 2026 at 20:38 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wU09sLUVEcGRCczF3OTZrVHI4NFQwbTFtSHI1bXMweXRERnFCWTIzX01PVGFReHlIYTB4OElNenF0VW1QRWhmS3RBbTJMOWRhbFl1T3JLenVpRkYwMmNtQ2ZJU3RLZUF3Q0lZWEpEUXI4Ym4ySDRPMS0wbw?oc=5"
+  },
+  {
+    "id": "source-38a1dd57d2e854e1",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "No\u00ebl : des retrouvailles en famille autour d'un d\u00e9jeuner plac\u00e9 sous le signe du partage et de la convivialit\u00e9",
+    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T15:45:00+00:00",
+    "author": "Top FM (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 25 December 2026 at 19:45 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Top FM (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ0lkZXUxZmVvTTVoNEdfVHRRMzdGcV92MjBHaDZuekdlQUhEN05yemVuUkdkNUF5bkF1aXIwdTdYanIxcXB5RlhGTTBrUWZ5Y2dqdlFSYUJDbXQxYWJZbmROYlZRY2JqeVhXdDRvVUl5SUVkeGUyZW1NRHdsZE02dk5IUWxIN1lmLW5GNkwwNS1MS0dBelBoYkE1aFN6RlZyMnZWbjAwMWlrcHRlY3NEQjJzejk2Wi1VdnR5UEdKOENMSk0?oc=5"
+  },
+  {
     "id": "source-f0c2df8937a22a73",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -63,6 +135,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoIllustrative": false
   },
   {
+    "id": "source-c6492e3bd8059337",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "\u00abDream big \u2013 Make it happen\u00bb : Quand les r\u00eaves des jeunes prennent forme",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T13:01:16+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 25 December 2026 at 17:01 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91X2NDaWh6U2tvdkVhNzhwWFZFZVc5NzAzNi1Jei15bUJwcDZkYXUxV25wYnRuWUdmanBMVVp1Z0ZZaE96TE9NaTN0dXUyUy1JbWs0ZUtmbXZ6TTZaVGl4Yzd0c3RVT05YVGcxdjRoNEVFcHVwR1VlVEl3?oc=5"
+  },
+  {
     "id": "source-3e44c29f910bbdf0",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -101,24 +191,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "Top FM (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR3l1MGczbEJVazZvT25OQkRpNWkyeHZtdjNoeHhxLWUwM0h6dkdwMUR6dWRCdjRmZ3g0VGk5UEFObDNnOUVNUTlzaV84TGI5RkZ3S3NHOUlCX3dXV3lva0Y0UmlMNTl2dDktdk52V0toUTBqT3hsUWJwWmREbkxieGdMaU1lRHUzYy1KREdPTzRrRy1FSHZ3Zy00cVpockVGUFc2U0gwUmY3VjlWN3VadFNPbk5FQTNtaHpYLUpOdXdGLURDblpz?oc=5"
-  },
-  {
-    "id": "source-7ccf6fc3098b8645",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "No\u00ebl : des retrouvailles en famille autour d'un d\u00e9jeuner plac\u00e9 sous le signe du partage et de la convivialit\u00e9",
-    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
-    "date": "2026-12-25",
-    "publishedAt": "2026-12-25T12:59:51+00:00",
-    "author": "Top FM (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 25 December 2026 at 16:59 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Top FM (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVUtScy0ybWtHZHQ5M2xHc0hhQ3F2ZkVuWERTX01yeDlPcHVtNXYtOFdTUkE4ZkRQNnpCOXd1S2poUnQ5Y3pRaEx2eDJqbndpTEVpVXlLZkRUbkp2bGNJT0ZPTU5OWThuUm1kMU5LVnVOblFPaXc5VVpUbUp2aGtBaVhIMWFuMW5Gbk9ySG9lVXBjN2NHcDFmaHEwb1VvNFI3OE1sZUVYbnVNSGh4bHU4WE1adEZpbV92bVBoa1NB?oc=5"
   },
   {
     "id": "source-45a478caba927985",
@@ -287,24 +359,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWU1czU0M2lnUWlBblVIeW5KU25HWTZFTWNRVFJrc0lDdk5hUmxPY0pIazJiZnI4cktzRHlHOFNmUmk0Rko3ZEdxSHN5MFgxVHV5SVk1RmptWmdSZEx2Skx2eVJYNHptUG5hQ3dNbkptQUNEUk9qRTZvRE1TX1dVTHFFS0lEVGdIcThZbF9jZ1hoTFRY?oc=5"
   },
   {
-    "id": "source-a4de918231bf84b6",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "No\u00ebl : entre retrouvailles familiales, sorties et obligations professionnelles, chacun c\u00e9l\u00e8bre \u00e0 sa mani\u00e8re",
-    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
-    "date": "2026-12-25",
-    "publishedAt": "2026-12-25T10:55:00+00:00",
-    "author": "Top FM (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 25 December 2026 at 14:55 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Top FM (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYnh1R1l0QkFDQ3JZZ0RscVFiSC1IbWgtRTNhN0JxdkVRNHlDVW9WS0h2ZU5Yb1k1WjNPNTA5UXNqdVdrcW9ETEVtbDAwazFVU1RvclNwcTJBUkN1MWlVTDRxN3RuMWhGUzEyWm43dDdzSzNkODJLV3FvUjFVck1mT1pqZTVHWHdJbWs3TTh2dExaamVlRDBlQU9tU0lMSWFrdTJ6UkRMTVZlZ0MwUkthNk5LNnRPM2tETTJGdlUtVUpzc28?oc=5"
-  },
-  {
     "id": "source-7d9e4b9e732577b4",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -323,22 +377,22 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRlFIRTE5SWZldGNWcXRBczE3eUlrTlVOOE55MUtkNDdDdXlxY3hSOWFWQXJMV3pxbVQzdk1aYUNVUzBfSmt5US1pVDlINHlxVlhuY3diVXlMemlzYW04R3FRU0IzOTdRYVFqWmNncFAzc2k4RjdCWVdYSjh5Z0stTHAwUmhQMTlYV0pNSWFkaw?oc=5"
   },
   {
-    "id": "source-0f95639013669fc4",
+    "id": "source-42fc9d929c7edb66",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
-    "title": "Jouets : Rs 1,38 milliard d\u2019importations en quatre ans",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "title": "Culture",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
     "date": "2026-12-25",
-    "publishedAt": "2026-12-25T09:59:00+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "publishedAt": "2026-12-25T10:31:31+00:00",
+    "author": "L'Express (external report)",
     "image": "cover-mauritius.svg",
     "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 25 December 2026 at 13:59 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 25 December 2026 at 14:31 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJUmpFeVNaTHZLelB5N2VucmNJWkNTMHBGbXFfZFdLSEhQT2lKR3h2S3BJQ2JNWmpTYW9rV2IwZjVPRjlnTGotS0FOc1BZOFZBYzk4c1JQRV9vZ3hMNU9Bb2JidzJmZ3A2amdDQmh3UnBlOUtxbzY5NGRFSGk2dw?oc=5"
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uZU5DSk5ZTW15emxmSktmZUo0b0NvcWFKNWMxcVZSblVKdngzWW1ZTFVHaWNsTFdMd3ZSV0Z4UjVIcGhvMnA0Zk5oN3IyZFF5UDVBTmtTRQ?oc=5"
   },
   {
     "id": "source-ec33aa68cf6ee8e9",
@@ -447,22 +501,22 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoIllustrative": false
   },
   {
-    "id": "source-00747ba60ac4dee8",
-    "category": "Mauritius",
+    "id": "source-026c3b3d057139ba",
+    "category": "World",
     "label": "SOURCE HEADLINE",
-    "title": "Sorties en mer en p\u00e9riode festive : Niven Muneesamy, directeur de la Tourism Authority, insiste sur le respect des consignes de s\u00e9curit\u00e9 par les plaisanciers et les \u00e9tablissements h\u00f4teliers ",
-    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
+    "title": "Saisie de 101 kg de cannabis en provenance de l\u2019Inde : deux suspects arr\u00eat\u00e9s",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
     "date": "2026-12-25",
-    "publishedAt": "2026-12-25T07:59:13+00:00",
-    "author": "Top FM (external report)",
+    "publishedAt": "2026-12-25T07:50:23+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
     "image": "cover-mauritius.svg",
     "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
-      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 25 December 2026 at 11:59 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 25 December 2026 at 11:50 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
-    "sourceName": "Top FM (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1B1WmgzOWpnRjJjdTlxLU9HaFlIUUpCY0lpN290YXdTV1VNMmdlWUV3Tmh6OUFZci0tSXpQQlFVUFVsRzE0NUhzSkZTZVdSTUtlaEtmc0tMN1NtYUdNMXdtWU1lS0NtSDJpak1NZmp4QndNZGI0cDNhVlRhazR1emRsQWRWbWNPODdjcGNpOGU4MzNka2FJX0c5TVozbkUtY1QxYTlzejh2bkxTZmFFQ29WWVh6a0RDSklEVHlFR09VTkVZTHNKenpn?oc=5"
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1hFUnhqM1pPaVZVQnF3NDhFR3paN1FjenltTTlEM1hsNXQxUGs0N1FGTW9lNlVkLVBISFhXYXlYRUp0RFlZUDk2NUlfWDc5ZjQ0UkFxU2R6Ynd4aXRaUXZ5WFBkZkNrWjFCLUR3VjZMTXdtZUhMWWxzdkZURUYwM2YzQkF2X0ZVazBTU2JKdXpza3lGZmxCRlR1Tk0?oc=5"
   },
   {
     "id": "source-68a6d60b2395dc96",
@@ -899,24 +953,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoIllustrative": false
   },
   {
-    "id": "source-f6165f0746d3fa7a",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "[Info Soir\u00e9e] : \u00ab YER KAN LINN ALE LI PA FINN RETOURNE \u00bb",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
-    "date": "2026-12-24",
-    "publishedAt": "2026-12-24T16:44:29+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 24 December 2026 at 20:44 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wU09sLUVEcGRCczF3OTZrVHI4NFQwbTFtSHI1bXMweXRERnFCWTIzX01PVGFReHlIYTB4OElNenF0VW1QRWhmS3RBbTJMOWRhbFl1T3JLenVpRkYwMmNtQ2ZJU3RLZUF3Q0lZWEpEUXI4Ym4ySDRPMS0wbw?oc=5"
-  },
-  {
     "id": "source-22e427030a3c6013",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -933,24 +969,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6TjNjU1RPeHlwQmcydXNHYmItSWhSaU1TUURHMTlOM1VmbWRGU1hGdnhTcHJ1ZFJNRmJUQVNJYzFSYmdYdGwzMnZOTnJBYnhqcDl2TWJuemh6WGpha20zWnZwaw?oc=5"
-  },
-  {
-    "id": "source-e06f2d7043334af4",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "[Info Soir\u00e9e] : \u00ab LE GU\u00c9PARD ME REGARDAIT DANS LES YEUX \u00bb",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
-    "date": "2026-12-24",
-    "publishedAt": "2026-12-24T16:14:50+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 24 December 2026 at 20:14 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fN2c2OVlHeGpueEdoRzdic25yVjRlTkV1R0FNc3pMZ21JeWZVVjNZNGFaMmhpS0U5Wm9NNmVhM0I5aXphSlZlR0t3Mzczb2lLQTJPTENOZFJCZ2VYeDN4cEkxeWNmMmJGaFJaR0k2eU9HNmNYZUFYMkh1dnE?oc=5"
   },
   {
     "id": "source-4cae382911b5bc6e",
@@ -1005,24 +1023,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "L'Express (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSk15Y1ZDbERFQkdYenNVYUVqc1ZsdUpHUzNmZ25CTElmYUhtMkFEWGtKcXpLRDhHYXFwVktoVjBXT2NscWxITERTLWpYMmtmUXhYaXVhUVVqSFJjTFFVM2kzRU13Tjhxb2RCb2xacFlJOHJBV1A3QlVrWEN4N2lvaVctRkxYSTc4R0lmX3JUWFJ6VW1VNl84WmZPXzYweGhhSkJtbGRPcw?oc=5"
-  },
-  {
-    "id": "source-32746207d1435df8",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "L'Aventure du Sucre : Un mus\u00e9e repens\u00e9 pour red\u00e9couvrir l'histoire de Maurice",
-    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
-    "date": "2026-12-24",
-    "publishedAt": "2026-12-24T11:38:48+00:00",
-    "author": "L'Express (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 24 December 2026 at 15:38 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdFlIS3dJcWtOX25mYjNmNE0xRGF3blpQdHlLczNCZURMMDB4NHl1c2dLa0J4WlM0bzdQMHRQMVhmX3hXZE5OQUZtVlQyMzFFWjRRbTZYdDdRcDFlUUxkbi1QS3locGl0WTVySm43S2R3bnZrZTBiem51VUtreTEzc0J1ejAtLWt0eGVB?oc=5"
   },
   {
     "id": "source-aa240c4e2d1e0eaa",
