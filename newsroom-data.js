@@ -1,6 +1,94 @@
 // Automated source-linked headlines and original YouTube videos. Not independently verified.
 window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
   {
+    "id": "source-af2b719d1fe0f890",
+    "category": "World",
+    "label": "SOURCE HEADLINE",
+    "title": "GPS des avions : 2 000 vols britanniques auraient \u00e9t\u00e9 tromp\u00e9s, la Russie soup\u00e7onn\u00e9e",
+    "summary": "Short excerpt from Inside News RSS feed: Une enqu\u00eate britannique fait \u00e9tat de 2 000 vols touch\u00e9s par de fausses coordonn\u00e9es GPS. L\u2019aviation civile renforce sa vigilance face aux interf\u00e9rences. The\u2026",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-26T22:45:00+00:00",
+    "author": "Inside News (external report)",
+    "image": "https://www.inside.news/wp-content/uploads/2026/12/1000063884-Removed.png",
+    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 27 December 2026 at 02:45 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News",
+    "sourceUrl": "https://www.inside.news/gps-spoofing-2000-vols-britanniques-russie/",
+    "photoSourceUrl": "https://www.inside.news/gps-spoofing-2000-vols-britanniques-russie/",
+    "photoAuthor": "Inside News",
+    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-b279efb571086dd5",
+    "category": "World",
+    "label": "SOURCE HEADLINE",
+    "title": "Ukraine : apr\u00e8s la tr\u00eave de No\u00ebl, la reprise des hostilit\u00e9s fragilise les espoirs de paix",
+    "summary": "Short excerpt from Inside News RSS feed: La reprise des hostilit\u00e9s apr\u00e8s la pause de No\u00ebl remet au premier plan les limites d\u2019un cessez-le-feu temporaire. Les prochaines p\u00e9riodes de tr\u00eave annonc\u00e9es\u2026",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-26T22:15:00+00:00",
+    "author": "Inside News (external report)",
+    "image": "https://www.inside.news/wp-content/uploads/2026/12/ukraine-fin-treve-noel-facebook-vertical-1080x1350-8114803eb5be646c.jpg",
+    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 27 December 2026 at 02:15 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News",
+    "sourceUrl": "https://www.inside.news/ukraine-fin-treve-noel-hostilites-nouvel-an-2026/",
+    "photoSourceUrl": "https://www.inside.news/ukraine-fin-treve-noel-hostilites-nouvel-an-2026/",
+    "photoAuthor": "Inside News",
+    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-4c912cebc6c6ac83",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "\u00c9lectricit\u00e9 \u00e0 Maurice : le pic d\u00e9passe d\u00e9j\u00e0 les 585 MW pr\u00e9vus par le nouveau plan du CEB",
+    "summary": "Short excerpt from Inside News RSS feed: Alors que le CEB pr\u00e9voit 585 MW de demande de pointe pour 2026 dans son sc\u00e9nario de r\u00e9f\u00e9rence, Maurice a atteint 606 MW. Au\u2026",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-26T21:30:00+00:00",
+    "author": "Inside News (external report)",
+    "image": "https://www.inside.news/wp-content/uploads/2026/12/ceb-electricite-maurice-facebook-vertical-1080x135-115fb978dc60be59.jpg",
+    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 27 December 2026 at 01:30 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News",
+    "sourceUrl": "https://www.inside.news/electricite-maurice-record-demande-plan-ceb-585-mw/",
+    "photoSourceUrl": "https://www.inside.news/electricite-maurice-record-demande-plan-ceb-585-mw/",
+    "photoAuthor": "Inside News",
+    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-049781ea70c34cbd",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Plus de 101 kg de cannabis saisis \u00e0 Maurice : l\u2019enqu\u00eate sur une cargaison en provenance de l\u2019Inde",
+    "summary": "Short excerpt from Inside News RSS feed: Une op\u00e9ration douani\u00e8re le 24 d\u00e9cembre a permis d\u2019intercepter plus de 101 kg de cannabis dans une cargaison arriv\u00e9e de l\u2019Inde. Les enqu\u00eateurs cherchent\u2026",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-26T20:15:00+00:00",
+    "author": "Inside News (external report)",
+    "image": "https://www.inside.news/wp-content/uploads/2026/12/saisie-cannabis-maurice-facebook-vertical-1080x135-afbf5ba26827a946.jpg",
+    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 27 December 2026 at 00:15 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News",
+    "sourceUrl": "https://www.inside.news/saisie-cannabis-101-kg-maurice-decembre-2026/",
+    "photoSourceUrl": "https://www.inside.news/saisie-cannabis-101-kg-maurice-decembre-2026/",
+    "photoAuthor": "Inside News",
+    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
     "id": "source-61eece3f4f3f8cc6",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -175,6 +263,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoAuthor": "Radio Mo Pep",
     "photoCaption": "Source-provided external thumbnail from Radio Mo Pep. Copyright remains with the publisher; this is not an Inside Mauritius photograph.",
     "photoIllustrative": false
+  },
+  {
+    "id": "source-367d05b51599e541",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "[Info Soir\u00e9e] : \u00ab MO PA FINN TROUV OKENN POUBEL DAN RUE DESFORGES\u00bb",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T16:48:34+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 26 December 2026 at 20:48 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzF6NzRueE0xU00zZGFZWnFnUUF5enJsSWtZaUY4ZTM0TXlkSkEyUFZtQU5YWFlKcW5ZTVZXc2xrSXFZRFJNTC02d0UwdEY0WmNYWmxJLVpIcHF6dVRtbmctS3VmTnk4ZmswNTZNd2dhMnVHZkJ0cTVRZ2x3bmtSY193eUF2VnFZYmc?oc=5"
   },
   {
     "id": "source-efaeb6fb45e801a9",
@@ -497,28 +603,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoIllustrative": false
   },
   {
-    "id": "source-5d0e7f9e462fbfd0",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Interdiction de No\u00ebl : face au toll\u00e9 international, les Maldives font marche arri\u00e8re",
-    "summary": "Short excerpt from Inside News RSS feed: Apr\u00e8s les critiques internationales, le minist\u00e8re des Affaires islamiques des Maldives reconna\u00eet que la circulaire du 21 d\u00e9cembre n\u2019a pas suivi les proc\u00e9dures d\u2019approbation\u2026",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T12:54:58+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/maldives-noel-recul-gouvernement-muizzu-wordpress.webp",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 26 December 2026 at 16:54 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/maldives-interdiction-noel-marche-arriere/",
-    "photoSourceUrl": "https://www.inside.news/maldives-interdiction-noel-marche-arriere/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
     "id": "source-44728651fc1c084d",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -555,50 +639,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUR4a2ZfN0VyOFlQLVZEZ1lUMjBqZzVfMDFFSGtPY2FkVkVTSTloYUkyenZKZnNmeXdmTUw0YzU1LXc0Mk9CZkd5M1BoYVRWM3d4MU9JZUxidTFSancySExjbWFad0E5RFpwNWRHbkNnOC04NFU2YkhmbzFtQmtDUFVJYUtCT1VONzNoVC14dHNvcHdPXzFJ?oc=5"
   },
   {
-    "id": "source-a842e6a46240c3b4",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Air India mise sur Mumbai : davantage de vols internationaux en 2027, quelles perspectives pour Maurice ?",
-    "summary": "Short excerpt from Inside News RSS feed: Air India annonce un renforcement progressif de son r\u00e9seau international depuis Mumbai, soutenu par douze gros-porteurs suppl\u00e9mentaires attendus en 2027. Les voyageurs devront toutefois\u2026",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T12:10:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/air-india-mumbai-expansion-vols-2027-wordpress.webp",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 26 December 2026 at 16:10 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/air-india-mumbai-expansion-vols-internationaux-2027/",
-    "photoSourceUrl": "https://www.inside.news/air-india-mumbai-expansion-vols-internationaux-2027/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
-    "id": "source-7977d483e2f65e14",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Th\u00e9\u00e2tre de Port-Louis : apr\u00e8s 18 ans de fermeture, l\u2019espoir d\u2019une r\u00e9ouverture se pr\u00e9cise",
-    "summary": "Short excerpt from Inside News RSS feed: L\u2019architecte consultant estime que la r\u00e9novation du th\u00e9\u00e2tre municipal approche de son terme. Les installations techniques doivent encore \u00eatre test\u00e9es. Aucune date officielle de\u2026",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T11:25:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/theatre-port-louis-renovation-reouverture-2026-wordpress.webp",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 26 December 2026 at 15:25 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/theatre-port-louis-renovation-reouverture-2026/",
-    "photoSourceUrl": "https://www.inside.news/theatre-port-louis-renovation-reouverture-2026/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
     "id": "source-34c292466e50f73c",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -615,6 +655,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "Top FM (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbEsxWE9TejljTjUyWXkxb2lPcWJCRzltZTdLQmxwVTczd29jRUU5Z05IeXJtS290NFlpejRWQ2xVZUtGWl9WcEtkMkQ2R1RySDlWeU5qbGtabTczemptY2lsbHYtVjZfWjdxdldpLUhSY2ZfS0VTemtaN21ZWnNvZHpCb18wZ1lJb2ZFY0ZvaHJENGl0ZmpOa0RFZ1hSMmhnbi1rVHNNLW1VU2cxSy1kT01kOGpsdlhBcDJRYlBlTFNURkRQdXhiQXZuVGU?oc=5"
+  },
+  {
+    "id": "source-739febdcaf0d91ea",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Pour retrouver sa mobilit\u00e9 : Amput\u00e9, Steven Antoine cherche Rs 148 000 pour une proth\u00e8se",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T11:04:31+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 26 December 2026 at 15:04 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWJQa3ZhOG9EOEZWU2dwMXFxQTB1WEtEM200cllrRGwzS25Dd3prOUhxczF1dk5ScHMwYm5xR0ZxUDFoMC1YbWd1LVR6bkNFVFBaQ1dEVHBBYURCSFdJMEVwMlBXT0JhcWZTNGFqbmo5bUw5N2pFTkhVNWZxNXpCVTRnandheE9vNlNDalgzcDg?oc=5"
   },
   {
     "id": "source-8a36c531728d9e8a",
@@ -651,28 +709,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeDlHOVdYUFFKOHVKMEQwNWQ5LUJmMmh3WGNZcl9hdUYzbmh0ZGpEMUlrdlJQQm9xdklsVXpQTjRQYllyVHRJUGFqS1htZ3FqMXZ0NURPdHRYNkJQU0I1bFpWVlNoZThPSTRLYlNvWG9Ga0d6dFVGT1VNTHRtekp6R1NBMTNPN2JyMzJnblhJVDJ2NEs1bXhMNDJaODFxdw?oc=5"
-  },
-  {
-    "id": "source-be3b717a54864078",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Emploi \u00e0 Maurice et Rodrigues : 15 offres \u00e0 saisir, jusqu\u2019\u00e0 Rs 30 000 dans les m\u00e9tiers techniques",
-    "summary": "Short excerpt from Inside News RSS feed: \u00c9lectriciens, techniciens, m\u00e9caniciens et postes publics \u00e0 Maurice et Rodrigues : 15 annonces encore accessibles, avec leurs \u00e9ch\u00e9ances et les salaires affich\u00e9s lorsqu\u2019ils sont\u2026",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T10:10:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/Recrutement-dans-les-metiers-techniques-a-Maurice-scaled.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 26 December 2026 at 14:10 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/emploi-maurice-rodrigues-26-decembre-2026/",
-    "photoSourceUrl": "https://www.inside.news/emploi-maurice-rodrigues-26-decembre-2026/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
   },
   {
     "id": "source-0b0e7fb1c6d9b1f5",
@@ -835,6 +871,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmxTdUh0bFpXaUJzS3lHUnh1Y1hwcERzR0VuR1l1TnlDWFNFb0VuTmlDRkNXaThnY3pIUmVMTVJsV1ZfQ1BJQWp3OTl0dUpBYThoYWpmMHdHX29aUW5fZFRYV0lYaFVzQ09IRnRuZmFmbTNZVXRvNGp4dklKWGVnMDdnZFNqbnpNaTlLSnprRENKSGJoWXJqc0JkNWN2Ymx4c2tHYVE3dw?oc=5"
   },
   {
+    "id": "source-6ca4ef04482c6de7",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Pension de vieillesse : 6,011 b\u00e9n\u00e9ficiaires en moins en un an",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T05:01:00+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 26 December 2026 at 09:01 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVlVzVzY4ZmQzOHBkTXlzdUs3RW43RHd1ZmY2V0pmOVFlb2VibWk1UkNhS0NMbkxLX2Zaanh5LXhES18xUEQzOU1PRW9UMlktR184UmFaZTNXaFBxbUVWbHpNUkdqalUwakU0S3ZSTXJXc0Ryc1VQTzI4bGpjWl9IeFVnLXA?oc=5"
+  },
+  {
     "id": "source-627e8d128fdc8303",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -869,42 +923,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMUFGWG5lcDVvV0lTMzJqVEM2TDBNcnc1amEycC1BSXlaUUpGLVQ4VlN3S3VoSnlKY09odUR2UjJDOWFfMzdkUGd3THpuWFJnQVJ5emNsY0NqLUpsSnFBUTdTbW9TM00tLUJabFpLZDd0YldONkREUUlJLU9DelVOWU82UVZPQQ?oc=5"
-  },
-  {
-    "id": "source-22e427030a3c6013",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "[Info Soir\u00e9e] : \u00ab ZOUZOU INN VIN SER \u00bb",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
-    "date": "2026-12-25",
-    "publishedAt": "2026-12-25T17:49:48+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 25 December 2026 at 21:49 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6TjNjU1RPeHlwQmcydXNHYmItSWhSaU1TUURHMTlOM1VmbWRGU1hGdnhTcHJ1ZFJNRmJUQVNJYzFSYmdYdGwzMnZOTnJBYnhqcDl2TWJuemh6WGpha20zWnZwaw?oc=5"
-  },
-  {
-    "id": "source-4a88c749765549cb",
-    "category": "World",
-    "label": "SOURCE HEADLINE",
-    "title": "Bangladesh : le parti de Sheikh Hasina annonce son retour apr\u00e8s deux ans d\u2019exil",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
-    "date": "2026-12-25",
-    "publishedAt": "2026-12-25T16:52:26+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 25 December 2026 at 20:52 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYk1GZVpDS1E2NHdkQ3k2X0I4WXd4N28yeTBfWnMwNE1ka3JESmQwX0JiRHp2dVNpVnkxbWR4ZE1tYjBMaWpSUTZWLTFYaTA1WGhFSi1OVmpyaURzTGw5TXZ5d2I4RGc4bmhFUmVvaGJnZFJ2dFc1UVc5OHNPZTZkSmlOd0JPM0JrMmNRYXFPYnZRY3BBMEYxOTZhaXhoNFBk?oc=5"
   },
   {
     "id": "source-6500fac637dc4ffc",
@@ -1033,6 +1051,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlhlVDZ6ckZ5bldnQ1VNamNscXRXeTdJbkZlWkM4RXg4T0MxSW1kUnItbFk1RzUtQmhTUlFCdUlMWFZ2UlpZYTJTSnhHcFl5LS1BRFpYc0Z1VGhRT0hDQnBLX2lieEhhby1RUjdLUzhZUnk5YTZtQ09INWVRTlo4bVpnRG9NWW9PZE0tLWNsVE9hR0dYbmg5TlU2V1A2SUV5R2diaXdXcEhyMk15OU1nTUQ4T1ctZw?oc=5"
   },
   {
+    "id": "source-094d122a017d99a6",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "No\u00ebl en maison de retraite : Quand la chaleur humaine chasse la solitude",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T12:05:11+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 25 December 2026 at 16:05 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03VlZMN2wxYVFOSU44cGt4NDBGSDNhbkQ0VWlfZEd6TTNMeEc3UVpud3pSd09SOXRRMjBMcGktcTBDeUtDbl9FZ0x3enN1UWdIWEt4SGo1aVlBMmpMWlZYbEV6SlNhWTFGR1hnU2lpVXNiN09JamZfSTRzcDc?oc=5"
+  },
+  {
     "id": "source-87088e13b8a538e5",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -1157,41 +1193,5 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "L'Express (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONU1jVFJxZWtqY3JqWEpZRmlGMk4tREFpN281VWtuaFFsazJjY0djLUVoeTZHaHpTTTJLSzZVZ0tWbUpnT1VxQkR1ZUZNMFNUTEMybVd4VU5Ib0ZEVTNIbHM3QmkyZHo2eGdBOXRYWHk4TTlicjJ1THM4a2VRVEt5ZS1hUnRfM2dhVmNIeXJpd0ZkM2QyWWxYcFhwZHBjcERTejFaYjZtOW1hTU9IZFZ1MnJaRQ?oc=5"
-  },
-  {
-    "id": "source-180a0a89e12eeb8e",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "D\u00e9c\u00e8s en prison : La m\u00e8re de Jeff Axel Perrine r\u00e9clame Rs 100 millions \u00e0 l\u2019\u00c9tat",
-    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
-    "date": "2026-12-25",
-    "publishedAt": "2026-12-25T08:05:18+00:00",
-    "author": "L'Express (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 25 December 2026 at 12:05 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWJLZjFDWnJwb2g4a0FqVndFVjRFbkx2N3JDbnd4NlFZR25waVRnX1dhdmV5ZVo3S0FfUjYwYTF5RUd0dGcyZ3NkXzhUY2E1azdIaDNsRWM0Rno1U1cxbVRKLVlIWVFjSWJ1UTlVSEJwQVoxczhxOURRbGNlY3RERmhqN2hMRXB5SThUbVUwdEQyWEk?oc=5"
-  },
-  {
-    "id": "source-c3664a2a4f68a20e",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Probl\u00e8me d\u2019eau \u00e0 Albion : une distribution qui ne profite pas \u00e0 tous, des plaintes enregistr\u00e9es sans reponse sur le r\u00e9seau 170\u2026 \u00c0 Camp-Cr\u00e9ole, des habitants affirment \u00eatre rest\u00e9s cinq jours ",
-    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
-    "date": "2026-12-25",
-    "publishedAt": "2026-12-25T06:59:04+00:00",
-    "author": "Top FM (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 25 December 2026 at 10:59 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Top FM (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVTgzOTVTYnRXNWFpUFdxLVpvNHZsVERBdDREdjAzeDVLYXZVOVBsQUVhdVV2QzhELUFHTXN6bXZKZDRhSkhLWUVQRm93ZUNqWlNKdlRZVmM3LXc0Z2FKNXdzMUxOc21OSl9JN3RqUnFpTS15U3NiRndBZ0lrb0NoVUFWTXplY1QwTllDcnRzN3pFZlRPYm9wWjhqYm9NTXBNbEVrRWs3NkRBSmZ0UTBsWkVNUHJmbFpTQnRJaHA2RTNIU2R6bV84?oc=5"
   }
 ];
