@@ -1,6 +1,116 @@
 // Automated source-linked headlines and original YouTube videos. Not independently verified.
 window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
   {
+    "id": "source-88033987e92e978b",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "M\u00e9t\u00e9o \u00e0 Maurice : jusqu\u2019\u00e0 36 \u00b0C et des averses attendues ce dimanche",
+    "summary": "Short excerpt from Inside News RSS feed: La chaleur restera marqu\u00e9e \u00e0 Maurice ce dimanche selon le dernier bulletin disponible samedi \u00e0 16 h 30. Des averses sont aussi attendues dans\u2026",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T01:30:00+00:00",
+    "author": "Inside News (external report)",
+    "image": "https://www.inside.news/wp-content/uploads/2026/12/meteo-maurice-36-degres-facebook-vertical-1080x135-4c29c9c49771e27b.jpg",
+    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 27 December 2026 at 05:30 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News",
+    "sourceUrl": "https://www.inside.news/meteo-maurice-dimanche-27-decembre-2026/",
+    "photoSourceUrl": "https://www.inside.news/meteo-maurice-dimanche-27-decembre-2026/",
+    "photoAuthor": "Inside News",
+    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-9970803bb35d1452",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Exportations : l\u2019habillement tire l\u2019indice \u00e0 +1,5 % sur le trimestre, +6,8 % sur un an",
+    "summary": "Short excerpt from ION News RSS feed: Les prix \u00e0 l\u2019exportation mauriciens gardent le cap, m\u00eame si les dynamiques divergent fortement selon les fili\u00e8res. D\u2019apr\u00e8s l\u2019indicateur officiel publi\u00e9 le 22 d\u00e9cembre\u2026",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T01:00:54+00:00",
+    "author": "ION News (external report)",
+    "image": "https://ionnews.mu/wp-content/uploads/2026/12/textile-industry-1024x576.png",
+    "imageAlt": "Source-provided photograph preview, credited to ION News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to ION News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 27 December 2026 at 05:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "ION News",
+    "sourceUrl": "https://ionnews.mu/exportations-lhabillement-tire-lindice-a-15-sur-le-trimestre-68-sur-un-an/",
+    "photoSourceUrl": "https://ionnews.mu/exportations-lhabillement-tire-lindice-a-15-sur-le-trimestre-68-sur-un-an/",
+    "photoAuthor": "ION News",
+    "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-f7f9b558a90618bf",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "March\u00e9 de gros : forte affluence sur les l\u00e9gumes et les fruits \u00e0 la veille de No\u00ebl",
+    "summary": "Short excerpt from ION News RSS feed: \u00c0 la veille de No\u00ebl, le 24 d\u00e9cembre 2026, les \u00e9tals du National Wholesale Market (NWM) ont tourn\u00e9 \u00e0 plein r\u00e9gime. Entre volumes importants\u2026",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T01:00:11+00:00",
+    "author": "ION News (external report)",
+    "image": "https://i0.wp.com/ionnews.mu/wp-content/uploads/2026/09/legumesbjdk.jpg?fit=1200%2C640&quality=89&ssl=1",
+    "imageAlt": "Source-provided photograph preview, credited to ION News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to ION News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 27 December 2026 at 05:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "ION News",
+    "sourceUrl": "https://ionnews.mu/marche-de-gros-forte-affluence-sur-les-legumes-et-les-fruits-a-la-veille-de-noel/",
+    "photoSourceUrl": "https://ionnews.mu/marche-de-gros-forte-affluence-sur-les-legumes-et-les-fruits-a-la-veille-de-noel/",
+    "photoAuthor": "ION News",
+    "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-8a1d1901d9af34f3",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Voyage en Europe : des files de plus de trois heures aux fronti\u00e8res, comment prot\u00e9ger sa correspondance ?",
+    "summary": "Short excerpt from Inside News RSS feed: Les associations du transport a\u00e9rien alertent sur les difficult\u00e9s persistantes du nouveau syst\u00e8me frontalier europ\u00e9en. Avec pr\u00e8s de 25 000 vols quotidiens attendus pendant\u2026",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T00:15:00+00:00",
+    "author": "Inside News (external report)",
+    "image": "https://www.inside.news/wp-content/uploads/2026/12/europe-controles-frontieres-attente-facebook-verti-5d239fef5c736d31.jpg",
+    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 27 December 2026 at 04:15 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News",
+    "sourceUrl": "https://www.inside.news/voyage-europe-controles-ees-files-attente-correspondances/",
+    "photoSourceUrl": "https://www.inside.news/voyage-europe-controles-ees-files-attente-correspondances/",
+    "photoAuthor": "Inside News",
+    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-9891f32ff7b8ee32",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Vie ch\u00e8re : les prix \u00e0 l\u2019importation reculent de 2,9 %, mais l\u2019alimentation augmente",
+    "summary": "Short excerpt from Inside News RSS feed: Les derni\u00e8res statistiques montrent un recul trimestriel des prix \u00e0 l\u2019importation, principalement li\u00e9 \u00e0 l\u2019\u00e9nergie. Mais l\u2019alimentation augmente et la comparaison annuelle reste d\u00e9favorable\u2026",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-26T23:15:00+00:00",
+    "author": "Inside News (external report)",
+    "image": "https://www.inside.news/wp-content/uploads/2026/12/vie-chere-alimentation-maurice-facebook-vertical-1-2e45cd7ec9a44038.jpg",
+    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 27 December 2026 at 03:15 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News",
+    "sourceUrl": "https://www.inside.news/maurice-prix-importations-baisse-2-9-pourcent-pouvoir-achat/",
+    "photoSourceUrl": "https://www.inside.news/maurice-prix-importations-baisse-2-9-pourcent-pouvoir-achat/",
+    "photoAuthor": "Inside News",
+    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
     "id": "source-af2b719d1fe0f890",
     "category": "World",
     "label": "SOURCE HEADLINE",
@@ -223,6 +333,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoIllustrative": false
   },
   {
+    "id": "source-22e427030a3c6013",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "[Info Soir\u00e9e] : \u00ab ZOUZOU INN VIN SER \u00bb",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-26T16:58:11+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 26 December 2026 at 20:58 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6TjNjU1RPeHlwQmcydXNHYmItSWhSaU1TUURHMTlOM1VmbWRGU1hGdnhTcHJ1ZFJNRmJUQVNJYzFSYmdYdGwzMnZOTnJBYnhqcDl2TWJuemh6WGpha20zWnZwaw?oc=5"
+  },
+  {
     "id": "source-90206cad2ccc24e0",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -283,28 +411,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzF6NzRueE0xU00zZGFZWnFnUUF5enJsSWtZaUY4ZTM0TXlkSkEyUFZtQU5YWFlKcW5ZTVZXc2xrSXFZRFJNTC02d0UwdEY0WmNYWmxJLVpIcHF6dVRtbmctS3VmTnk4ZmswNTZNd2dhMnVHZkJ0cTVRZ2x3bmtSY193eUF2VnFZYmc?oc=5"
   },
   {
-    "id": "source-efaeb6fb45e801a9",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Maurice 2035 : un plan en dix points, les r\u00e9sultats devront \u00eatre mesurables",
-    "summary": "Short excerpt from Inside News RSS feed: Le minist\u00e8re de la Planification \u00e9conomique passe de la formulation d\u2019une vision \u00e0 une d\u00e9marche de mise en \u0153uvre. Le nouveau plan entend fixer\u2026",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T16:10:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/maurice-plan-dix-points-transformation-2035-wordpress.webp",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 26 December 2026 at 20:10 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/maurice-plan-dix-points-transformation-2035/",
-    "photoSourceUrl": "https://www.inside.news/maurice-plan-dix-points-transformation-2035/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
     "id": "source-76d2dc5f9f0acccf",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -339,28 +445,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UTUx6V0R3c3YySmp6UWdaMWF4Q2Z2ZVVBRktqTUpEQURaUjNfMEpUdDRnRUJVV29pckdiMm4yc2VOdnpkSEd1RDk3Nmk3UWVzbXR5M0JZd0xQZHZyUFVuRkVBbGRDT1RtdE4yU1RmMWd2TXRuQ3ZGZ2d4bw?oc=5"
-  },
-  {
-    "id": "source-57129548549a776b",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Vie ch\u00e8re \u00e0 Maurice : le fonds de Rs 10 milliards \u00e0 l\u2019\u00e9preuve d\u2019une inflation de 6,5 %",
-    "summary": "Short excerpt from Inside News RSS feed: Le pr\u00e9sident de l\u2019APEC remet en question l\u2019efficacit\u00e9 des mesures contre la vie ch\u00e8re. Les budgets pr\u00e9voient des contributions au fonds de stabilisation, alors\u2026",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T14:30:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/maurice-vie-chere-apec-fonds-stabilisation-prix-decembre-2026-v2-wordpress.webp",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 26 December 2026 at 18:30 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/maurice-vie-chere-apec-fonds-stabilisation-prix-decembre-2026/",
-    "photoSourceUrl": "https://www.inside.news/maurice-vie-chere-apec-fonds-stabilisation-prix-decembre-2026/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
   },
   {
     "id": "source-b7e8cc81d0362a86",
@@ -581,28 +665,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tMWgwdGJPVE1PdHgzNkJWNkpDUFk0X242SXVwaF9JME1jblp4QUFldFA5YWNid2ZxM196czJhdGt0cG5IUWgwTDZIMVBLbnFQVHdHaHRXdjhwQ2lBaWdNSEx2VnFoVmxNWFZOSTN5dUxNaWNjV1VoNWN0SkctZw?oc=5"
   },
   {
-    "id": "source-37e16bb2d1cbbf86",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Hariharan retrouve Maurice apr\u00e8s dix ans : un rendez-vous musical ce dimanche \u00e0 Trianon",
-    "summary": "Short excerpt from Inside News RSS feed: Le chanteur indien revient dimanche au Trianon Convention Centre pour un concert annonc\u00e9 \u00e0 18 heures. Un rendez-vous qui r\u00e9unit plusieurs g\u00e9n\u00e9rations de m\u00e9lomanes\u2026",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T12:55:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/hariharan-concert-maurice-trianon-27-decembre-2026-wordpress.webp",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 26 December 2026 at 16:55 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/hariharan-concert-maurice-trianon-27-decembre-2026/",
-    "photoSourceUrl": "https://www.inside.news/hariharan-concert-maurice-trianon-27-decembre-2026/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
     "id": "source-44728651fc1c084d",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -773,50 +835,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoIllustrative": false
   },
   {
-    "id": "source-f903cb4b9ef950ad",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Constance : une motocycliste de 36 ans verbalis\u00e9e pour conduite sous l\u2019influence de l\u2019alcool",
-    "summary": "Short excerpt from ION News RSS feed: Une habitante de Belle Mare, \u00e2g\u00e9e de 36 ans, a \u00e9t\u00e9 contr\u00f4l\u00e9e positive \u00e0 l\u2019alcootest \u00e0 la suite d\u2019un accident de la route survenu\u2026",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T07:25:32+00:00",
-    "author": "ION News (external report)",
-    "image": "https://ionnews.mu/wp-content/uploads/2024/05/New-Flacq-Teaching-Hospital.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to ION News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to ION News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 26 December 2026 at 11:25 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "ION News",
-    "sourceUrl": "https://ionnews.mu/constance-une-motocycliste-de-36-ans-verbalisee-pour-conduite-sous-linfluence-de-lalcool/",
-    "photoSourceUrl": "https://ionnews.mu/constance-une-motocycliste-de-36-ans-verbalisee-pour-conduite-sous-linfluence-de-lalcool/",
-    "photoAuthor": "ION News",
-    "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
-    "id": "source-c371c800a1b3481c",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Croissance \u00e0 2,9 % au T3 2026 : Maurice tient le cap, mais la dynamique s\u2019essouffle",
-    "summary": "Short excerpt from ION News RSS feed: L\u2019\u00e9conomie mauricienne affiche un l\u00e9ger raffermissement en glissement annuel au troisi\u00e8me trimestre 2026, avec un produit int\u00e9rieur brut (PIB) aux prix du march\u00e9 en\u2026",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T07:21:41+00:00",
-    "author": "ION News (external report)",
-    "image": "https://ionnews.mu/wp-content/uploads/2025/06/Economie-du-Maurice.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to ION News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to ION News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 26 December 2026 at 11:21 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "ION News",
-    "sourceUrl": "https://ionnews.mu/croissance-a-29-au-t3-2026-maurice-tient-le-cap-mais-la-dynamique-sessouffle/",
-    "photoSourceUrl": "https://ionnews.mu/croissance-a-29-au-t3-2026-maurice-tient-le-cap-mais-la-dynamique-sessouffle/",
-    "photoAuthor": "ION News",
-    "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
     "id": "source-be88ea978e2a46c8",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -905,24 +923,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcmRVYVd2UUlwM2FHVUFjUEpEbmtfWjJQTEZRLWZQWWkyc1lBZFVYNWg0dXduUVhMN0NvS3ZCTjV3TExiUXBteHVqTUZNRWFEMngyRmMwajUwRndiWGlNSl9GanZDUHM3RzFkQl96bnp0emtTZzdGem0zS283bWhnajJFWkdha054U1JFVkNfX1A4empBSTJ1RUVPWjhJTmxLejdB?oc=5"
-  },
-  {
-    "id": "source-f987bfbb2cada2d3",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "M\u00e9t\u00e9o : la forte chaleur persiste, jusqu\u2019\u00e0 36 \u00b0C ce samedi",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
-    "date": "2026-12-26",
-    "publishedAt": "2026-12-26T02:17:50+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 26 December 2026 at 06:17 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMUFGWG5lcDVvV0lTMzJqVEM2TDBNcnc1amEycC1BSXlaUUpGLVQ4VlN3S3VoSnlKY09odUR2UjJDOWFfMzdkUGd3THpuWFJnQVJ5emNsY0NqLUpsSnFBUTdTbW9TM00tLUJabFpLZDd0YldONkREUUlJLU9DelVOWU82UVZPQQ?oc=5"
   },
   {
     "id": "source-6500fac637dc4ffc",
@@ -1033,6 +1033,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWnBKSU9aZEZrWFBmdm1LLXRQUXRlQWsxUUQ4OXNYNi0wemxTcF9DMjNBUlRjRmlvMkpVZEplTDhISnFLcy1INkl3alJnUl9hUUtIMHNhNVd1VFdyMWpWTjByY21xRGZMR0lrbU5lcjFGNTJ2eDl4aDdkVnEyX3hOZzktenItdGRHZkRsWWNlRXBrVHZsNWtvaTJYVm9fMU1RZzl4N1NCZWRZVkU1UFpQanBCZGg?oc=5"
   },
   {
+    "id": "source-2f91a2917293194c",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Nettoyage de fin d\u2019ann\u00e9e : Quand chaque goutte compte",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T12:35:23+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 25 December 2026 at 16:35 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvRTVaVXBkNlJzd3FDZTd3c1pfRUJicUl4ZFp3NHo0a09rR19vRnVucWJPdkN3Uzlqc1ItcGJqNlo5N2liNVpWd3VvSlZXZWpHY1pHTXpOc0NjcUhuYlJBd1hMM0ViUQ?oc=5"
+  },
+  {
     "id": "source-561f49f6872ca2b3",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -1067,6 +1085,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "L'Express (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03VlZMN2wxYVFOSU44cGt4NDBGSDNhbkQ0VWlfZEd6TTNMeEc3UVpud3pSd09SOXRRMjBMcGktcTBDeUtDbl9FZ0x3enN1UWdIWEt4SGo1aVlBMmpMWlZYbEV6SlNhWTFGR1hnU2lpVXNiN09JamZfSTRzcDc?oc=5"
+  },
+  {
+    "id": "source-5e6862692c95ae94",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "R\u00e9gionales 2027 \u00e0 Rodrigues : La R\u00e9gion 5 au c\u0153ur de toutes les batailles",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T11:55:46+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 25 December 2026 at 15:55 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VZ1pKZW83X21ZVUFuYndKWlI2cnhYdHl0QVNNTHNoVEhzZ1NPQkJfZlltV3kwckNITEVmWTNiN0tjem5qMEJXeC1yeHZDUHpnVVhRTmprcVZtZmtmYUJGaDYtcDRFOEtSUGphcXBCWEVPdHZ6OXVGWE5heFZWUQ?oc=5"
   },
   {
     "id": "source-87088e13b8a538e5",
@@ -1157,41 +1193,5 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "L'Express (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUUpzSmZjeVl6elczTXNhbTIzMmh3WnhLZ3p3NERYektVZkFlRjFwWWJqOHhxRVFsbFprbG0yWlRuX0dvMF95X05RNmVPZnZreUFYMlVaNmJYMHRDVlBzQnNKTHlPZkpKNTAxRzM3VzRBRDlkSWdyeFFQdVFxQkZUMW9n?oc=5"
-  },
-  {
-    "id": "source-8a281e19129efe2e",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Prison de GRNW : Un gardien arr\u00eat\u00e9 avec plusieurs stup\u00e9fiants",
-    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
-    "date": "2026-12-25",
-    "publishedAt": "2026-12-25T09:03:39+00:00",
-    "author": "L'Express (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 25 December 2026 at 13:03 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40OUlmNkU3NERBZ1djbjlhTER3bXRSMXhPdklPNFFxYnhtdndpRGhMX0NPSjY5YUh6c3Jtc1ZJbTZrZ0dnaHV2UzdkQVNVVXpYelJURVVsNnIyZ1hsYlkwU3ZfdUtRbUZ5LU55SnM3eVRoUkphenhYX3BpMWFuUQ?oc=5"
-  },
-  {
-    "id": "source-fa048e88a34c007f",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Apr\u00e8s plus de deux mois d\u2019hospitalisation, Kreshna Rammondhur succombe \u00e0 ses blessures",
-    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
-    "date": "2026-12-25",
-    "publishedAt": "2026-12-25T08:59:34+00:00",
-    "author": "L'Express (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 25 December 2026 at 12:59 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONU1jVFJxZWtqY3JqWEpZRmlGMk4tREFpN281VWtuaFFsazJjY0djLUVoeTZHaHpTTTJLSzZVZ0tWbUpnT1VxQkR1ZUZNMFNUTEMybVd4VU5Ib0ZEVTNIbHM3QmkyZHo2eGdBOXRYWHk4TTlicjJ1THM4a2VRVEt5ZS1hUnRfM2dhVmNIeXJpd0ZkM2QyWWxYcFhwZHBjcERTejFaYjZtOW1hTU9IZFZ1MnJaRQ?oc=5"
   }
 ];
