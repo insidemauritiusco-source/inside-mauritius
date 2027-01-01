@@ -1,48 +1,94 @@
 // Automated source-linked headlines and original YouTube videos. Not independently verified.
 window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
   {
-    "id": "source-fbace309cfe6b09d",
-    "category": "World",
-    "label": "SOURCE HEADLINE",
-    "title": "France : la TVA des entreprises change d\u00e8s le 1er janvier 2027",
-    "summary": "Short excerpt from Inside News RSS feed: Le r\u00e9gime simplifi\u00e9 de TVA dispara\u00eet en France le 1er janvier 2027. Les entreprises concern\u00e9es devront adapter leur calendrier d\u00e9claratif et leur comptabilit\u00e9. The\u2026",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-31T18:30:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/france-la-tva-des-entreprises-change-des-le-1er-janvier-2027-facebook.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 22:30 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/france-tva-entreprises-regime-simplifie-janvier-2027/",
-    "photoSourceUrl": "https://www.inside.news/france-tva-entreprises-regime-simplifie-janvier-2027/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
-    "id": "source-7e994311e33fbb15",
+    "id": "source-1bffc3d979101980",
     "category": "World",
     "label": "SOURCE HEADLINE",
     "title": "France : une vague de cyberattaques frappe les institutions publiques",
-    "summary": "Short excerpt from Inside News RSS feed: Apr\u00e8s des attaques visant notamment l\u2019Assembl\u00e9e nationale, le gouvernement fran\u00e7ais annonce une acc\u00e9l\u00e9ration de la s\u00e9curisation de ses syst\u00e8mes informatiques. The post France\u2026",
+    "summary": "Latest headline from Inside News. Read the publisher's original report for the full details.",
     "date": "2026-12-31",
-    "publishedAt": "2026-12-31T17:00:00+00:00",
+    "publishedAt": "2026-12-31T18:48:14+00:00",
     "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/france-une-vague-de-cyberattaques-frappe-les-institutions-publiques-facebook.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
       "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 21:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "Published by the source on 31 December 2026 at 22:48 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/france-cyberattaques-institutions-lecornu-decembre-2026/",
-    "photoSourceUrl": "https://www.inside.news/france-cyberattaques-institutions-lecornu-decembre-2026/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
+    "sourceName": "Inside News (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS0lndnJzT3liU0VBcWlzZ3JWOEdzZXY5LXAwX1pMYnBNeUM3cXM3OVpvTHlqUWZoY1V4TXU2WlM0NDI3SEc4bk55SGRsa01sN21QdlYwVFZkQlR2RV9VZnpOMTRQNGxFaHhFTFNYamQ5MHJHOVFHby1nMEtJT2JRYXRHN1otMXM?oc=5"
+  },
+  {
+    "id": "source-4e60e43c5e44d012",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Internet africain : AFRINIC attend son nouveau directeur g\u00e9n\u00e9ral malgr\u00e9 une proc\u00e9dure judiciaire",
+    "summary": "Latest headline from Inside News. Read the publisher's original report for the full details.",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T18:48:11+00:00",
+    "author": "Inside News (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 31 December 2026 at 22:48 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TWkE4WFZlR2xzMUVVMmREY1ZJd1RJUTJZVkZLNDVMa3dHQTVadjcxRTZlN2c2Y3ktdmwtU1JSRnJaMlFscm1HME1DNzJCekkzOUZiYjVFZkMweEtxeGZzd1RxanRraXAzNmRSUEp1cXdFWkN3b3BYY2twblc?oc=5"
+  },
+  {
+    "id": "source-cf6cce739f6d1d71",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Maurice\u2013Addis-Abeba : Ethiopian Airlines maintient ses vols jusqu\u2019en juin 2027",
+    "summary": "Latest headline from Inside News. Read the publisher's original report for the full details.",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T18:48:10+00:00",
+    "author": "Inside News (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 31 December 2026 at 22:48 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BQV9jZXNjRHlRNk8zR3lHd3JzSThfWktJQUswcV9fN3gtUnZjQS1zamJKNm9iRTJCNm9PR1lKb2xjNy13U25qb09fOGFRYlZIT3dkeU1fUng4TlFBQkdaSlk5VXN3SkRyalNyNExYcGJaODJMZ2c3SVRMb1BwQQ?oc=5"
+  },
+  {
+    "id": "source-390d6a3976b8b43a",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "S\u00e9cheresse: Mare aux Vacoas \u00e0 28,4 %, les inqui\u00e9tudes autour de l\u2019approvisionnement en eau grandissent",
+    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T18:28:00+00:00",
+    "author": "Top FM (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 31 December 2026 at 22:28 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Top FM (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTWNiU0g3REtZQkhpVFF1ZW5pcjgxQXU5d0JXa0hXSWRuYW9sNGp4WUE1R0lobGR3d3ZBTEY0eThET3BlVTlsaXNrYWZnSVZEMHN6WHR1bEtrWHAyUV9EbEJEN3pOUHVOdlU3Y05xekNCVnR4dmUxaHJHYmExdWFfZ1hHMEhxZlFkVnBWbEZfWllkU1pMVnI1UFZOaDd6b1pETy1qVmlsLUNGVXVacnlqQzdOQ05wLVotSlNIVGwzbw?oc=5"
+  },
+  {
+    "id": "source-25ae0c3b21fce924",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "[Info Soir\u00e9e] : \u00ab RODRIGUES SALUE LA M\u00c9MOIRE DE SERGE CLAIR \u00bb",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T17:11:03+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 31 December 2026 at 21:11 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQnhEOGhJRWRiUUlnM2pvUWpsRFhJLUZ6WWpTMU55VTNucXJpQ1d6WFVKNkYydkxZRUhzVHo3eXZYX3ZNdERqZy1kSFVBU0NoM3hXekJON0J5cFhpRXh2b3FxaDB5YlUzckhYYzdJa0paZmFIR0ltNVNrelFSakhqUzd3?oc=5"
   },
   {
     "id": "source-19585780ccbbdc30",
@@ -63,26 +109,22 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYUg0elREYzNpaWRCb0x4WnVkWVZLaTFrcVJYNmtmaXE2LVBiSFBBMDNSSURJQ3dmdXhZdnNfV3VDQy1jRnBnc2JKTG5rT0JyR09seTdJdHllUV9sQjVxV1dRUnM1YlRoY2E0VzY1LWY5QklCVkd3TTR2OFREOTdNLW5tNzZiWVV2ZkNoWQ?oc=5"
   },
   {
-    "id": "source-a8a4976cc499565f",
+    "id": "source-b4e028ed0900e48e",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
-    "title": "Maurice\u2013Addis-Abeba : Ethiopian Airlines maintient ses vols jusqu\u2019en juin 2027",
-    "summary": "Short excerpt from Inside News RSS feed: La liaison directe Maurice\u2013Addis-Abeba est prolong\u00e9e jusqu\u2019\u00e0 fin juin 2027, \u00e0 raison de trois vols par semaine. La desserte permanente reste \u00e0 confirmer. The\u2026",
+    "title": "Crise hydrique : la CWA passe \u00e0 une distribution d\u2019eau un jour sur deux dans l\u2019Ouest et le Sud d\u00e8s lundi",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
     "date": "2026-12-31",
-    "publishedAt": "2026-12-31T15:30:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/maurice-addis-abeba-ethiopian-airlines-maintient-ses-vols-jusquen-juin-2027-facebook.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "publishedAt": "2026-12-31T15:48:45+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 19:30 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 31 December 2026 at 19:48 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/ethiopian-airlines-maurice-addis-abeba-juin-2027/",
-    "photoSourceUrl": "https://www.inside.news/ethiopian-airlines-maurice-addis-abeba-juin-2027/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3NVYTZ6aFRaRmhlUEQ2REZDLUszN0d3TnNSTmJzcWoybmFpdXpKcUg4RXdhSDFnQUJfRHN3bTZ6Zmw4U2JEdWdFWGtfRlQ1ZXV1RFRNLTJYWEt0aU1CVkpnMDhhamJTUl9GcE9RN2hRTm9HV1NNMlpqRlBBeFg4MENYM3h4Rl9NZUF6RUdSU3hKVWZBR2VuaTlSeXlaVnhWTVJWbXlQV3BHVno4dXZCYUlMQTM?oc=5"
   },
   {
     "id": "source-ba7e2b36784e50a2",
@@ -223,26 +265,22 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoIllustrative": false
   },
   {
-    "id": "source-a9f4ea241d1e1bcf",
+    "id": "source-4a4bac0edbd8ac85",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
-    "title": "Le 31 d\u00e9cembre 1999, le Panama prend en main son canal",
-    "summary": "Short excerpt from Inside News RSS feed: \u00c0 midi, le Panama reprend la gestion de la voie maritime qui relie l\u2019Atlantique et le Pacifique, au terme de la transition pr\u00e9vue en\u2026",
+    "title": "R\u00e9veillon : \u00c0 Flic-en-Flac, on \u00abbar plas\u00bb pour 2027",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
     "date": "2026-12-31",
-    "publishedAt": "2026-12-31T14:00:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/le-31-decembre-1999-le-panama-prend-en-main-son-canal-facebook.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "publishedAt": "2026-12-31T13:17:57+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 18:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 31 December 2026 at 17:17 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/31-decembre-1999-transfert-canal-panama/",
-    "photoSourceUrl": "https://www.inside.news/31-decembre-1999-transfert-canal-panama/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03SUhGRXVla3VCcjBmUk5zN182ZjVtcDU0YnB5dGtyeTZQazRqcXpQX2F2REZVS3lsbGd5OGpBMXpMN0NWTkFza2t1ODZZX1UwNF9ySERBZGF5OUpkZlpCUG1vWUJRTWJaUHB1OEVZb0pkLWc?oc=5"
   },
   {
     "id": "source-ec1c985bbce952ca",
@@ -281,26 +319,22 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNay1rUmF4bzF0UTZvZXJnSmF5emg2Y1NEVVVjODNPd0k2TnpMQldKOEc0eWpTT3dQQUpPdTExUmk4ckFadXdqMzNCekJONWdQbDFYUkZCUzRibk5IbVFRSzNlenNGSDk0eERmVTdNVHBpM0MyTWNGMm5nQXNGUWE0ZE5ZMHpDTVNSekM4X0hEdDgwQ0tidDFpVHA3MlJjY1VOTDk0N2w1bTQ0ME5YNmJpa0dSNGNaWmUzWWRUb1hHb1dQSEpNTHc?oc=5"
   },
   {
-    "id": "source-26de1b7a5e371f1a",
+    "id": "source-276e58d78c71193d",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
-    "title": "Internet africain : AFRINIC attend son nouveau directeur g\u00e9n\u00e9ral malgr\u00e9 une proc\u00e9dure judiciaire",
-    "summary": "Short excerpt from Inside News RSS feed: AFRINIC annonce l\u2019arriv\u00e9e de Mike Silber le 1er janvier 2027. \u00c0 Maurice, une proc\u00e9dure d\u2019appel suspend toutefois l\u2019ex\u00e9cution du jugement sur sa gouvernance. The\u2026",
+    "title": "Coup de feu \u00e0 Camp-Levieux : les avocats d\u2019\u00c9lodie Thomas saluent le travail de l\u2019IPCC",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
     "date": "2026-12-31",
-    "publishedAt": "2026-12-31T12:30:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/internet-africain-afrinic-attend-son-nouveau-directeur-general-malgre-une-procedure-judiciaire-facebook.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "publishedAt": "2026-12-31T12:47:35+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 16:30 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 31 December 2026 at 16:47 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/afrinic-mike-silber-prise-fonction-janvier-2027/",
-    "photoSourceUrl": "https://www.inside.news/afrinic-mike-silber-prise-fonction-janvier-2027/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2N1cTJsdnVjczNwUURkZzRySUFtcXVZN21mdXNHblRzZmktUDRuQ29jTkN1enBPc0p2djNTUGhKYWllRWlES0VfMXRkVHExWm83TWtNY0oyTFBzNDF4S3NlM0swcHhBMnhCVk82WEdocU5IaDNDd1lwWWp4RXJpMVA4ODI5ZDcwc2xhNzZONHN1NVJSSEJJcFFIRmtrMW5sVWVLTA?oc=5"
   },
   {
     "id": "source-df48a74dfe8c9d9a",
@@ -357,24 +391,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR3l2NTFEMDN0QWJFUXo0X2g3Ykdkb1ZqTVpGb2NTZWJWRE94RUpDTHAzdWNaOXRNbjNDbnctbURqYUpPT3N6cF8wNURMYUx3NWQ0STJqNTNJSmRZQWNxUDAwRzQxRkkwZlVQVmpIa0NLQjkzRkNaTlB1T1h5T2Ftc3l1Y0dRN3FKQXpWRVRZTU9UWnpEM3FlcVI1RW5FS21WSmJhd1RQcjlpaE5ORnlvcDhZRkhKTWNsOUVudGJYY0Q2ZE5RdkRF?oc=5"
   },
   {
-    "id": "source-c3fa6ecdbd164af2",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Recherche",
-    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-31T11:35:09+00:00",
-    "author": "L'Express (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 15:35 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZjhTT1dIRG1pN0hLYWpOSnpqTlNHeDZZc2hiT1BYRjJ0c1dFeTNfUVBHMkVMbzRxUHJCX2kzRnY3WThnVzhBQXI4Z2h1elN6Wi16dW5uV2t5SmxoM0tUeEQ5bkw1QzBPT3E2WU9kYVl3cU9HZlItYWttNEItUEhCQTJxQUpUb250N2hSOXJrbzdYVlpScDJiMEl3TlcxYktQSElXWmFfaDljMEFsUW1xQ3VCY0RWRDFWMG1vZENuQ2lETFFPOEtNMg?oc=5"
-  },
-  {
     "id": "source-2f08b414f5b94cc7",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -411,26 +427,58 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbFlyMmlpMlhOT291dGQ0SjVfX3pMbm9iT2ZGMFBFUm50Rmd3Y25CcFJPQjY5YTVyUEF4TV92aVk4Z2NDRWFMNnJvZkVQNjVNUHJneVFjZm9wVERfbnVGNW5SMVRQbmNoTmVDSU5mZ0NEaTUtUUV0UURTdTBtZDZvcFFXZTlKUQ?oc=5"
   },
   {
-    "id": "source-702a5b682b6699c7",
+    "id": "source-82d2f3f3dad5ccfa",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
-    "title": "Crise de l\u2019eau : les r\u00e9serves mauriciennes reculent encore avant le Nouvel An",
-    "summary": "Short excerpt from Inside News RSS feed: Les sept principaux r\u00e9servoirs de Maurice ne sont remplis qu\u2019\u00e0 39,2 % au 28 d\u00e9cembre. En quatre jours, les r\u00e9serves ont diminu\u00e9 de 1,15\u2026",
+    "title": "Titres d\u2019\u00c9tat : la Banque de Maurice d\u00e9voile son calendrier de financement pour 2027",
+    "summary": "Latest headline from Inside News. Read the publisher's original report for the full details.",
     "date": "2026-12-31",
-    "publishedAt": "2026-12-31T11:00:00+00:00",
+    "publishedAt": "2026-12-31T10:48:56+00:00",
     "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/crise-de-leau-les-reserves-mauriciennes-reculent-encore-avant-le-nouvel-an-facebook.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
       "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 15:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "Published by the source on 31 December 2026 at 14:48 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/crise-eau-maurice-reservoirs-39-2-pourcent-decembre-2026/",
-    "photoSourceUrl": "https://www.inside.news/crise-eau-maurice-reservoirs-39-2-pourcent-decembre-2026/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
+    "sourceName": "Inside News (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55TFBOMmpRV2RjQTUyLU5qR2xfZFFIZnJ1VGFrck1Iank0cm5kb2NjUXBfVGxpZW5CbkpYTGd5SFpXUjRVQUZwdlJkc3RUWmgydWh3ZGNKbFhNV2lKMlB6Y2lWTC1ianZKMmFfRmt3SXhkLWllQ25sLWY5aTZQUQ?oc=5"
+  },
+  {
+    "id": "source-e8c65e84106c6434",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Boni de fin d\u2019ann\u00e9e : pourquoi le Conseil priv\u00e9 a rejet\u00e9 l\u2019appel de Luc Guilliey",
+    "summary": "Latest headline from Inside News. Read the publisher's original report for the full details.",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T10:48:52+00:00",
+    "author": "Inside News (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 31 December 2026 at 14:48 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnd3QxdlhqMlZyY0lMUmR6ckh0a3ZSbm1jNGF4ZkNZNkRYVlEyQkxZa0hyVmZ6cnYzTXVsWFlxbVRLUi1XdjhaeTVTRl9GZ3BxSGdYMkdacWhCVFdxb2ZraGxkNjdtQlJ6dnl2NllOWnZmU0NZa1Q4WA?oc=5"
+  },
+  {
+    "id": "source-e6d638c4c5fa892c",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "R\u00e9veillon du Nouvel An : pr\u00e9voir son retour avant de prendre la route",
+    "summary": "Latest headline from Inside News. Read the publisher's original report for the full details.",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T10:48:43+00:00",
+    "author": "Inside News (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 31 December 2026 at 14:48 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mcXdqVnU2WG1wSDRBTi1DcWcwYmdIRHVXWXRYQjdkTzBRRWFaakFKYUYzOUduQUlXSnZBbXNNU3pacVBaamRXc3N5ZkFtaVZLams3SmlGcngzOUxUSXdKX3RHQ1E2MTRja2hTc2JMVVFCUQ?oc=5"
   },
   {
     "id": "source-932f040298d0ec5c",
@@ -559,28 +607,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoIllustrative": false
   },
   {
-    "id": "source-bdb06706c13625c4",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Indemnisation apr\u00e8s un accident \u00e0 Maurice : pourquoi les int\u00e9r\u00eats peuvent courir \u00e0 des dates diff\u00e9rentes",
-    "summary": "Short excerpt from Inside News RSS feed: Dans l\u2019arr\u00eat Patel de 2012, le Conseil priv\u00e9 a distingu\u00e9 les d\u00e9penses d\u00e9j\u00e0 engag\u00e9es des pertes futures pour fixer le point de d\u00e9part des\u2026",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-31T09:15:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/indemnisation-apres-un-accident-a-maurice-pourquoi-les-interets-peuvent-courir-a-des-dates-differentes-facebook.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 13:15 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/accident-maurice-interets-indemnisation-arret-patel/",
-    "photoSourceUrl": "https://www.inside.news/accident-maurice-interets-indemnisation-arret-patel/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
     "id": "source-fb38864e9be0056b",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -644,28 +670,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoSourceUrl": "https://ionnews.mu/pouvoir-dachat-ganessen-chinnapen-en-2026-les-mauriciens-ont-depense-plus-pour-vivre-moins-bien/",
     "photoAuthor": "ION News",
     "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
-    "id": "source-85d133e809cb5213",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Titres d\u2019\u00c9tat : la Banque de Maurice d\u00e9voile son calendrier de financement pour 2027",
-    "summary": "Short excerpt from Inside News RSS feed: La Banque de Maurice annonce son plan d\u2019\u00e9mission de titres d\u2019\u00c9tat de janvier \u00e0 juin 2027 et publie un prospectus concernant des titres \u00e0\u2026",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-31T08:25:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/titres-detat-la-banque-de-maurice-devoile-son-calendrier-de-financement-pour-2027-facebook.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 12:25 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/titres-etat-maurice-calendrier-janvier-juin-2027/",
-    "photoSourceUrl": "https://www.inside.news/titres-etat-maurice-calendrier-janvier-juin-2027/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
     "photoIllustrative": false
   },
   {
@@ -747,28 +751,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "L'Express (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDRfMTd4SjhIZWxGbzZ5d0hyT0cxZDBSRTEtWS15M1NsMUNiSTltN2VaMkZzMDcweFk5ZXpYU2FFaldIeTM5R1g3bjh1emIydUJsY0VXcHRxZlFyR3dsbFVzOTh6dXlTV1lrSkM5SlZoTzBpMjRVN1BnY2UzQ1RXY3RKZ3c3WV9zSXAybUR3a1F6UQ?oc=5"
-  },
-  {
-    "id": "source-6db5cccd7d0c49ca",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "R\u00e9veillon du Nouvel An : pr\u00e9voir son retour avant de prendre la route",
-    "summary": "Short excerpt from Inside News RSS feed: Pour le r\u00e9veillon \u00e0 Maurice, organiser son retour, choisir un conducteur sobre et conna\u00eetre les num\u00e9ros d\u2019urgence permet de mieux pr\u00e9venir les accidents. The\u2026",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-31T08:00:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/reveillon-du-nouvel-an-prevoir-son-retour-avant-de-prendre-la-route-facebook.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 12:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/nouvel-an-retour-route-securite-maurice/",
-    "photoSourceUrl": "https://www.inside.news/nouvel-an-retour-route-securite-maurice/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
   },
   {
     "id": "source-4772f599bfc8010d",
@@ -861,28 +843,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd1B4WmlEdDgwb3ZtcmNBWWxUTmV2VmN2cUEzYUdZT29kRXpxTGhkNFBlalVCMTM3R3NGRWdnbXhpaEpvX2YyUkpjRGl3Qy14Z3IxR3RJWngxMXE5b2hNN2FoQnBCcUVzVDZTMXAxT3lCRWpoZVV5R1A1RzVuZ0lZSWhWeldiQQ?oc=5"
   },
   {
-    "id": "source-e56baafa935d6326",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Boni de fin d\u2019ann\u00e9e : pourquoi le Conseil priv\u00e9 a rejet\u00e9 l\u2019appel de Luc Guilliey",
-    "summary": "Short excerpt from Inside News RSS feed: L\u2019arr\u00eat du 11 juin 2026 examine la distinction entre salaire de base et gratification dans un contrat soumis \u00e0 la loi de 2001. The\u2026",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-31T07:00:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2026/12/boni-de-fin-dannee-pourquoi-le-conseil-prive-a-rejete-lappel-de-luc-guilliey-facebook.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 11:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/guilliey-ocapac-boni-fin-annee-conseil-prive/",
-    "photoSourceUrl": "https://www.inside.news/guilliey-ocapac-boni-fin-annee-conseil-prive/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
     "id": "source-3a182b9eca0dc217",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -973,22 +933,40 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOG1tV01mZEFLc2o2ZmlwSEY5bFNBa1A0S3ZLLXZMMkgydkhNaDctYkFya3lhLWhidWNwQTAzb3JLN1JrQnBDcG1XcGJvSDE5empPcUgzdmF1cVFuQ1JxbVJMZEdaQUs3bzM2OXE0WmptYnh5Mmo5RUdPM2tVdEJuTEZnMEcxcFFMQ1NNdWcwVGQ3aHlUVVF0SVZENzhIT3VqSFRPaFdydXFvRlI4dE9KeWE2WmFFZw?oc=5"
   },
   {
-    "id": "source-e65331159f0ce733",
+    "id": "source-49e82beb6dcd17d0",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
-    "title": "M\u00e9t\u00e9o : jusqu\u2019\u00e0 36 \u00b0C attendus sur les r\u00e9gions c\u00f4ti\u00e8res",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "title": "Caf\u00e9, cacao, bois : l\u2019Europe impose de nouvelles preuves contre la d\u00e9forestation",
+    "summary": "Latest headline from Inside News. Read the publisher's original report for the full details.",
     "date": "2026-12-31",
-    "publishedAt": "2026-12-31T02:30:11+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "publishedAt": "2026-12-31T02:48:17+00:00",
+    "author": "Inside News (external report)",
     "image": "cover-mauritius.svg",
     "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 06:30 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 31 December 2026 at 06:48 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWl9PRWVHdzl6Ny1IbkxIUFkzQzhpT09mbTVDVmNzeUJ1bVBoLU5XdFpWSDJEY2t5Q3VocmFISG1Uc0JVTUpXdFl5aHZRU0Zybml2OC0yMFdjWmhtRXdPaGxGNHdneDI3ekxLWWozNHVVWTZ1VW1kc1NlSnB6dWNKMEdCbw?oc=5"
+    "sourceName": "Inside News (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOejF4U24xODFjMGNTcWQwdU9HMDdBX1hkcWxzMWpUTzNLUEMxdmdhS25uSmk5UmRySjZMbVVUOHlOVVBKdFFlRE5BbktVOGJfRmZYT1lDUlFKaFkyX2tHRC1UOXExSTJyZUtNd1hNbUE0U0c0amNJdjBqMUtjWmRsVDZ5MFFoSW9MUWE5ZExVeERqc1E?oc=5"
+  },
+  {
+    "id": "source-2e22372f9c5a184d",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Musk, Zuckerberg, Altman : les g\u00e9ants de l\u2019intelligence artificielle attendus devant le Congr\u00e8s am\u00e9ricain",
+    "summary": "Latest headline from Inside News. Read the publisher's original report for the full details.",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T02:48:16+00:00",
+    "author": "Inside News (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 31 December 2026 at 06:48 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXpGam1zaDB1clhjbTZ6WXBIUzNBaEQ4U0R5UTRFTnlwUF9ITlQ0WlZ6bDMzcTc4c2d1SzVkdjBSdkdvQjUycUcxRFJVdGpQRF90TV8ta0R4NzFucmdWTGtCcS0tcFdaaDZxeGVZczdBdmpSQmkzNGR5SUgyR3JkcWlmbXBTVS12VWpWdkNJNzlZc2FfbTBQVjNB?oc=5"
   },
   {
     "id": "source-03d3b5bfc81019d9",
@@ -1009,22 +987,22 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYXRGWUFaNlE3amUwbjdjRzBVd2t5enJfMzA0d2c5R1hmWFZmaEt3TlBoZEJYd0JyazczQThMTzdlNUtzTnlBSlE4emd5SFY5RjZYS1dGMk4zYnB1VVhtQVd6ZmVwT1I0Vkd6d1NqbUhMRmJid0FMcXhWbTQyWTVUWA?oc=5"
   },
   {
-    "id": "source-2f224fc2d3ba1a42",
+    "id": "source-da81b3f7a82a6be1",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
     "title": "Recherche",
     "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
     "date": "2026-12-31",
-    "publishedAt": "2026-12-31T01:05:00+00:00",
+    "publishedAt": "2026-12-30T23:55:59+00:00",
     "author": "L'Express (external report)",
     "image": "cover-mauritius.svg",
     "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
       "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 05:05 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "Published by the source on 31 December 2026 at 03:55 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
     "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVnozeFJaWTlIWm0xa1RBYnpXd3hvLUZNVUJzdUp5MWJBM01mNWpFMmx3QmxvbTl0TGItT3ZfUmpFSmNwdWhDMEJUMHBjaURQMmtWeE8yTkJMdUhYNWZMZk8xcHFJQXpFZ0lncVlHdDFoQ3ljNnY4eWxKR0F4TVVzTVhRT0N3UQ?oc=5"
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBua0xrUjItbk5lUTNWNGFadm5tbFpWX3lxb20wRk0wZ0ZIdk9vclE0d2tDdkhpa3J3MHhJaWtDMjRpa2lGLWFiR1R1VFd5NHVFNFJ5Y0hZcm1QcUNTa1NkREZaRFB3Y1kzeUlReWJn?oc=5"
   },
   {
     "id": "source-d2261ccb73bf454c",
@@ -1045,22 +1023,22 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZDI0bHFQYjBzaENxNjJkNFdVQkNmLS1zWFo0SzFsRUt6Szk0bUJVeDhwRkx1SUFoc1ZtWFlJeGIzb0V6a3lFZlN3NTFHR084OXowSXBBcHFvSTQtSm5wUHd5NlJ6UmxtVjBoODdCSkE1X3BrblQ1UlR5VXR2S1ZfcVduWTVKcXJFRVp0Uk56clJZZw?oc=5"
   },
   {
-    "id": "source-4fc6ff8fd7e1aed8",
+    "id": "source-671499060633aa5e",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
-    "title": "[Info Soir\u00e9e] : \u00ab NOU FINN FER LATET LIPIE POU ARIVE \u00bb",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "title": "Nouvel An \u00e0 Paris : m\u00e9tros et trains gratuits pendant le r\u00e9veillon",
+    "summary": "Latest headline from Inside News. Read the publisher's original report for the full details.",
     "date": "2026-12-30",
-    "publishedAt": "2026-12-30T17:03:34+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "publishedAt": "2026-12-30T18:50:07+00:00",
+    "author": "Inside News (external report)",
     "image": "cover-mauritius.svg",
     "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 30 December 2026 at 21:03 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 30 December 2026 at 22:50 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DMURjSHNkOTZlRjlBSXZ5Z0NVRmQ5SDdudDM3a0xodUxvVEZqSktKTnh4QzgycU0zUlo3bzZaUTQ3bXJsX2czUFlYdkhFZFl5TXJRblFieXc5aE1ra3ZNU3dfdTMwNEFMTFdnaDFjbHhQOEpRb0UyOQ?oc=5"
+    "sourceName": "Inside News (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmJEODQtUWZfRVF2UFZ0MFZfRHRfTHFtZGM0d2NzcjZkaGFMM2RvUXNkZS1pUV83NDRJd3BadVpSY2R3dTdzT0JRY0V6MDlRaURyMjlMb1Y2c2JUSjhxT0pVdk9tdFUtSWdJRzVpNkl3OU5US3ViYTJWV0NGSUhJY0s3aw?oc=5"
   },
   {
     "id": "source-2dc1531a38e8cff6",
@@ -1081,6 +1059,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0VLVzMtVUhQV2pINHR5NVg2NzhTZFFVRk0xQ0I3MWo5Z24yR2Y1T2x3eFRJRVFDRVhOZjU0Zm5MUkJSSFV3bFBwZkZTYndvc3QwYTdwZ2ZiNWVYdUFqX1lqcHptSlc1UXVKM3VoYlR4TDZiZ0ZmRG9keFlqd2o3N2w5RTlWQWxNU29nMlBmZm9qLWNDZTNOYk1WVUw5dGh6MjU3VDhQMkg?oc=5"
   },
   {
+    "id": "source-32fe48fbf41b6b88",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Personnalit\u00e9s 2026 : Sports : Le podium de l\u2019ann\u00e9e",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T14:29:04+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 30 December 2026 at 18:29 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56cG9IY1Q4LWJCdUc4Z3ZZVGFGRlpKV1FBWnI2ZnhsWHNrTngyTGVlYjh6TXdmN04wVU9BLW8tWW43a2F5T1ZwQW9zMHppZHhtYldocGZiQmVDTEtFWmloX3ZUYjI0QQ?oc=5"
+  },
+  {
     "id": "source-525095d422af0749",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -1099,24 +1095,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQW0yZjJOSjFlTllBcDNCM2FxRHBDekFObm5vcnpELTdKVGFiTnV6VWw5em9yVVNSNlhZOGVNRzR3NnVaOE1kcEVVWnBmSzlXQmU2eXllNmZKczY5RHZDdXo2STBaV2Q1V1VZeG1nc3RsWnVHdGJZQzd5VzN4MzE1OEVxcw?oc=5"
   },
   {
-    "id": "source-3fe532d005bf16fe",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Commonwealth 2028 : Maurice fait barrage aux Maldives, le Kenya retenu",
-    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
-    "date": "2026-12-30",
-    "publishedAt": "2026-12-30T12:03:07+00:00",
-    "author": "L'Express (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 30 December 2026 at 16:03 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZnM1R3pEWTRNdzlvczRDWU9LT2RaZjJxTGtNZ1lRQ3FiTkdxRnZMMmtselIzemdpLVNmYldoalZic3FpdDR1NHlLdjc0ZVVqSzJEbzNkbHFyRjVhVlVocVJhSnZCdloxeGFZOHc4dXZ0WGFPVE9mSFZnZEJ6eTRpUWNIeWU?oc=5"
-  },
-  {
     "id": "source-358f922f9758737f",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -1133,24 +1111,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "L'Express (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbzYxR04zdUtSVTNKeEF0SkpuWmpzRHBGNll0RVBLM0hYWnR5MEpVemI2TlgwbHoyYm1zbFFMVnFvS3UwTW12cDF1SkE5dUhiLUVVdnBnbWVDT1ZMTDY4dEJNRzEzSndPUGdfSEN3b2lPeGtDN0E?oc=5"
-  },
-  {
-    "id": "source-06fdfaf77e9224fa",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Fun\u00e9railles aujourd\u2019hui \u00e0 Rodrigues : Hommage de toute la R\u00e9publique \u00e0 Serge Clair",
-    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
-    "date": "2026-12-30",
-    "publishedAt": "2026-12-30T05:01:35+00:00",
-    "author": "L'Express (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 30 December 2026 at 09:01 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84S2lTdzU1SFJhZGZXSWRNWFdiVWg4QjMyc1RCNlNQVlJrbzYxYjVTNnlfTHkteHBoMnZ0aGtyTDhWdE92bWhLdG1UT2paNTM3UnVEM3pjX09jZEwwaHZUR3E5QndxWmlpXzZfNVV6QVVfaHJtS0NZODRQREZSZw?oc=5"
   },
   {
     "id": "source-24f3d57b58545fc0",
