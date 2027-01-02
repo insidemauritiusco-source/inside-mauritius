@@ -1,6 +1,112 @@
 // Automated source-linked headlines and original YouTube videos. Not independently verified.
 window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
   {
+    "id": "source-608684d67c7cfab2",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "37 \u00b0C \u00e0 Maurice : comment garder votre maison plus fra\u00eeche sans laisser la climatisation tourner toute la journ\u00e9e",
+    "summary": "Short excerpt from Inside News RSS feed: Lorsque la temp\u00e9rature ext\u00e9rieure grimpe, les gestes adopt\u00e9s avant les heures les plus chaudes peuvent faire une diff\u00e9rence dans le confort du logement. Le\u2026",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T02:15:00+00:00",
+    "author": "Inside News (external report)",
+    "image": "https://www.inside.news/wp-content/uploads/2027/01/forte-chaleur-maurice-rafraichir-maison-wordpress.webp",
+    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 02 January 2027 at 06:15 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News",
+    "sourceUrl": "https://www.inside.news/forte-chaleur-maurice-rafraichir-maison/",
+    "photoSourceUrl": "https://www.inside.news/forte-chaleur-maurice-rafraichir-maison/",
+    "photoAuthor": "Inside News",
+    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-a00f294100ac469b",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "M\u00e9t\u00e9o \u00e0 Maurice : jusqu\u2019\u00e0 37 \u00b0C ce samedi, des nuits \u00e0 29 \u00b0C \u00e0 Port-Louis",
+    "summary": "Short excerpt from Inside News RSS feed: Maurice pourrait enregistrer jusqu\u2019\u00e0 37 \u00b0C ce samedi 2 janvier, avec une minimale pr\u00e9vue de 29 \u00b0C \u00e0 Port-Louis. Des averses sont attendues dans\u2026",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T01:30:00+00:00",
+    "author": "Inside News (external report)",
+    "image": "https://www.inside.news/wp-content/uploads/2027/01/meteo-maurice-2-janvier-2027-wordpress.webp",
+    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 02 January 2027 at 05:30 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News",
+    "sourceUrl": "https://www.inside.news/meteo-maurice-2-janvier-2027/",
+    "photoSourceUrl": "https://www.inside.news/meteo-maurice-2-janvier-2027/",
+    "photoAuthor": "Inside News",
+    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-d0af9133bc674ae7",
+    "category": "World",
+    "label": "SOURCE HEADLINE",
+    "title": "France : condamn\u00e9 \u00e0 12 ans de prison, lib\u00e9r\u00e9 pour deux jours de retard, il est recherch\u00e9",
+    "summary": "Short excerpt from Inside News RSS feed: Condamn\u00e9 en premi\u00e8re instance \u00e0 douze ans d'emprisonnement, Mouez Kattoursi a \u00e9t\u00e9 remis en libert\u00e9 apr\u00e8s le d\u00e9passement d\u2019un d\u00e9lai l\u00e9gal. Sa disparition depuis\u2026",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T00:00:00+00:00",
+    "author": "Inside News (external report)",
+    "image": "https://www.inside.news/wp-content/uploads/2027/01/mouez-kattoursi-erreur-judiciaire-france-facebook.jpg",
+    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 02 January 2027 at 04:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News",
+    "sourceUrl": "https://www.inside.news/france-narcotrafiquant-libere-erreur-judiciaire-en-fuite-mouez-kattoursi/",
+    "photoSourceUrl": "https://www.inside.news/france-narcotrafiquant-libere-erreur-judiciaire-en-fuite-mouez-kattoursi/",
+    "photoAuthor": "Inside News",
+    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
+    "id": "source-0c08201da1012d30",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Recherche",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-01T23:57:11+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 02 January 2027 at 03:57 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMzZnVGRJVnl1R2tFLUE1eWQ5MDNhbGpOQndmSGUweGpIYXVSbjNaX28zbTJYc1JwcWZiR3ctcU5MS21qVm9BUlVZdVpKMUJqX3FETXJFZ29VSVowSFM1cXlEd0U1eExEQWRtSnd1Y0QyTVc5Yk1Id3pmR29zN0RSQ1JQZXQ5N1JudTRzTE1XRW4yMTVpR1NmMg?oc=5"
+  },
+  {
+    "id": "source-b307244816da036d",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Police \u00e0 Maurice : un cong\u00e9 vire au conflit, un surintendant met sa hi\u00e9rarchie en cause",
+    "summary": "Short excerpt from Inside News RSS feed: Un diff\u00e9rend au sujet d\u2019un cong\u00e9 compensatoire oppose deux officiers de la Central Division. Un surintendant affirme avoir \u00e9t\u00e9 humili\u00e9 par son sup\u00e9rieur lors\u2026",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-01T22:45:00+00:00",
+    "author": "Inside News (external report)",
+    "image": "https://www.inside.news/wp-content/uploads/2027/01/police-maurice-surintendant-hierarchie-facebook.jpg",
+    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 02 January 2027 at 02:45 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Inside News",
+    "sourceUrl": "https://www.inside.news/police-maurice-surintendant-plainte-superieur-propos-humiliants/",
+    "photoSourceUrl": "https://www.inside.news/police-maurice-surintendant-plainte-superieur-propos-humiliants/",
+    "photoAuthor": "Inside News",
+    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
+    "photoIllustrative": false
+  },
+  {
     "id": "source-9e7d1057349b2b92",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -51,13 +157,13 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "title": "[Info Soir\u00e9e] : \u00ab UN D\u00c9PART SUR LES CHAPEAUX DE\u2026 BERCEAUX \u00bb",
     "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
     "date": "2027-01-01",
-    "publishedAt": "2027-01-01T17:58:19+00:00",
+    "publishedAt": "2027-01-01T17:34:52+00:00",
     "author": "Le D\u00e9fi Media / Radio Plus (external report)",
     "image": "cover-mauritius.svg",
     "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
       "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 01 January 2027 at 21:58 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "Published by the source on 01 January 2027 at 21:34 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
     "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoaXJWdmZJRnlCM0c5MnU3NWtJUTNiamxyd0RPSFItc3lOYWFUSWlIZWpaRjhwaWt6VUpGdEFJMmF3RW5DanRlSDNDbm5UNDNQMkhVRm9FNFhsYlFpZmh4Wm5LT0Yxc2lmcmI0d3p2emtQa3gtc1Z4ZTlWVmJwUQ?oc=5"
@@ -85,22 +191,22 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoIllustrative": false
   },
   {
-    "id": "source-67830a74463b2927",
+    "id": "source-0f6494c57457a2e6",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
-    "title": "Message du Nouvel An : Suivez le discours du Premier ministre",
+    "title": "Noyade pr\u00e9sum\u00e9e dans une piscine : d\u00e9c\u00e8s tragique d\u2019un troisi\u00e8me enfant en ce jour de l\u2019An",
     "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
     "date": "2027-01-01",
-    "publishedAt": "2027-01-01T16:58:19+00:00",
+    "publishedAt": "2027-01-01T16:50:47+00:00",
     "author": "Le D\u00e9fi Media / Radio Plus (external report)",
     "image": "cover-mauritius.svg",
     "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
       "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 01 January 2027 at 20:58 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "Published by the source on 01 January 2027 at 20:50 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
     "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRU9vb1p5TFI0cm5QYTZ1Wk54YWFkV0xCZGpsdlRiQk9aY0hEaVRhbWlGd1cyTWlFY2VFWDJkR1hCQ3l0ZFN1UTROOGNUM2lBajU2Y1N6RkZ1SUQxYUNrR3c0T09LYmNRWWZvRy16M0JaenRSSFJ0V0xsaFEtQlhfTWh6U3BiNHND?oc=5"
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdGg2bk1lT1NWMzVvNkR0V2MwdVpSNFFsRUQwend1d0VwZWRpVkNMMmpvM2U5LXh2X1pBbXBRUTRCcEIwREl0dWpJY3NHZHNDa2VKT0wzLWFiRllkSkxIVzJVbHp1azdoajV2VkJpajlUaUJ1NHhJZWVXNkYxTGRETHZhdXQ2UVdEVWN3UThMR2JpMFpNLURDT25CM2hxWjNGbVN5WnFfOHZzN3FMSEE?oc=5"
   },
   {
     "id": "source-25ae0c3b21fce924",
@@ -119,6 +225,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQnhEOGhJRWRiUUlnM2pvUWpsRFhJLUZ6WWpTMU55VTNucXJpQ1d6WFVKNkYydkxZRUhzVHo3eXZYX3ZNdERqZy1kSFVBU0NoM3hXekJON0J5cFhpRXh2b3FxaDB5YlUzckhYYzdJa0paZmFIR0ltNVNrelFSakhqUzd3?oc=5"
+  },
+  {
+    "id": "source-67830a74463b2927",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Message du Nouvel An : Suivez le discours du Premier ministre",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T16:34:43+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 01 January 2027 at 20:34 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRU9vb1p5TFI0cm5QYTZ1Wk54YWFkV0xCZGpsdlRiQk9aY0hEaVRhbWlGd1cyTWlFY2VFWDJkR1hCQ3l0ZFN1UTROOGNUM2lBajU2Y1N6RkZ1SUQxYUNrR3c0T09LYmNRWWZvRy16M0JaenRSSFJ0V0xsaFEtQlhfTWh6U3BiNHND?oc=5"
   },
   {
     "id": "source-244fbc473aebbd27",
@@ -245,22 +369,22 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoIllustrative": false
   },
   {
-    "id": "source-f5c3b0a6bcd17aef",
+    "id": "source-be39d59d7cb875c1",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
-    "title": "Recherche",
-    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "title": "Albion : un homme de 41 ans meurt apr\u00e8s avoir bris\u00e9 des vitres \u00e0 la suite d\u2019une dispute",
+    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
     "date": "2027-01-01",
-    "publishedAt": "2027-01-01T13:40:51+00:00",
-    "author": "L'Express (external report)",
+    "publishedAt": "2027-01-01T13:43:28+00:00",
+    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
     "image": "cover-mauritius.svg",
     "imageAlt": "Inside Mauritius generic illustration, not event footage",
     "content": [
-      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 01 January 2027 at 17:40 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 01 January 2027 at 17:43 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
     ],
-    "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80cW1sOThYdTFTWUp0SmdJclJTUmN2Q1N0bUxSYXZiNUxXYnJvZ1U1aEV0dk5RV3lMbXdlV2xNX25fZ3NLbFNpeFE0N1ZWOG1yQTB6TE5mQUhRMXoxaWVlWll2NnZBelRGM0tId21NdU5HaS1TajdCaGo2UDc?oc=5"
+    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRW4wNkRPY2JKQ1pwcEIwZW9fRlIzVGFVUEx5NFU1Wk5kQ1owa1JHaFd4ZFczaUp4QlZTTHA4Q09vTGxFQXFybm1SZ2dZNWh1dHlXV1VCWlFsdEhEV1B6T1V3NDBFVGJYZ3BfWU81ZEtCbnJ2M3VPY1JxR2R2Q0VBc0x6ZkhBa1I4cWw4aU42RkF6RTBpSHd4Z3hCVkhFR0F4Tms2clVTU2k?oc=5"
   },
   {
     "id": "source-3fa6a9ae126faae7",
@@ -355,6 +479,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "photoAuthor": "ION News",
     "photoCaption": "Photo preview linked from ION News. Copyright remains with the original publisher.",
     "photoIllustrative": false
+  },
+  {
+    "id": "source-a28e14cef5394f63",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Un surintendant de police porte plainte contre son sup\u00e9rieur pour des propos jug\u00e9s humiliants",
+    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T11:59:59+00:00",
+    "author": "L'Express (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 01 January 2027 at 15:59 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "L'Express (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUmdGZFNGWTVuME5IRXp3S1pnLWFVMjAzUGE3SjNVRDBmb0dxN1BmaE15aEpGaWZwbi0xaHhPUVNKZ3BfaURzUTVOZ2dQLXZURDNJVXhDVWxJNnlIcUdyTU5lTDlZZm1iOWp5bE9Dbm5wbFRGZHIxVlpkSzZxSmxXcTA2bWF6UUZzd3BDTk9BVDZ6ckZ5VktLQklSMEJGVWtBOGVDNGhUUzl0T3RpNzFGSEFuR2JYdkREclRlRGtfcw?oc=5"
   },
   {
     "id": "source-8ecdb83c90c3db0e",
@@ -681,6 +823,24 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDkxeE5BMjJuWU1YSTFlM045UkxhaWZ2WlFSREtLV2hILUJESmxDdF94aVNVUzg2S0Q2MEh5elgwTGNnWmNINmNZNVRWZUMtTVRaaDh4TlpfdmkxYWk1SWgxcmtfVFJpWm4tbkpwYTg3cHlmSjU1ZHlRLUhyOTNaSUJrdHNDMUFZcEZBTk9PMm9faXpKU2MxYW42a2RpQjZYN3ZZaGtqaGFfSVB1N21UNw?oc=5"
   },
   {
+    "id": "source-e5be6855fadb77fa",
+    "category": "Mauritius",
+    "label": "SOURCE HEADLINE",
+    "title": "Nouvel An 2027 : les Mauriciens placent les retrouvailles familiales au c\u0153ur des c\u00e9l\u00e9brations",
+    "summary": "Latest headline from Top FM. Read the publisher's original report for the full details.",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T05:53:19+00:00",
+    "author": "Top FM (external report)",
+    "image": "cover-mauritius.svg",
+    "imageAlt": "Inside Mauritius generic illustration, not event footage",
+    "content": [
+      "This headline was automatically collected from a news feed attributed to Top FM. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
+      "Published by the source on 01 January 2027 at 09:53 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
+    ],
+    "sourceName": "Top FM (via Google News)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOenF1MTlWX0hjNjhjMG1lenhVcnNLQnBPSmJkRC02ZFRaTjd5UGNjR2l0cnpWcDFIMmx1WlZJbHhTWnRnZkdlTHdRaDdxSFNQWXBCN1hEc01iem0xU0VfNXhYMURJOGZ3NmJ6eDFrY05ITWE0M0JNS1ZxRXAzZ0xxX01yUlZnbVRCeE90UldrcGNRSEFqN1ZEUm9SVnlBMHNnREFMOW12ZGxCY2tzWG9NSDVOQnp3eHV3aF9oN1pn?oc=5"
+  },
+  {
     "id": "source-732ce717e64d1c0e",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -737,94 +897,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNld5a21yRlNBVjIyQnpTSjBWRWtUOXFPRHdZV201ekk0WDAyaXZOcm14dUstRWFhX0FCNmRYOFZDS2xFMXlnX1I0b3hFelFpbk5QbTZnN3ZlLUo5b3V1YV9EQU5pTGRDa196ZWpuUWxfRGQzdlJaTlFhd3hCTGpiX1ZZbW8?oc=5"
-  },
-  {
-    "id": "source-6f0dfeca37f752e3",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "1er janvier \u00e0 Maurice : ce qui change pour votre assurance, votre permis et votre salaire",
-    "summary": "Short excerpt from Inside News RSS feed: Taxe de 5 % sur certaines assurances, photocopie du permis refus\u00e9e, compensation salariale et pension revaloris\u00e9e : les changements annonc\u00e9s pour les Mauriciens d\u00e8s\u2026",
-    "date": "2027-01-01",
-    "publishedAt": "2027-01-01T03:00:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2027/01/changements-maurice-assurance-permis-wordpress.webp",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 01 January 2027 at 07:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/maurice-changements-1er-janvier-2027-assurance-permis/",
-    "photoSourceUrl": "https://www.inside.news/maurice-changements-1er-janvier-2027-assurance-permis/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
-    "id": "source-8683d234871e9eb1",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "M\u00e9t\u00e9o du 1er janvier \u00e0 Maurice : beau temps et chaleur avant la hausse de samedi",
-    "summary": "Short excerpt from Inside News RSS feed: Le 1er janvier s\u2019annonce principalement beau \u00e0 Maurice, avec quelques averses localis\u00e9es. Le MMS pr\u00e9voit une chaleur plus marqu\u00e9e d\u00e8s samedi 2 janvier, avec\u2026",
-    "date": "2027-01-01",
-    "publishedAt": "2027-01-01T01:30:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2027/01/meteo-maurice-1er-janvier-2027-wordpress.webp",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 01 January 2027 at 05:30 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/meteo-maurice-1-janvier-2027-chaleur-averses/",
-    "photoSourceUrl": "https://www.inside.news/meteo-maurice-1-janvier-2027-chaleur-averses/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
-    "id": "source-709ef8bcf9b35dba",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Cachemire : au moins 65 morts dans une avalanche, les secours ralentis par la neige",
-    "summary": "Short excerpt from Inside News RSS feed: Un ministre indien fait \u00e9tat d\u2019au moins 65 morts apr\u00e8s une avalanche dans le village de GG Sheikh, au Cachemire. Les fortes chutes de\u2026",
-    "date": "2027-01-01",
-    "publishedAt": "2027-01-01T00:15:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2027/01/village-hivernal-cachemire-aru-valley-scaled.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 01 January 2027 at 04:15 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/cachemire-avalanche-gurez-65-morts-secours/",
-    "photoSourceUrl": "https://www.inside.news/cachemire-avalanche-gurez-65-morts-secours/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
-  },
-  {
-    "id": "source-55e6b6191ae2dd09",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Est de la RDC : une pause humanitaire d\u2019un mois annonc\u00e9e, plus de 665 000 d\u00e9plac\u00e9s",
-    "summary": "Short excerpt from Inside News RSS feed: Kinshasa et le Front pour la Refondation de la Nation annoncent une pause humanitaire d\u2019un mois dans l\u2019est de la RDC. L\u2019acc\u00e8s de l\u2019aide\u2026",
-    "date": "2027-01-01",
-    "publishedAt": "2026-12-31T23:15:00+00:00",
-    "author": "Inside News (external report)",
-    "image": "https://www.inside.news/wp-content/uploads/2027/01/deplaces-soins-sange-sud-kivu-monusco.jpg",
-    "imageAlt": "Source-provided photograph preview, credited to Inside News; rights remain with the publisher",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Inside News. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 01 January 2027 at 03:15 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Inside News",
-    "sourceUrl": "https://www.inside.news/rdc-pause-humanitaire-un-mois-deplaces-sud-kivu/",
-    "photoSourceUrl": "https://www.inside.news/rdc-pause-humanitaire-un-mois-deplaces-sud-kivu/",
-    "photoAuthor": "Inside News",
-    "photoCaption": "Photo preview linked from Inside News. Copyright remains with the original publisher.",
-    "photoIllustrative": false
   },
   {
     "id": "source-6948cc59edc05f69",
@@ -971,24 +1043,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPalEzOFprNTJka3ZvdnQ3OWdCMHJyNi13MElBdVNlcGl6V3h3eElTb3BKaDJYajdKTjYzSUhxM1diY01wUFl2aWw3cE1FellLVEdWb01XRzk3NWk5VXZtbVZpNl9UckZUZDFNb2tDdDMtSTVvRkNTU0ZrdkROMzFqa01GZFg2QnVXMDBJ?oc=5"
   },
   {
-    "id": "source-3ed7d3abb519f644",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "R\u00e9veillon du Nouvel An : pendant que les autres font la f\u00eate, eux sont au travail",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-31T14:00:00+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 18:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN3A4R0FWOXRvWDdpd1JCTlNuZmoxenEzV0k0X1hNd0JHVktHY0NvQjZ2aUFCYVk0NWNVd3NOLVV6bTBhM19DZktHVGV0NWl6Q1d1ZnZUR3RKNWVwSGtwWDhYVG1aWk01T0lBSktSRUk2ZXd4elNaSU4zQ2swRjRMYTFBRXBESm5DUWtSMEVKTlFOTGZiUElEWnlUd29rakE?oc=5"
-  },
-  {
     "id": "source-4a4bac0edbd8ac85",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -1043,24 +1097,6 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2N1cTJsdnVjczNwUURkZzRySUFtcXVZN21mdXNHblRzZmktUDRuQ29jTkN1enBPc0p2djNTUGhKYWllRWlES0VfMXRkVHExWm83TWtNY0oyTFBzNDF4S3NlM0swcHhBMnhCVk82WEdocU5IaDNDd1lwWWp4RXJpMVA4ODI5ZDcwc2xhNzZONHN1NVJSSEJJcFFIRmtrMW5sVWVLTA?oc=5"
   },
   {
-    "id": "source-060b96626a0371f7",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Maurice et ses paradoxes : le prix des choix",
-    "summary": "Latest headline from Le D\u00e9fi Media / Radio Plus. Read the publisher's original report for the full details.",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-31T12:00:00+00:00",
-    "author": "Le D\u00e9fi Media / Radio Plus (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to Le D\u00e9fi Media / Radio Plus. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 16:00 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "Le D\u00e9fi Media / Radio Plus (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84cVotdElmWjRHSTF2WU5IYkc4YndkSkxnMTdzRUwxaEowZFB1ZHJ0VFh5SjBrVks4UXlNZEdrMEhTQkw2TjlndHRtdjJaVS0zT3Y0MGRJOFNYWE1udk5fVlFxWlVjZVJPeGF1MGM3SWtwMWM?oc=5"
-  },
-  {
     "id": "source-92e6d47aaba2a6fe",
     "category": "Mauritius",
     "label": "SOURCE HEADLINE",
@@ -1113,23 +1149,5 @@ window.INSIDE_MAURITIUS_NEWSROOM_ARTICLES = [
     ],
     "sourceName": "L'Express (via Google News)",
     "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDRfMTd4SjhIZWxGbzZ5d0hyT0cxZDBSRTEtWS15M1NsMUNiSTltN2VaMkZzMDcweFk5ZXpYU2FFaldIeTM5R1g3bjh1emIydUJsY0VXcHRxZlFyR3dsbFVzOTh6dXlTV1lrSkM5SlZoTzBpMjRVN1BnY2UzQ1RXY3RKZ3c3WV9zSXAybUR3a1F6UQ?oc=5"
-  },
-  {
-    "id": "source-4772f599bfc8010d",
-    "category": "Mauritius",
-    "label": "SOURCE HEADLINE",
-    "title": "Recherche",
-    "summary": "Latest headline from L'Express. Read the publisher's original report for the full details.",
-    "date": "2026-12-31",
-    "publishedAt": "2026-12-31T07:36:38+00:00",
-    "author": "L'Express (external report)",
-    "image": "cover-mauritius.svg",
-    "imageAlt": "Inside Mauritius generic illustration, not event footage",
-    "content": [
-      "This headline was automatically collected from a news feed attributed to L'Express. It is not independent reporting or a verified breaking-news alert from Inside Mauritius.",
-      "Published by the source on 31 December 2026 at 11:36 Mauritius time. Please visit the original publisher to read the report and check subsequent updates."
-    ],
-    "sourceName": "L'Express (via Google News)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWGVndW80aVV5cmZUMGdlUnhXUm5Tb0p2NlJrM21ZRlpMeWtkQ0dZQ2pJcHZlZTlWaFNadk5fcExtMTRfWmNGVVhtQUxtNDNyaTFORHltX3pRQm5vMGZwcWpRMl9GeXBPYzBKRldxRzQ3REhqNFhadW9WUVdOUkZUZVpfRV95UnlBSnZJ?oc=5"
   }
 ];
